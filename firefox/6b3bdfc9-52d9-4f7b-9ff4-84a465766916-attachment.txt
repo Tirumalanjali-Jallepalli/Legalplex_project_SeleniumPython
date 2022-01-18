@@ -1,0 +1,6 @@
+[32mINFO    [0m utilities.customLogger:test_Tc008_searchcase.py:21 **********Test_008_searchcase*********
+[32mINFO    [0m utilities.customLogger:test_Tc008_searchcase.py:23 ********** go through legalplex website started*********
+[32mINFO    [0m utilities.customLogger:test_Tc008_searchcase.py:31 *****************SUCCESSFULLY LOGIN INTO LEGAL PLEX WEBPORTAL.******************************
+[32mINFO    [0m utilities.customLogger:test_Tc008_searchcase.py:33 **********object is created*********
+[32mINFO    [0m utilities.customLogger:test_Tc008_searchcase.py:39 ********** selected given dataset*********
+[32mINFO    [0m utilities.customLogger:test_Tc008_searchcase.py:53 **************Testcase is passed**********************
