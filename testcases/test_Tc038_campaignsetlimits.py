@@ -58,6 +58,7 @@ class Test_Tc038_campaignsetlimits:
             self.logger.info("*****Testcase is passed*******")
             time.sleep(2)
             self.le.logoutclick()
+            self.driver.close()
 
         else:
             allure.attach(self.driver.get_screenshot_as_png(), name="unable to add Campaignsetlimits",
@@ -66,6 +67,6 @@ class Test_Tc038_campaignsetlimits:
             self.logger.info("***********Testcase is Failed***************************")
             time.sleep(2)
             assert False
-        self.driver.close()
+            self.driver.close()
 
 

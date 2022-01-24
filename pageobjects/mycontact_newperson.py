@@ -8,7 +8,9 @@ from selenium.webdriver.common.by import By
 
 class MycontactNewperson:
     btn_homemycontacts_xpath="//a[@href='mycontacts']//span"
-    btn_newbutto_xpath='//*[@id="contentMainbody_lnkAddMyContact"]/span'
+   #btn_newbutto_xpath='//*[@id="contentMainbody_lnkAddMyContact"]/span'
+    btn_newbutto_xpath = '//*[@id="contentMainbody_lnkAddMyContact"]'
+    #//span[@id='contentMainbody_lnkAddMyContact']//span
     btn_addperson_id="personlnk"
     txt_newper_fname_id="contentMainbody_txtpersonFirstName"
     txt_newper_lname_id="contentMainbody_txtpersonLastName"

@@ -30,12 +30,14 @@ class Test_Tc017_Addnewperson:
         time.sleep(2)
         self.logger.info("***********Successfully login into Legal plex Webportal**********************")
         self.adperson=MycontactNewperson(self.driver)
-        self.driver.implicitly_wait(15)
         self.adperson.clkonhomemycontact()
+        time.sleep(2)
         self.adperson.clkonnewbutto()
+        time.sleep(2)
         self.adperson.clkonaddperson()
-        self.adperson.entfname('testfirstname2')
-        self.adperson.entlname('testlastname2')
+        time.sleep(2)
+        self.adperson.entfname('testfirstname3')
+        self.adperson.entlname('testlastname3')
         self.adperson.entemail()
         self.adperson.clkonmounth('April')
         self.adperson.clkonday('20')
@@ -61,6 +63,8 @@ class Test_Tc017_Addnewperson:
             self.logger.info("*****Testcase is passed*******")
             time.sleep(2)
             self.le.logoutclick()
+            time.sleep(2)
+            self.driver.close()
         else:
             allure.attach(self.driver.get_screenshot_as_png(), name="unable to add person to contacts list ",
                           attachment_type=AttachmentType.PNG)
@@ -68,7 +72,8 @@ class Test_Tc017_Addnewperson:
             self.logger.info("***********Testcase is Failed***************************")
             time.sleep(2)
             assert False
-        self.driver.close()
+            self.driver.close()
+
 
 
 

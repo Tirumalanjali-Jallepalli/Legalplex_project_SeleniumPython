@@ -30,10 +30,13 @@ class Test_Tc021_personclear:
         time.sleep(2)
         self.logger.info("***********Successfully login into Legal plex Webportal**********************")
         self.adperson = MycontactNewperson(self.driver)
-        self.driver.implicitly_wait(15)
+        time.sleep(2)
         self.adperson.clkonhomemycontact()
+        time.sleep(2)
         self.adperson.clkonnewbutto()
+        time.sleep(2)
         self.adperson.clkonaddperson()
+        time.sleep(2)
         self.adperson.entfname('testfirstname2')
         self.adperson.entlname('testlastname2')
         self.adperson.entemail()
@@ -61,6 +64,7 @@ class Test_Tc021_personclear:
             self.logger.info("*****Testcase is passed*******")
             time.sleep(2)
             self.le.logoutclick()
+            self.driver.close()
         else:
             allure.attach(self.driver.get_screenshot_as_png(), name="unable to clear person details ",
                           attachment_type=AttachmentType.PNG)
@@ -68,7 +72,8 @@ class Test_Tc021_personclear:
             self.logger.info("***********Testcase is Failed***************************")
             time.sleep(2)
             assert False
-        self.driver.close()
+            self.driver.close()
+
 
 
 

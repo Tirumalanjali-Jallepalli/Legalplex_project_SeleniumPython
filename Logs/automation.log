@@ -1959,3 +1959,882 @@
 2022-01-21 16:45:15,628 :INFO : utilities.customLogger :*************Home page Title Testcase Passed********************
 2022-01-21 16:55:50,780 :INFO : utilities.customLogger :**********Test_008_searchcase*********
 2022-01-21 16:55:50,780 :INFO : utilities.customLogger :********** go through legalplex website started*********
+2022-01-24 13:32:32,500 :INFO : utilities.customLogger :**********Test_008_searchcase*********
+2022-01-24 13:32:32,516 :INFO : utilities.customLogger :********** go through legalplex website started*********
+2022-01-24 13:35:05,552 :INFO : utilities.customLogger :**********Test_008_searchcase*********
+2022-01-24 13:35:05,552 :INFO : utilities.customLogger :********** go through legalplex website started*********
+2022-01-24 13:39:24,465 :INFO : utilities.customLogger :**********Test_008_searchcase*********
+2022-01-24 13:39:24,465 :INFO : utilities.customLogger :********** go through legalplex website started*********
+2022-01-24 15:10:29,557 :INFO : utilities.customLogger :************ Setup Test_le_Home title **************
+2022-01-24 15:10:29,557 :INFO : utilities.customLogger :************ Setup Test_le_Home title **************
+2022-01-24 15:10:29,557 :INFO : utilities.customLogger :************ Setup Test_le_Home title **************
+2022-01-24 15:10:29,557 :INFO : utilities.customLogger :************ Setup Test_le_Home title **************
+2022-01-24 15:10:29,557 :INFO : utilities.customLogger :************ Setup Test_le_Home title **************
+2022-01-24 15:10:29,557 :INFO : utilities.customLogger :************ Setup Test_le_Home title **************
+2022-01-24 15:10:29,557 :INFO : utilities.customLogger :************ Setup Test_le_Home title **************
+2022-01-24 15:10:29,557 :INFO : utilities.customLogger :************ Setup Test_le_Home title **************
+2022-01-24 15:10:29,557 :INFO : utilities.customLogger :************ Setup Test_le_Home title **************
+2022-01-24 15:10:29,557 :INFO : utilities.customLogger :************ Setup Test_le_Home title **************
+2022-01-24 15:10:29,558 :INFO : utilities.customLogger :************test_le_Tc001_hometitle started**************
+2022-01-24 15:10:29,558 :INFO : utilities.customLogger :************test_le_Tc001_hometitle started**************
+2022-01-24 15:10:29,558 :INFO : utilities.customLogger :************test_le_Tc001_hometitle started**************
+2022-01-24 15:10:29,558 :INFO : utilities.customLogger :************test_le_Tc001_hometitle started**************
+2022-01-24 15:10:29,558 :INFO : utilities.customLogger :************test_le_Tc001_hometitle started**************
+2022-01-24 15:10:29,558 :INFO : utilities.customLogger :************test_le_Tc001_hometitle started**************
+2022-01-24 15:10:29,558 :INFO : utilities.customLogger :************test_le_Tc001_hometitle started**************
+2022-01-24 15:10:29,558 :INFO : utilities.customLogger :************test_le_Tc001_hometitle started**************
+2022-01-24 15:10:29,558 :INFO : utilities.customLogger :************test_le_Tc001_hometitle started**************
+2022-01-24 15:10:29,558 :INFO : utilities.customLogger :************test_le_Tc001_hometitle started**************
+2022-01-24 15:10:36,839 :INFO : utilities.customLogger :******** Homepage found *********
+2022-01-24 15:10:36,839 :INFO : utilities.customLogger :******** Homepage found *********
+2022-01-24 15:10:36,839 :INFO : utilities.customLogger :******** Homepage found *********
+2022-01-24 15:10:36,839 :INFO : utilities.customLogger :******** Homepage found *********
+2022-01-24 15:10:36,839 :INFO : utilities.customLogger :******** Homepage found *********
+2022-01-24 15:10:36,839 :INFO : utilities.customLogger :******** Homepage found *********
+2022-01-24 15:10:36,839 :INFO : utilities.customLogger :******** Homepage found *********
+2022-01-24 15:10:36,839 :INFO : utilities.customLogger :******** Homepage found *********
+2022-01-24 15:10:36,839 :INFO : utilities.customLogger :******** Homepage found *********
+2022-01-24 15:10:36,839 :INFO : utilities.customLogger :******** Homepage found *********
+2022-01-24 15:10:36,839 :INFO : utilities.customLogger :*************Home page Title Testcase Passed********************
+2022-01-24 15:10:36,839 :INFO : utilities.customLogger :*************Home page Title Testcase Passed********************
+2022-01-24 15:10:36,839 :INFO : utilities.customLogger :*************Home page Title Testcase Passed********************
+2022-01-24 15:10:36,839 :INFO : utilities.customLogger :*************Home page Title Testcase Passed********************
+2022-01-24 15:10:36,839 :INFO : utilities.customLogger :*************Home page Title Testcase Passed********************
+2022-01-24 15:10:36,839 :INFO : utilities.customLogger :*************Home page Title Testcase Passed********************
+2022-01-24 15:10:36,839 :INFO : utilities.customLogger :*************Home page Title Testcase Passed********************
+2022-01-24 15:10:36,839 :INFO : utilities.customLogger :*************Home page Title Testcase Passed********************
+2022-01-24 15:10:36,839 :INFO : utilities.customLogger :*************Home page Title Testcase Passed********************
+2022-01-24 15:10:36,839 :INFO : utilities.customLogger :*************Home page Title Testcase Passed********************
+2022-01-24 15:10:45,804 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:10:45,804 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:10:45,804 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:10:45,804 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:10:45,804 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:10:45,804 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:10:45,804 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:10:45,804 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:10:45,804 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:10:45,804 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:10:52,162 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:10:52,162 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:10:52,162 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:10:52,162 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:10:52,162 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:10:52,162 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:10:52,162 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:10:52,162 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:10:52,162 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:10:52,162 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:10:59,538 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:10:59,538 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:10:59,538 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:10:59,538 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:10:59,538 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:10:59,538 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:10:59,538 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:10:59,538 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:10:59,538 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:10:59,538 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:11:07,299 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:11:07,299 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:11:07,299 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:11:07,299 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:11:07,299 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:11:07,299 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:11:07,299 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:11:07,299 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:11:07,299 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:11:07,299 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:11:16,281 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:11:16,281 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:11:16,281 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:11:16,281 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:11:16,281 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:11:16,281 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:11:16,281 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:11:16,281 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:11:16,281 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:11:16,281 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:11:22,991 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:11:22,991 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:11:22,991 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:11:22,991 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:11:22,991 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:11:22,991 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:11:22,991 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:11:22,991 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:11:22,991 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:11:22,991 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:11:30,167 :INFO : utilities.customLogger :******setup Completed******
+2022-01-24 15:11:30,167 :INFO : utilities.customLogger :******setup Completed******
+2022-01-24 15:11:30,167 :INFO : utilities.customLogger :******setup Completed******
+2022-01-24 15:11:30,167 :INFO : utilities.customLogger :******setup Completed******
+2022-01-24 15:11:30,167 :INFO : utilities.customLogger :******setup Completed******
+2022-01-24 15:11:30,167 :INFO : utilities.customLogger :******setup Completed******
+2022-01-24 15:11:30,167 :INFO : utilities.customLogger :******setup Completed******
+2022-01-24 15:11:30,167 :INFO : utilities.customLogger :******setup Completed******
+2022-01-24 15:11:30,167 :INFO : utilities.customLogger :******setup Completed******
+2022-01-24 15:11:30,167 :INFO : utilities.customLogger :******setup Completed******
+2022-01-24 15:11:31,704 :INFO : utilities.customLogger :*************** URL is Given ***********************
+2022-01-24 15:11:31,704 :INFO : utilities.customLogger :*************** URL is Given ***********************
+2022-01-24 15:11:31,704 :INFO : utilities.customLogger :*************** URL is Given ***********************
+2022-01-24 15:11:31,704 :INFO : utilities.customLogger :*************** URL is Given ***********************
+2022-01-24 15:11:31,704 :INFO : utilities.customLogger :*************** URL is Given ***********************
+2022-01-24 15:11:31,704 :INFO : utilities.customLogger :*************** URL is Given ***********************
+2022-01-24 15:11:31,704 :INFO : utilities.customLogger :*************** URL is Given ***********************
+2022-01-24 15:11:31,704 :INFO : utilities.customLogger :*************** URL is Given ***********************
+2022-01-24 15:11:31,704 :INFO : utilities.customLogger :*************** URL is Given ***********************
+2022-01-24 15:11:31,704 :INFO : utilities.customLogger :*************** URL is Given ***********************
+2022-01-24 15:11:37,431 :INFO : utilities.customLogger :***********Login Successfully Completed****************
+2022-01-24 15:11:37,431 :INFO : utilities.customLogger :***********Login Successfully Completed****************
+2022-01-24 15:11:37,431 :INFO : utilities.customLogger :***********Login Successfully Completed****************
+2022-01-24 15:11:37,431 :INFO : utilities.customLogger :***********Login Successfully Completed****************
+2022-01-24 15:11:37,431 :INFO : utilities.customLogger :***********Login Successfully Completed****************
+2022-01-24 15:11:37,431 :INFO : utilities.customLogger :***********Login Successfully Completed****************
+2022-01-24 15:11:37,431 :INFO : utilities.customLogger :***********Login Successfully Completed****************
+2022-01-24 15:11:37,431 :INFO : utilities.customLogger :***********Login Successfully Completed****************
+2022-01-24 15:11:37,431 :INFO : utilities.customLogger :***********Login Successfully Completed****************
+2022-01-24 15:11:37,431 :INFO : utilities.customLogger :***********Login Successfully Completed****************
+2022-01-24 15:11:45,263 :INFO : utilities.customLogger :**********Test_008_searchcase*********
+2022-01-24 15:11:45,263 :INFO : utilities.customLogger :**********Test_008_searchcase*********
+2022-01-24 15:11:45,263 :INFO : utilities.customLogger :**********Test_008_searchcase*********
+2022-01-24 15:11:45,263 :INFO : utilities.customLogger :**********Test_008_searchcase*********
+2022-01-24 15:11:45,263 :INFO : utilities.customLogger :**********Test_008_searchcase*********
+2022-01-24 15:11:45,263 :INFO : utilities.customLogger :**********Test_008_searchcase*********
+2022-01-24 15:11:45,263 :INFO : utilities.customLogger :**********Test_008_searchcase*********
+2022-01-24 15:11:45,263 :INFO : utilities.customLogger :**********Test_008_searchcase*********
+2022-01-24 15:11:45,263 :INFO : utilities.customLogger :**********Test_008_searchcase*********
+2022-01-24 15:11:45,263 :INFO : utilities.customLogger :**********Test_008_searchcase*********
+2022-01-24 15:11:45,263 :INFO : utilities.customLogger :********** go through legalplex website started*********
+2022-01-24 15:11:45,263 :INFO : utilities.customLogger :********** go through legalplex website started*********
+2022-01-24 15:11:45,263 :INFO : utilities.customLogger :********** go through legalplex website started*********
+2022-01-24 15:11:45,263 :INFO : utilities.customLogger :********** go through legalplex website started*********
+2022-01-24 15:11:45,263 :INFO : utilities.customLogger :********** go through legalplex website started*********
+2022-01-24 15:11:45,263 :INFO : utilities.customLogger :********** go through legalplex website started*********
+2022-01-24 15:11:45,263 :INFO : utilities.customLogger :********** go through legalplex website started*********
+2022-01-24 15:11:45,263 :INFO : utilities.customLogger :********** go through legalplex website started*********
+2022-01-24 15:11:45,263 :INFO : utilities.customLogger :********** go through legalplex website started*********
+2022-01-24 15:11:45,263 :INFO : utilities.customLogger :********** go through legalplex website started*********
+2022-01-24 15:11:52,440 :INFO : utilities.customLogger :*****************SUCCESSFULLY LOGIN INTO LEGAL PLEX WEBPORTAL.******************************
+2022-01-24 15:11:52,440 :INFO : utilities.customLogger :*****************SUCCESSFULLY LOGIN INTO LEGAL PLEX WEBPORTAL.******************************
+2022-01-24 15:11:52,440 :INFO : utilities.customLogger :*****************SUCCESSFULLY LOGIN INTO LEGAL PLEX WEBPORTAL.******************************
+2022-01-24 15:11:52,440 :INFO : utilities.customLogger :*****************SUCCESSFULLY LOGIN INTO LEGAL PLEX WEBPORTAL.******************************
+2022-01-24 15:11:52,440 :INFO : utilities.customLogger :*****************SUCCESSFULLY LOGIN INTO LEGAL PLEX WEBPORTAL.******************************
+2022-01-24 15:11:52,440 :INFO : utilities.customLogger :*****************SUCCESSFULLY LOGIN INTO LEGAL PLEX WEBPORTAL.******************************
+2022-01-24 15:11:52,440 :INFO : utilities.customLogger :*****************SUCCESSFULLY LOGIN INTO LEGAL PLEX WEBPORTAL.******************************
+2022-01-24 15:11:52,440 :INFO : utilities.customLogger :*****************SUCCESSFULLY LOGIN INTO LEGAL PLEX WEBPORTAL.******************************
+2022-01-24 15:11:52,440 :INFO : utilities.customLogger :*****************SUCCESSFULLY LOGIN INTO LEGAL PLEX WEBPORTAL.******************************
+2022-01-24 15:11:52,440 :INFO : utilities.customLogger :*****************SUCCESSFULLY LOGIN INTO LEGAL PLEX WEBPORTAL.******************************
+2022-01-24 15:11:52,440 :INFO : utilities.customLogger :**********object is created*********
+2022-01-24 15:11:52,440 :INFO : utilities.customLogger :**********object is created*********
+2022-01-24 15:11:52,440 :INFO : utilities.customLogger :**********object is created*********
+2022-01-24 15:11:52,440 :INFO : utilities.customLogger :**********object is created*********
+2022-01-24 15:11:52,440 :INFO : utilities.customLogger :**********object is created*********
+2022-01-24 15:11:52,440 :INFO : utilities.customLogger :**********object is created*********
+2022-01-24 15:11:52,440 :INFO : utilities.customLogger :**********object is created*********
+2022-01-24 15:11:52,440 :INFO : utilities.customLogger :**********object is created*********
+2022-01-24 15:11:52,440 :INFO : utilities.customLogger :**********object is created*********
+2022-01-24 15:11:52,440 :INFO : utilities.customLogger :**********object is created*********
+2022-01-24 15:11:55,612 :INFO : utilities.customLogger :********** selected given dataset*********
+2022-01-24 15:11:55,612 :INFO : utilities.customLogger :********** selected given dataset*********
+2022-01-24 15:11:55,612 :INFO : utilities.customLogger :********** selected given dataset*********
+2022-01-24 15:11:55,612 :INFO : utilities.customLogger :********** selected given dataset*********
+2022-01-24 15:11:55,612 :INFO : utilities.customLogger :********** selected given dataset*********
+2022-01-24 15:11:55,612 :INFO : utilities.customLogger :********** selected given dataset*********
+2022-01-24 15:11:55,612 :INFO : utilities.customLogger :********** selected given dataset*********
+2022-01-24 15:11:55,612 :INFO : utilities.customLogger :********** selected given dataset*********
+2022-01-24 15:11:55,612 :INFO : utilities.customLogger :********** selected given dataset*********
+2022-01-24 15:11:55,612 :INFO : utilities.customLogger :********** selected given dataset*********
+2022-01-24 15:12:03,011 :INFO : utilities.customLogger :**************Testcase is passed**********************
+2022-01-24 15:12:03,011 :INFO : utilities.customLogger :**************Testcase is passed**********************
+2022-01-24 15:12:03,011 :INFO : utilities.customLogger :**************Testcase is passed**********************
+2022-01-24 15:12:03,011 :INFO : utilities.customLogger :**************Testcase is passed**********************
+2022-01-24 15:12:03,011 :INFO : utilities.customLogger :**************Testcase is passed**********************
+2022-01-24 15:12:03,011 :INFO : utilities.customLogger :**************Testcase is passed**********************
+2022-01-24 15:12:03,011 :INFO : utilities.customLogger :**************Testcase is passed**********************
+2022-01-24 15:12:03,011 :INFO : utilities.customLogger :**************Testcase is passed**********************
+2022-01-24 15:12:03,011 :INFO : utilities.customLogger :**************Testcase is passed**********************
+2022-01-24 15:12:03,011 :INFO : utilities.customLogger :**************Testcase is passed**********************
+2022-01-24 15:12:10,541 :INFO : utilities.customLogger :**********Test_AddCase*********
+2022-01-24 15:12:10,541 :INFO : utilities.customLogger :**********Test_AddCase*********
+2022-01-24 15:12:10,541 :INFO : utilities.customLogger :**********Test_AddCase*********
+2022-01-24 15:12:10,541 :INFO : utilities.customLogger :**********Test_AddCase*********
+2022-01-24 15:12:10,541 :INFO : utilities.customLogger :**********Test_AddCase*********
+2022-01-24 15:12:10,541 :INFO : utilities.customLogger :**********Test_AddCase*********
+2022-01-24 15:12:10,541 :INFO : utilities.customLogger :**********Test_AddCase*********
+2022-01-24 15:12:10,541 :INFO : utilities.customLogger :**********Test_AddCase*********
+2022-01-24 15:12:10,541 :INFO : utilities.customLogger :**********Test_AddCase*********
+2022-01-24 15:12:10,541 :INFO : utilities.customLogger :**********Test_AddCase*********
+2022-01-24 15:12:10,541 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-24 15:12:10,541 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-24 15:12:10,541 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-24 15:12:10,541 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-24 15:12:10,541 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-24 15:12:10,541 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-24 15:12:10,541 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-24 15:12:10,541 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-24 15:12:10,541 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-24 15:12:10,541 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-24 15:12:16,970 :INFO : utilities.customLogger :**************Successfully Login Into Legal plex Webportal*************************
+2022-01-24 15:12:16,970 :INFO : utilities.customLogger :**************Successfully Login Into Legal plex Webportal*************************
+2022-01-24 15:12:16,970 :INFO : utilities.customLogger :**************Successfully Login Into Legal plex Webportal*************************
+2022-01-24 15:12:16,970 :INFO : utilities.customLogger :**************Successfully Login Into Legal plex Webportal*************************
+2022-01-24 15:12:16,970 :INFO : utilities.customLogger :**************Successfully Login Into Legal plex Webportal*************************
+2022-01-24 15:12:16,970 :INFO : utilities.customLogger :**************Successfully Login Into Legal plex Webportal*************************
+2022-01-24 15:12:16,970 :INFO : utilities.customLogger :**************Successfully Login Into Legal plex Webportal*************************
+2022-01-24 15:12:16,970 :INFO : utilities.customLogger :**************Successfully Login Into Legal plex Webportal*************************
+2022-01-24 15:12:16,970 :INFO : utilities.customLogger :**************Successfully Login Into Legal plex Webportal*************************
+2022-01-24 15:12:16,970 :INFO : utilities.customLogger :**************Successfully Login Into Legal plex Webportal*************************
+2022-01-24 15:13:10,048 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:13:10,048 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:13:10,048 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:13:10,048 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:13:10,048 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:13:10,048 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:13:10,048 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:13:10,048 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:13:10,048 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:13:10,048 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:13:17,065 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:13:17,065 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:13:17,065 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:13:17,065 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:13:17,065 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:13:17,065 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:13:17,065 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:13:17,065 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:13:17,065 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:13:17,065 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:13:22,237 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:13:22,237 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:13:22,237 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:13:22,237 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:13:22,237 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:13:22,237 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:13:22,237 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:13:22,237 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:13:22,237 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:13:22,237 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:13:29,058 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:13:29,058 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:13:29,058 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:13:29,058 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:13:29,058 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:13:29,058 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:13:29,058 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:13:29,058 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:13:29,058 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:13:29,058 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:13:34,405 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:13:34,405 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:13:34,405 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:13:34,405 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:13:34,405 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:13:34,405 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:13:34,405 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:13:34,405 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:13:34,405 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:13:34,405 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:13:41,152 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:13:41,152 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:13:41,152 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:13:41,152 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:13:41,152 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:13:41,152 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:13:41,152 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:13:41,152 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:13:41,152 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:13:41,152 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:13:47,731 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:13:47,731 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:13:47,731 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:13:47,731 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:13:47,731 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:13:47,731 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:13:47,731 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:13:47,731 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:13:47,731 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:13:47,731 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:16:47,669 :INFO : utilities.customLogger :******setup Completed******
+2022-01-24 15:16:49,711 :INFO : utilities.customLogger :*************** URL is Given ***********************
+2022-01-24 15:16:55,529 :INFO : utilities.customLogger :***********Login Successfully Completed****************
+2022-01-24 15:17:24,610 :INFO : utilities.customLogger :**********Test_008_searchcase*********
+2022-01-24 15:17:24,610 :INFO : utilities.customLogger :********** go through legalplex website started*********
+2022-01-24 15:17:32,235 :INFO : utilities.customLogger :*****************SUCCESSFULLY LOGIN INTO LEGAL PLEX WEBPORTAL.******************************
+2022-01-24 15:17:32,235 :INFO : utilities.customLogger :**********object is created*********
+2022-01-24 15:17:35,255 :INFO : utilities.customLogger :********** selected given dataset*********
+2022-01-24 15:17:42,128 :INFO : utilities.customLogger :**************Testcase is passed**********************
+2022-01-24 15:18:23,426 :INFO : utilities.customLogger :**********Test_008_searchcase*********
+2022-01-24 15:18:23,426 :INFO : utilities.customLogger :********** go through legalplex website started*********
+2022-01-24 15:18:31,623 :INFO : utilities.customLogger :*****************SUCCESSFULLY LOGIN INTO LEGAL PLEX WEBPORTAL.******************************
+2022-01-24 15:18:31,623 :INFO : utilities.customLogger :**********object is created*********
+2022-01-24 15:18:34,687 :INFO : utilities.customLogger :********** selected given dataset*********
+2022-01-24 15:18:41,563 :INFO : utilities.customLogger :**************Testcase is passed**********************
+2022-01-24 15:19:47,374 :INFO : utilities.customLogger :**********Test_AddCase*********
+2022-01-24 15:19:47,374 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-24 15:19:54,250 :INFO : utilities.customLogger :**************Successfully Login Into Legal plex Webportal*************************
+2022-01-24 15:20:31,342 :INFO : utilities.customLogger :******* ADD CASE DETAILS added  SUCCESSFULLY *******
+2022-01-24 15:20:35,237 :INFO : utilities.customLogger :*********add case success **************
+2022-01-24 15:20:35,237 :INFO : utilities.customLogger :*********Testcase passed**************
+2022-01-24 15:22:58,704 :INFO : utilities.customLogger :**********Test_AddCase*********
+2022-01-24 15:22:58,704 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-24 15:23:06,250 :INFO : utilities.customLogger :**************Successfully Login Into Legal plex Webportal*************************
+2022-01-24 15:23:43,220 :INFO : utilities.customLogger :******* ADD CASE DETAILS added  SUCCESSFULLY *******
+2022-01-24 15:23:47,112 :INFO : utilities.customLogger :*********add case success **************
+2022-01-24 15:23:47,112 :INFO : utilities.customLogger :*********Testcase passed**************
+2022-01-24 15:25:36,853 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:25:43,314 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:25:50,058 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:27:02,283 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:27:09,800 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:27:16,525 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:30:45,637 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:30:52,235 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:30:58,980 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:36:03,312 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:36:10,649 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:36:17,380 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:36:41,794 :INFO : utilities.customLogger :**** successfully added new person *****
+2022-01-24 15:36:41,794 :INFO : utilities.customLogger :*****Testcase is passed*******
+2022-01-24 15:44:57,312 :INFO : utilities.customLogger :**********Test_AddCase*********
+2022-01-24 15:44:57,312 :INFO : utilities.customLogger :**********Test_AddCase*********
+2022-01-24 15:44:57,312 :INFO : utilities.customLogger :**********Test_AddCase*********
+2022-01-24 15:44:57,312 :INFO : utilities.customLogger :**********Test_AddCase*********
+2022-01-24 15:44:57,312 :INFO : utilities.customLogger :**********Test_AddCase*********
+2022-01-24 15:44:57,312 :INFO : utilities.customLogger :**********Test_AddCase*********
+2022-01-24 15:44:57,312 :INFO : utilities.customLogger :**********Test_AddCase*********
+2022-01-24 15:44:57,312 :INFO : utilities.customLogger :**********Test_AddCase*********
+2022-01-24 15:44:57,312 :INFO : utilities.customLogger :**********Test_AddCase*********
+2022-01-24 15:44:57,312 :INFO : utilities.customLogger :**********Test_AddCase*********
+2022-01-24 15:44:57,328 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-24 15:44:57,328 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-24 15:44:57,328 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-24 15:44:57,328 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-24 15:44:57,328 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-24 15:44:57,328 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-24 15:44:57,328 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-24 15:44:57,328 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-24 15:44:57,328 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-24 15:44:57,328 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-24 15:44:57,266 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:44:57,266 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:44:57,266 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:44:57,266 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:44:57,266 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:44:57,266 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:44:57,266 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:44:57,266 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:44:57,266 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:44:57,789 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:44:57,789 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:44:57,789 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:44:57,789 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:44:57,789 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:44:57,789 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:44:57,789 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:44:57,789 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:44:57,789 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:44:57,789 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:44:57,806 :INFO : utilities.customLogger :**********Test_029_searchcase*********
+2022-01-24 15:44:57,806 :INFO : utilities.customLogger :**********Test_029_searchcase*********
+2022-01-24 15:44:57,806 :INFO : utilities.customLogger :**********Test_029_searchcase*********
+2022-01-24 15:44:57,806 :INFO : utilities.customLogger :**********Test_029_searchcase*********
+2022-01-24 15:44:57,806 :INFO : utilities.customLogger :**********Test_029_searchcase*********
+2022-01-24 15:44:57,806 :INFO : utilities.customLogger :**********Test_029_searchcase*********
+2022-01-24 15:44:57,806 :INFO : utilities.customLogger :**********Test_029_searchcase*********
+2022-01-24 15:44:57,806 :INFO : utilities.customLogger :**********Test_029_searchcase*********
+2022-01-24 15:44:57,806 :INFO : utilities.customLogger :**********Test_029_searchcase*********
+2022-01-24 15:44:57,806 :INFO : utilities.customLogger :**********Test_029_searchcase*********
+2022-01-24 15:44:57,807 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-24 15:44:57,807 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-24 15:44:57,807 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-24 15:44:57,807 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-24 15:44:57,807 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-24 15:44:57,807 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-24 15:44:57,807 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-24 15:44:57,807 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-24 15:44:57,807 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-24 15:44:57,807 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-24 15:44:57,996 :INFO : utilities.customLogger :**********Test_008_searchcase*********
+2022-01-24 15:44:57,996 :INFO : utilities.customLogger :**********Test_008_searchcase*********
+2022-01-24 15:44:57,996 :INFO : utilities.customLogger :**********Test_008_searchcase*********
+2022-01-24 15:44:57,996 :INFO : utilities.customLogger :**********Test_008_searchcase*********
+2022-01-24 15:44:57,996 :INFO : utilities.customLogger :**********Test_008_searchcase*********
+2022-01-24 15:44:57,996 :INFO : utilities.customLogger :**********Test_008_searchcase*********
+2022-01-24 15:44:57,996 :INFO : utilities.customLogger :**********Test_008_searchcase*********
+2022-01-24 15:44:57,996 :INFO : utilities.customLogger :**********Test_008_searchcase*********
+2022-01-24 15:44:57,996 :INFO : utilities.customLogger :**********Test_008_searchcase*********
+2022-01-24 15:44:57,996 :INFO : utilities.customLogger :**********Test_008_searchcase*********
+2022-01-24 15:44:57,998 :INFO : utilities.customLogger :********** go through legalplex website started*********
+2022-01-24 15:44:57,998 :INFO : utilities.customLogger :********** go through legalplex website started*********
+2022-01-24 15:44:57,998 :INFO : utilities.customLogger :********** go through legalplex website started*********
+2022-01-24 15:44:57,998 :INFO : utilities.customLogger :********** go through legalplex website started*********
+2022-01-24 15:44:57,998 :INFO : utilities.customLogger :********** go through legalplex website started*********
+2022-01-24 15:44:57,998 :INFO : utilities.customLogger :********** go through legalplex website started*********
+2022-01-24 15:44:57,998 :INFO : utilities.customLogger :********** go through legalplex website started*********
+2022-01-24 15:44:57,998 :INFO : utilities.customLogger :********** go through legalplex website started*********
+2022-01-24 15:44:57,998 :INFO : utilities.customLogger :********** go through legalplex website started*********
+2022-01-24 15:44:57,998 :INFO : utilities.customLogger :********** go through legalplex website started*********
+2022-01-24 15:44:58,033 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:44:58,033 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:44:58,033 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:44:58,033 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:44:58,033 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:44:58,033 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:44:58,033 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:44:58,033 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:44:58,033 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:44:58,033 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:44:58,081 :INFO : utilities.customLogger :******setup Completed******
+2022-01-24 15:44:58,081 :INFO : utilities.customLogger :******setup Completed******
+2022-01-24 15:44:58,081 :INFO : utilities.customLogger :******setup Completed******
+2022-01-24 15:44:58,081 :INFO : utilities.customLogger :******setup Completed******
+2022-01-24 15:44:58,081 :INFO : utilities.customLogger :******setup Completed******
+2022-01-24 15:44:58,081 :INFO : utilities.customLogger :******setup Completed******
+2022-01-24 15:44:58,051 :INFO : utilities.customLogger :******setup Started******
+
+2022-01-24 15:44:58,081 :INFO : utilities.customLogger :******setup Completed******
+2022-01-24 15:44:58,051 :INFO : utilities.customLogger :******setup Started******
+
+2022-01-24 15:44:58,051 :INFO : utilities.customLogger :******setup Started******
+
+2022-01-24 15:44:58,051 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:44:58,051 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:44:58,051 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:45:00,671 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:45:00,671 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:45:00,671 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:45:00,671 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:45:00,671 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:45:00,671 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:45:00,671 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:45:00,671 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:45:00,671 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:45:00,671 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:45:08,583 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:08,583 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:08,583 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:08,583 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:08,583 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:08,583 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:08,583 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:08,583 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:08,583 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:08,583 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:10,101 :INFO : utilities.customLogger :*************** URL is Given ***********************
+2022-01-24 15:45:10,101 :INFO : utilities.customLogger :*************** URL is Given ***********************
+2022-01-24 15:45:10,101 :INFO : utilities.customLogger :*************** URL is Given ***********************
+2022-01-24 15:45:10,101 :INFO : utilities.customLogger :*************** URL is Given ***********************
+2022-01-24 15:45:10,101 :INFO : utilities.customLogger :*************** URL is Given ***********************
+2022-01-24 15:45:10,101 :INFO : utilities.customLogger :*************** URL is Given ***********************
+2022-01-24 15:45:10,101 :INFO : utilities.customLogger :*************** URL is Given ***********************
+2022-01-24 15:45:10,101 :INFO : utilities.customLogger :*************** URL is Given ***********************
+2022-01-24 15:45:10,101 :INFO : utilities.customLogger :*************** URL is Given ***********************
+2022-01-24 15:45:10,101 :INFO : utilities.customLogger :*************** URL is Given ***********************
+2022-01-24 15:45:10,469 :INFO : utilities.customLogger :************ Setup Test_le_Home title **************
+2022-01-24 15:45:10,469 :INFO : utilities.customLogger :************ Setup Test_le_Home title **************
+2022-01-24 15:45:10,469 :INFO : utilities.customLogger :************ Setup Test_le_Home title **************
+2022-01-24 15:45:10,469 :INFO : utilities.customLogger :************ Setup Test_le_Home title **************
+2022-01-24 15:45:10,469 :INFO : utilities.customLogger :************ Setup Test_le_Home title **************
+2022-01-24 15:45:10,469 :INFO : utilities.customLogger :************ Setup Test_le_Home title **************
+2022-01-24 15:45:10,469 :INFO : utilities.customLogger :************ Setup Test_le_Home title **************
+2022-01-24 15:45:10,469 :INFO : utilities.customLogger :************ Setup Test_le_Home title **************
+2022-01-24 15:45:10,469 :INFO : utilities.customLogger :************ Setup Test_le_Home title **************
+2022-01-24 15:45:10,469 :INFO : utilities.customLogger :************ Setup Test_le_Home title **************
+2022-01-24 15:45:10,469 :INFO : utilities.customLogger :************test_le_Tc001_hometitle started**************
+2022-01-24 15:45:10,469 :INFO : utilities.customLogger :************test_le_Tc001_hometitle started**************
+2022-01-24 15:45:10,469 :INFO : utilities.customLogger :************test_le_Tc001_hometitle started**************
+2022-01-24 15:45:10,469 :INFO : utilities.customLogger :************test_le_Tc001_hometitle started**************
+2022-01-24 15:45:10,469 :INFO : utilities.customLogger :************test_le_Tc001_hometitle started**************
+2022-01-24 15:45:10,469 :INFO : utilities.customLogger :************test_le_Tc001_hometitle started**************
+2022-01-24 15:45:10,469 :INFO : utilities.customLogger :************test_le_Tc001_hometitle started**************
+2022-01-24 15:45:10,469 :INFO : utilities.customLogger :************test_le_Tc001_hometitle started**************
+2022-01-24 15:45:10,469 :INFO : utilities.customLogger :************test_le_Tc001_hometitle started**************
+2022-01-24 15:45:10,469 :INFO : utilities.customLogger :************test_le_Tc001_hometitle started**************
+2022-01-24 15:45:15,128 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:15,128 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:15,128 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:15,128 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:15,128 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:15,128 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:15,128 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:15,128 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:15,128 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:15,128 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:15,481 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:15,481 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:15,481 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:15,481 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:15,481 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:15,481 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:15,481 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:15,481 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:15,481 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:15,481 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:15,497 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:15,497 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:15,497 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:15,497 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:15,497 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:15,497 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:15,497 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:15,497 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:15,497 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:15,497 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:17,957 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:17,957 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:17,957 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:17,957 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:17,957 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:17,957 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:17,957 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:17,957 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:17,957 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:17,957 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:45:19,637 :INFO : utilities.customLogger :**************Successfully Login Into Legal plex Webportal*************************
+2022-01-24 15:45:19,637 :INFO : utilities.customLogger :**************Successfully Login Into Legal plex Webportal*************************
+2022-01-24 15:45:19,637 :INFO : utilities.customLogger :**************Successfully Login Into Legal plex Webportal*************************
+2022-01-24 15:45:19,637 :INFO : utilities.customLogger :**************Successfully Login Into Legal plex Webportal*************************
+2022-01-24 15:45:19,637 :INFO : utilities.customLogger :**************Successfully Login Into Legal plex Webportal*************************
+2022-01-24 15:45:19,637 :INFO : utilities.customLogger :**************Successfully Login Into Legal plex Webportal*************************
+2022-01-24 15:45:19,637 :INFO : utilities.customLogger :**************Successfully Login Into Legal plex Webportal*************************
+2022-01-24 15:45:19,637 :INFO : utilities.customLogger :**************Successfully Login Into Legal plex Webportal*************************
+2022-01-24 15:45:19,637 :INFO : utilities.customLogger :**************Successfully Login Into Legal plex Webportal*************************
+2022-01-24 15:45:19,637 :INFO : utilities.customLogger :**************Successfully Login Into Legal plex Webportal*************************
+2022-01-24 15:45:20,221 :INFO : utilities.customLogger :*****************SUCCESSFULLY LOGIN INTO LEGAL PLEX WEBPORTAL.******************************
+2022-01-24 15:45:20,221 :INFO : utilities.customLogger :*****************SUCCESSFULLY LOGIN INTO LEGAL PLEX WEBPORTAL.******************************
+2022-01-24 15:45:20,221 :INFO : utilities.customLogger :*****************SUCCESSFULLY LOGIN INTO LEGAL PLEX WEBPORTAL.******************************
+2022-01-24 15:45:20,221 :INFO : utilities.customLogger :*****************SUCCESSFULLY LOGIN INTO LEGAL PLEX WEBPORTAL.******************************
+2022-01-24 15:45:20,221 :INFO : utilities.customLogger :*****************SUCCESSFULLY LOGIN INTO LEGAL PLEX WEBPORTAL.******************************
+2022-01-24 15:45:20,221 :INFO : utilities.customLogger :*****************SUCCESSFULLY LOGIN INTO LEGAL PLEX WEBPORTAL.******************************
+2022-01-24 15:45:20,221 :INFO : utilities.customLogger :*****************SUCCESSFULLY LOGIN INTO LEGAL PLEX WEBPORTAL.******************************
+2022-01-24 15:45:20,221 :INFO : utilities.customLogger :*****************SUCCESSFULLY LOGIN INTO LEGAL PLEX WEBPORTAL.******************************
+2022-01-24 15:45:20,221 :INFO : utilities.customLogger :*****************SUCCESSFULLY LOGIN INTO LEGAL PLEX WEBPORTAL.******************************
+2022-01-24 15:45:20,221 :INFO : utilities.customLogger :*****************SUCCESSFULLY LOGIN INTO LEGAL PLEX WEBPORTAL.******************************
+2022-01-24 15:45:20,221 :INFO : utilities.customLogger :**********object is created*********
+2022-01-24 15:45:20,221 :INFO : utilities.customLogger :**********object is created*********
+2022-01-24 15:45:20,221 :INFO : utilities.customLogger :**********object is created*********
+2022-01-24 15:45:20,221 :INFO : utilities.customLogger :**********object is created*********
+2022-01-24 15:45:20,221 :INFO : utilities.customLogger :**********object is created*********
+2022-01-24 15:45:20,221 :INFO : utilities.customLogger :**********object is created*********
+2022-01-24 15:45:20,221 :INFO : utilities.customLogger :**********object is created*********
+2022-01-24 15:45:20,221 :INFO : utilities.customLogger :**********object is created*********
+2022-01-24 15:45:20,221 :INFO : utilities.customLogger :**********object is created*********
+2022-01-24 15:45:20,221 :INFO : utilities.customLogger :**********object is created*********
+2022-01-24 15:45:21,656 :INFO : utilities.customLogger :******** Homepage found *********
+2022-01-24 15:45:21,656 :INFO : utilities.customLogger :******** Homepage found *********
+2022-01-24 15:45:21,656 :INFO : utilities.customLogger :******** Homepage found *********
+2022-01-24 15:45:21,656 :INFO : utilities.customLogger :******** Homepage found *********
+2022-01-24 15:45:21,656 :INFO : utilities.customLogger :******** Homepage found *********
+2022-01-24 15:45:21,656 :INFO : utilities.customLogger :******** Homepage found *********
+2022-01-24 15:45:21,656 :INFO : utilities.customLogger :******** Homepage found *********
+2022-01-24 15:45:21,656 :INFO : utilities.customLogger :******** Homepage found *********
+2022-01-24 15:45:21,656 :INFO : utilities.customLogger :******** Homepage found *********
+2022-01-24 15:45:21,656 :INFO : utilities.customLogger :******** Homepage found *********
+2022-01-24 15:45:21,657 :INFO : utilities.customLogger :*************Home page Title Testcase Passed********************
+2022-01-24 15:45:21,657 :INFO : utilities.customLogger :*************Home page Title Testcase Passed********************
+2022-01-24 15:45:21,657 :INFO : utilities.customLogger :*************Home page Title Testcase Passed********************
+2022-01-24 15:45:21,657 :INFO : utilities.customLogger :*************Home page Title Testcase Passed********************
+2022-01-24 15:45:21,657 :INFO : utilities.customLogger :*************Home page Title Testcase Passed********************
+2022-01-24 15:45:21,657 :INFO : utilities.customLogger :*************Home page Title Testcase Passed********************
+2022-01-24 15:45:21,657 :INFO : utilities.customLogger :*************Home page Title Testcase Passed********************
+2022-01-24 15:45:21,657 :INFO : utilities.customLogger :*************Home page Title Testcase Passed********************
+2022-01-24 15:45:21,657 :INFO : utilities.customLogger :*************Home page Title Testcase Passed********************
+2022-01-24 15:45:21,657 :INFO : utilities.customLogger :*************Home page Title Testcase Passed********************
+2022-01-24 15:45:22,047 :INFO : utilities.customLogger :****************SUCCESSFULLY LOGIN INTO LEGALPLEX WEBPORTAL*******************
+2022-01-24 15:45:22,047 :INFO : utilities.customLogger :****************SUCCESSFULLY LOGIN INTO LEGALPLEX WEBPORTAL*******************
+2022-01-24 15:45:22,047 :INFO : utilities.customLogger :****************SUCCESSFULLY LOGIN INTO LEGALPLEX WEBPORTAL*******************
+2022-01-24 15:45:22,047 :INFO : utilities.customLogger :****************SUCCESSFULLY LOGIN INTO LEGALPLEX WEBPORTAL*******************
+2022-01-24 15:45:22,047 :INFO : utilities.customLogger :****************SUCCESSFULLY LOGIN INTO LEGALPLEX WEBPORTAL*******************
+2022-01-24 15:45:22,047 :INFO : utilities.customLogger :****************SUCCESSFULLY LOGIN INTO LEGALPLEX WEBPORTAL*******************
+2022-01-24 15:45:22,047 :INFO : utilities.customLogger :****************SUCCESSFULLY LOGIN INTO LEGALPLEX WEBPORTAL*******************
+2022-01-24 15:45:22,047 :INFO : utilities.customLogger :****************SUCCESSFULLY LOGIN INTO LEGALPLEX WEBPORTAL*******************
+2022-01-24 15:45:22,047 :INFO : utilities.customLogger :****************SUCCESSFULLY LOGIN INTO LEGALPLEX WEBPORTAL*******************
+2022-01-24 15:45:22,047 :INFO : utilities.customLogger :****************SUCCESSFULLY LOGIN INTO LEGALPLEX WEBPORTAL*******************
+2022-01-24 15:45:22,105 :INFO : utilities.customLogger :***********Login Successfully Completed****************
+2022-01-24 15:45:22,105 :INFO : utilities.customLogger :***********Login Successfully Completed****************
+2022-01-24 15:45:22,105 :INFO : utilities.customLogger :***********Login Successfully Completed****************
+2022-01-24 15:45:22,105 :INFO : utilities.customLogger :***********Login Successfully Completed****************
+2022-01-24 15:45:22,105 :INFO : utilities.customLogger :***********Login Successfully Completed****************
+2022-01-24 15:45:22,105 :INFO : utilities.customLogger :***********Login Successfully Completed****************
+2022-01-24 15:45:22,105 :INFO : utilities.customLogger :***********Login Successfully Completed****************
+2022-01-24 15:45:22,105 :INFO : utilities.customLogger :***********Login Successfully Completed****************
+2022-01-24 15:45:22,105 :INFO : utilities.customLogger :***********Login Successfully Completed****************
+2022-01-24 15:45:22,105 :INFO : utilities.customLogger :***********Login Successfully Completed****************
+2022-01-24 15:45:26,325 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:26,325 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:26,325 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:26,325 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:26,325 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:26,325 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:26,325 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:26,325 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:26,325 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:26,325 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:27,995 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:27,995 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:27,995 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:27,995 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:27,995 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:27,995 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:27,995 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:27,995 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:27,995 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:27,995 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:28,112 :INFO : utilities.customLogger :******test_Tc036_campaign Testcase started **********
+2022-01-24 15:45:28,112 :INFO : utilities.customLogger :******test_Tc036_campaign Testcase started **********
+2022-01-24 15:45:28,112 :INFO : utilities.customLogger :******test_Tc036_campaign Testcase started **********
+2022-01-24 15:45:28,112 :INFO : utilities.customLogger :******test_Tc036_campaign Testcase started **********
+2022-01-24 15:45:28,112 :INFO : utilities.customLogger :******test_Tc036_campaign Testcase started **********
+2022-01-24 15:45:28,112 :INFO : utilities.customLogger :******test_Tc036_campaign Testcase started **********
+2022-01-24 15:45:28,112 :INFO : utilities.customLogger :******test_Tc036_campaign Testcase started **********
+2022-01-24 15:45:28,112 :INFO : utilities.customLogger :******test_Tc036_campaign Testcase started **********
+2022-01-24 15:45:28,112 :INFO : utilities.customLogger :******test_Tc036_campaign Testcase started **********
+2022-01-24 15:45:28,112 :INFO : utilities.customLogger :******test_Tc036_campaign Testcase started **********
+2022-01-24 15:45:28,415 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:28,415 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:28,415 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:28,415 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:28,415 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:28,415 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:28,415 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:28,415 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:28,415 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:28,415 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:30,140 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:30,140 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:30,140 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:30,140 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:30,140 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:30,140 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:30,140 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:30,140 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:30,140 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:30,140 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:31,568 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:31,568 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:31,568 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:31,568 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:31,568 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:31,568 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:31,568 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:31,568 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:31,568 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:31,568 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:45:31,572 :INFO : utilities.customLogger :******test_Tc038_campaign Testcase started **********
+2022-01-24 15:45:31,572 :INFO : utilities.customLogger :******test_Tc038_campaign Testcase started **********
+2022-01-24 15:45:31,572 :INFO : utilities.customLogger :******test_Tc038_campaign Testcase started **********
+2022-01-24 15:45:31,572 :INFO : utilities.customLogger :******test_Tc038_campaign Testcase started **********
+2022-01-24 15:45:31,572 :INFO : utilities.customLogger :******test_Tc038_campaign Testcase started **********
+2022-01-24 15:45:31,572 :INFO : utilities.customLogger :******test_Tc038_campaign Testcase started **********
+2022-01-24 15:45:31,572 :INFO : utilities.customLogger :******test_Tc038_campaign Testcase started **********
+2022-01-24 15:45:31,572 :INFO : utilities.customLogger :******test_Tc038_campaign Testcase started **********
+2022-01-24 15:45:31,572 :INFO : utilities.customLogger :******test_Tc038_campaign Testcase started **********
+2022-01-24 15:45:31,572 :INFO : utilities.customLogger :******test_Tc038_campaign Testcase started **********
+2022-01-24 15:45:32,473 :INFO : utilities.customLogger :********** selected given dataset*********
+2022-01-24 15:45:32,473 :INFO : utilities.customLogger :********** selected given dataset*********
+2022-01-24 15:45:32,473 :INFO : utilities.customLogger :********** selected given dataset*********
+2022-01-24 15:45:32,473 :INFO : utilities.customLogger :********** selected given dataset*********
+2022-01-24 15:45:32,473 :INFO : utilities.customLogger :********** selected given dataset*********
+2022-01-24 15:45:32,473 :INFO : utilities.customLogger :********** selected given dataset*********
+2022-01-24 15:45:32,473 :INFO : utilities.customLogger :********** selected given dataset*********
+2022-01-24 15:45:32,473 :INFO : utilities.customLogger :********** selected given dataset*********
+2022-01-24 15:45:32,473 :INFO : utilities.customLogger :********** selected given dataset*********
+2022-01-24 15:45:32,473 :INFO : utilities.customLogger :********** selected given dataset*********
+2022-01-24 15:45:33,748 :INFO : utilities.customLogger :*****************UPDATED DELIVERY MAIL ***************************
+2022-01-24 15:45:33,748 :INFO : utilities.customLogger :*****************UPDATED DELIVERY MAIL ***************************
+2022-01-24 15:45:33,748 :INFO : utilities.customLogger :*****************UPDATED DELIVERY MAIL ***************************
+2022-01-24 15:45:33,748 :INFO : utilities.customLogger :*****************UPDATED DELIVERY MAIL ***************************
+2022-01-24 15:45:33,748 :INFO : utilities.customLogger :*****************UPDATED DELIVERY MAIL ***************************
+2022-01-24 15:45:33,748 :INFO : utilities.customLogger :*****************UPDATED DELIVERY MAIL ***************************
+2022-01-24 15:45:33,748 :INFO : utilities.customLogger :*****************UPDATED DELIVERY MAIL ***************************
+2022-01-24 15:45:33,748 :INFO : utilities.customLogger :*****************UPDATED DELIVERY MAIL ***************************
+2022-01-24 15:45:33,748 :INFO : utilities.customLogger :*****************UPDATED DELIVERY MAIL ***************************
+2022-01-24 15:45:33,748 :INFO : utilities.customLogger :*****************UPDATED DELIVERY MAIL ***************************
+2022-01-24 15:45:48,601 :INFO : utilities.customLogger :**** successfully added campaign name*****
+2022-01-24 15:45:48,601 :INFO : utilities.customLogger :**** successfully added campaign name*****
+2022-01-24 15:45:48,601 :INFO : utilities.customLogger :**** successfully added campaign name*****
+2022-01-24 15:45:48,601 :INFO : utilities.customLogger :**** successfully added campaign name*****
+2022-01-24 15:45:48,601 :INFO : utilities.customLogger :**** successfully added campaign name*****
+2022-01-24 15:45:48,601 :INFO : utilities.customLogger :**** successfully added campaign name*****
+2022-01-24 15:45:48,601 :INFO : utilities.customLogger :**** successfully added campaign name*****
+2022-01-24 15:45:48,601 :INFO : utilities.customLogger :**** successfully added campaign name*****
+2022-01-24 15:45:48,601 :INFO : utilities.customLogger :**** successfully added campaign name*****
+2022-01-24 15:45:48,601 :INFO : utilities.customLogger :**** successfully added campaign name*****
+2022-01-24 15:45:48,601 :INFO : utilities.customLogger :*****Testcase is passed*******
+2022-01-24 15:45:48,601 :INFO : utilities.customLogger :*****Testcase is passed*******
+2022-01-24 15:45:48,601 :INFO : utilities.customLogger :*****Testcase is passed*******
+2022-01-24 15:45:48,601 :INFO : utilities.customLogger :*****Testcase is passed*******
+2022-01-24 15:45:48,601 :INFO : utilities.customLogger :*****Testcase is passed*******
+2022-01-24 15:45:48,601 :INFO : utilities.customLogger :*****Testcase is passed*******
+2022-01-24 15:45:48,601 :INFO : utilities.customLogger :*****Testcase is passed*******
+2022-01-24 15:45:48,601 :INFO : utilities.customLogger :*****Testcase is passed*******
+2022-01-24 15:45:48,601 :INFO : utilities.customLogger :*****Testcase is passed*******
+2022-01-24 15:45:48,601 :INFO : utilities.customLogger :*****Testcase is passed*******
+2022-01-24 15:46:03,380 :INFO : utilities.customLogger :******* ADD CASE DETAILS added  SUCCESSFULLY *******
+2022-01-24 15:46:03,380 :INFO : utilities.customLogger :******* ADD CASE DETAILS added  SUCCESSFULLY *******
+2022-01-24 15:46:03,380 :INFO : utilities.customLogger :******* ADD CASE DETAILS added  SUCCESSFULLY *******
+2022-01-24 15:46:03,380 :INFO : utilities.customLogger :******* ADD CASE DETAILS added  SUCCESSFULLY *******
+2022-01-24 15:46:03,380 :INFO : utilities.customLogger :******* ADD CASE DETAILS added  SUCCESSFULLY *******
+2022-01-24 15:46:03,380 :INFO : utilities.customLogger :******* ADD CASE DETAILS added  SUCCESSFULLY *******
+2022-01-24 15:46:03,380 :INFO : utilities.customLogger :******* ADD CASE DETAILS added  SUCCESSFULLY *******
+2022-01-24 15:46:03,380 :INFO : utilities.customLogger :******* ADD CASE DETAILS added  SUCCESSFULLY *******
+2022-01-24 15:46:03,380 :INFO : utilities.customLogger :******* ADD CASE DETAILS added  SUCCESSFULLY *******
+2022-01-24 15:46:03,380 :INFO : utilities.customLogger :******* ADD CASE DETAILS added  SUCCESSFULLY *******
+2022-01-24 15:49:28,101 :INFO : utilities.customLogger :************ Setup Test_le_Home title **************
+2022-01-24 15:49:28,102 :INFO : utilities.customLogger :************test_le_Tc001_hometitle started**************
+2022-01-24 15:49:35,304 :INFO : utilities.customLogger :******** Homepage found *********
+2022-01-24 15:49:35,304 :INFO : utilities.customLogger :*************Home page Title Testcase Passed********************
+2022-01-24 15:49:58,857 :INFO : utilities.customLogger :******setup Completed******
+2022-01-24 15:50:02,519 :INFO : utilities.customLogger :*************** URL is Given ***********************
+2022-01-24 15:50:09,534 :INFO : utilities.customLogger :***********Login Successfully Completed****************
+2022-01-24 15:50:29,992 :INFO : utilities.customLogger :**********Test_008_searchcase*********
+2022-01-24 15:50:29,992 :INFO : utilities.customLogger :********** go through legalplex website started*********
+2022-01-24 15:50:39,920 :INFO : utilities.customLogger :*****************SUCCESSFULLY LOGIN INTO LEGAL PLEX WEBPORTAL.******************************
+2022-01-24 15:50:39,920 :INFO : utilities.customLogger :**********object is created*********
+2022-01-24 15:50:43,029 :INFO : utilities.customLogger :********** selected given dataset*********
+2022-01-24 15:50:49,891 :INFO : utilities.customLogger :**************Testcase is passed**********************
+2022-01-24 15:51:08,274 :INFO : utilities.customLogger :**********Test_AddCase*********
+2022-01-24 15:51:08,274 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-24 15:51:17,391 :INFO : utilities.customLogger :**************Successfully Login Into Legal plex Webportal*************************
+2022-01-24 15:51:56,301 :INFO : utilities.customLogger :******* ADD CASE DETAILS added  SUCCESSFULLY *******
+2022-01-24 15:51:59,898 :INFO : utilities.customLogger :*********add case success **************
+2022-01-24 15:51:59,898 :INFO : utilities.customLogger :*********Testcase passed**************
+2022-01-24 15:52:21,380 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:52:29,191 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:52:37,842 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:53:57,437 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:54:04,333 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:54:12,233 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:54:35,841 :INFO : utilities.customLogger :**** successfully added new person *****
+2022-01-24 15:54:35,841 :INFO : utilities.customLogger :*****Testcase is passed*******
+2022-01-24 15:55:05,382 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:55:13,916 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:55:21,736 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:55:41,057 :INFO : utilities.customLogger :**** successfully clear person details *****
+2022-01-24 15:55:41,057 :INFO : utilities.customLogger :*****Testcase is passed*******
+2022-01-24 15:56:04,195 :INFO : utilities.customLogger :**********Test_029_searchcase*********
+2022-01-24 15:56:04,195 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-24 15:56:12,146 :INFO : utilities.customLogger :****************SUCCESSFULLY LOGIN INTO LEGALPLEX WEBPORTAL*******************
+2022-01-24 15:56:16,283 :INFO : utilities.customLogger :*****************UPDATED DELIVERY MAIL ***************************
+2022-01-24 15:56:20,578 :INFO : utilities.customLogger :***************** DELIVERY MAIL IS CHANGED SUCCESSFULLY***************************
+2022-01-24 15:56:39,476 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:56:47,037 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:56:55,193 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:57:09,255 :INFO : utilities.customLogger :***********successfully updated Leads on demand*******************
+2022-01-24 15:57:09,255 :INFO : utilities.customLogger :***********Testcase is Passed***************************
+2022-01-24 15:57:35,016 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:57:41,941 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:57:50,407 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:57:50,407 :INFO : utilities.customLogger :******test_Tc036_campaign Testcase started **********
+2022-01-24 15:58:04,671 :INFO : utilities.customLogger :**** successfully added campaign name*****
+2022-01-24 15:58:04,671 :INFO : utilities.customLogger :*****Testcase is passed*******
+2022-01-24 15:58:24,442 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 15:58:31,144 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 15:58:39,204 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 15:58:39,204 :INFO : utilities.customLogger :******test_Tc038_campaign Testcase started **********
+2022-01-24 15:58:54,940 :INFO : utilities.customLogger :**** successfully added campaign Setlimits *****
+2022-01-24 15:58:54,940 :INFO : utilities.customLogger :*****Testcase is passed*******
+2022-01-24 16:01:27,549 :INFO : utilities.customLogger :************ Setup Test_le_Home title **************
+2022-01-24 16:01:27,549 :INFO : utilities.customLogger :************test_le_Tc001_hometitle started**************
+2022-01-24 16:01:34,657 :INFO : utilities.customLogger :******** Homepage found *********
+2022-01-24 16:01:34,657 :INFO : utilities.customLogger :*************Home page Title Testcase Passed********************
+2022-01-24 16:04:28,746 :INFO : utilities.customLogger :******setup Completed******
+2022-01-24 16:04:30,529 :INFO : utilities.customLogger :*************** URL is Given ***********************
+2022-01-24 16:04:36,298 :INFO : utilities.customLogger :***********Login Successfully Completed****************
+2022-01-24 16:06:40,027 :INFO : utilities.customLogger :************ Setup Test_le_Home title **************
+2022-01-24 16:06:40,027 :INFO : utilities.customLogger :************test_le_Tc001_hometitle started**************
+2022-01-24 16:06:47,144 :INFO : utilities.customLogger :******** Homepage found *********
+2022-01-24 16:06:47,144 :INFO : utilities.customLogger :*************Home page Title Testcase Passed********************
+2022-01-24 16:08:38,395 :INFO : utilities.customLogger :************ Setup Test_le_Home title **************
+2022-01-24 16:08:38,395 :INFO : utilities.customLogger :************test_le_Tc001_hometitle started**************
+2022-01-24 16:08:45,513 :INFO : utilities.customLogger :******** Homepage found *********
+2022-01-24 16:08:45,513 :INFO : utilities.customLogger :*************Home page Title Testcase Passed********************
+2022-01-24 16:20:24,677 :INFO : utilities.customLogger :************ Setup Test_le_Home title **************
+2022-01-24 16:20:24,677 :INFO : utilities.customLogger :************test_le_Tc001_hometitle started**************
+2022-01-24 16:20:31,794 :INFO : utilities.customLogger :******** Homepage found *********
+2022-01-24 16:20:31,794 :INFO : utilities.customLogger :*************Home page Title Testcase Passed********************
+2022-01-24 16:24:44,641 :INFO : utilities.customLogger :************ Setup Test_le_Home title **************
+2022-01-24 16:24:44,641 :INFO : utilities.customLogger :************test_le_Tc001_hometitle started**************
+2022-01-24 16:24:51,763 :INFO : utilities.customLogger :******** Homepage found *********
+2022-01-24 16:24:51,764 :INFO : utilities.customLogger :*************Home page Title Testcase Passed********************
+2022-01-24 16:26:57,342 :INFO : utilities.customLogger :******setup Completed******
+2022-01-24 16:26:59,144 :INFO : utilities.customLogger :*************** URL is Given ***********************
+2022-01-24 16:27:05,033 :INFO : utilities.customLogger :***********Login Successfully Completed****************
+2022-01-24 16:31:59,530 :INFO : utilities.customLogger :******setup Completed******
+2022-01-24 16:32:03,057 :INFO : utilities.customLogger :*************** URL is Given ***********************
+2022-01-24 16:32:08,842 :INFO : utilities.customLogger :***********Login Successfully Completed****************
+2022-01-24 16:40:12,156 :INFO : utilities.customLogger :******setup Completed******
+2022-01-24 16:40:16,022 :INFO : utilities.customLogger :*************** URL is Given ***********************
+2022-01-24 16:40:21,809 :INFO : utilities.customLogger :***********Login Successfully Completed****************
+2022-01-24 16:50:49,421 :INFO : utilities.customLogger :******setup Completed******
+2022-01-24 16:50:51,689 :INFO : utilities.customLogger :*************** URL is Given ***********************
+2022-01-24 16:50:57,638 :INFO : utilities.customLogger :***********Login Successfully Completed****************
+2022-01-24 16:58:41,393 :INFO : utilities.customLogger :******setup Completed******
+2022-01-24 16:58:43,718 :INFO : utilities.customLogger :*************** URL is Given ***********************
+2022-01-24 16:58:49,500 :INFO : utilities.customLogger :***********Login Successfully Completed****************
+2022-01-24 17:24:14,161 :INFO : utilities.customLogger :******setup Completed******
+2022-01-24 17:24:19,077 :INFO : utilities.customLogger :*************** URL is Given ***********************
+2022-01-24 17:24:26,862 :INFO : utilities.customLogger :***********Login Successfully Completed****************
+2022-01-24 17:27:06,312 :INFO : utilities.customLogger :******setup Completed******
+2022-01-24 17:27:07,700 :INFO : utilities.customLogger :*************** URL is Given ***********************
+2022-01-24 17:27:13,468 :INFO : utilities.customLogger :***********Login Successfully Completed****************
+2022-01-24 18:50:35,620 :INFO : utilities.customLogger :************ Setup Test_le_Home title **************
+2022-01-24 18:50:35,620 :INFO : utilities.customLogger :************test_le_Tc001_hometitle started**************
+2022-01-24 18:50:42,735 :INFO : utilities.customLogger :******** Homepage found *********
+2022-01-24 18:50:42,735 :INFO : utilities.customLogger :*************Home page Title Testcase Passed********************
+2022-01-24 18:51:02,831 :INFO : utilities.customLogger :******setup Completed******
+2022-01-24 18:51:05,356 :INFO : utilities.customLogger :*************** URL is Given ***********************
+2022-01-24 18:51:11,112 :INFO : utilities.customLogger :***********Login Successfully Completed****************
+2022-01-24 18:52:49,642 :INFO : utilities.customLogger :**********Test_008_searchcase*********
+2022-01-24 18:52:49,642 :INFO : utilities.customLogger :********** go through legalplex website started*********
+2022-01-24 18:52:56,832 :INFO : utilities.customLogger :*****************SUCCESSFULLY LOGIN INTO LEGAL PLEX WEBPORTAL.******************************
+2022-01-24 18:52:56,832 :INFO : utilities.customLogger :**********object is created*********
+2022-01-24 18:52:59,946 :INFO : utilities.customLogger :********** selected given dataset*********
+2022-01-24 18:53:06,848 :INFO : utilities.customLogger :**************Testcase is passed**********************
+2022-01-24 18:53:29,390 :INFO : utilities.customLogger :**********Test_AddCase*********
+2022-01-24 18:53:29,390 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-24 18:53:35,044 :INFO : utilities.customLogger :**************Successfully Login Into Legal plex Webportal*************************
+2022-01-24 18:54:12,231 :INFO : utilities.customLogger :******* ADD CASE DETAILS added  SUCCESSFULLY *******
+2022-01-24 18:54:16,113 :INFO : utilities.customLogger :*********add case success **************
+2022-01-24 18:54:16,113 :INFO : utilities.customLogger :*********Testcase passed**************
+2022-01-24 18:54:48,151 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 18:54:54,798 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 18:55:01,562 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 18:55:26,016 :INFO : utilities.customLogger :**** successfully added new person *****
+2022-01-24 18:55:26,016 :INFO : utilities.customLogger :*****Testcase is passed*******
+2022-01-24 18:56:20,781 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 18:56:27,571 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 18:56:34,329 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 18:56:58,612 :INFO : utilities.customLogger :**** successfully added new person *****
+2022-01-24 18:56:58,628 :INFO : utilities.customLogger :*****Testcase is passed*******
+2022-01-24 18:57:29,826 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 18:57:36,282 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 18:57:43,062 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 18:59:06,458 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 18:59:13,776 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 18:59:20,537 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 18:59:46,744 :INFO : utilities.customLogger :**** successfully clear person details *****
+2022-01-24 18:59:46,744 :INFO : utilities.customLogger :*****Testcase is passed*******
+2022-01-24 19:00:10,292 :INFO : utilities.customLogger :**********Test_029_searchcase*********
+2022-01-24 19:00:10,292 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-24 19:00:17,568 :INFO : utilities.customLogger :****************SUCCESSFULLY LOGIN INTO LEGALPLEX WEBPORTAL*******************
+2022-01-24 19:00:20,377 :INFO : utilities.customLogger :*****************UPDATED DELIVERY MAIL ***************************
+2022-01-24 19:00:24,795 :INFO : utilities.customLogger :***************** DELIVERY MAIL IS CHANGED SUCCESSFULLY***************************
+2022-01-24 19:00:50,418 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 19:00:57,831 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 19:01:04,779 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 19:01:18,839 :INFO : utilities.customLogger :***********successfully updated Leads on demand*******************
+2022-01-24 19:01:18,839 :INFO : utilities.customLogger :***********Testcase is Passed***************************
+2022-01-24 19:02:04,737 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 19:02:12,407 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 19:02:19,174 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 19:02:19,176 :INFO : utilities.customLogger :******test_Tc036_campaign Testcase started **********
+2022-01-24 19:02:35,651 :INFO : utilities.customLogger :**** successfully added campaign name*****
+2022-01-24 19:02:35,651 :INFO : utilities.customLogger :*****Testcase is passed*******
+2022-01-24 19:02:59,508 :INFO : utilities.customLogger :******setup Started******
+2022-01-24 19:03:05,903 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-24 19:03:12,675 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-24 19:03:12,678 :INFO : utilities.customLogger :******test_Tc038_campaign Testcase started **********
+2022-01-24 19:03:30,057 :INFO : utilities.customLogger :**** successfully added campaign Setlimits *****
+2022-01-24 19:03:30,068 :INFO : utilities.customLogger :*****Testcase is passed*******

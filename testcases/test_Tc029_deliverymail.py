@@ -49,9 +49,11 @@ class Test_TC029_Deliverymail:
          self.logger.info("***************** DELIVERY MAIL IS CHANGED SUCCESSFULLY***************************")
          time.sleep(2)
          self.le.logoutclick()
+         self.driver.close()
         else:
             allure.attach(self.driver.get_screenshot_as_png(), name="DELIVERY MAIL NOT CHANGED",
                           attachment_type=AttachmentType.PNG)
             self.logger.info("***************** DELIVERY MAIL IS NOT CHANGED ***************************")
             assert False
-        self.driver.close()
+            self.driver.close()
+

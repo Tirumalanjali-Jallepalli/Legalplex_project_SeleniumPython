@@ -55,12 +55,14 @@ class Test_TC008_Searchcase:
             self.logger.info("**************Testcase is passed**********************")
             print('testcase is passed')
             self.le.logoutclick()
+            time.sleep(2)
+            self.driver.close()
         else:
             print('Testcase is failed')
             self.logger.info("**************Testcase is failed DUE TO ASSERTION ERROR**********************")
             #allure.attach(self.driver.get_screenshot_as_png(),name="given name not found",attachment_type=AttachmentType.PNG)
             assert False
-        self.driver.close()
+            self.driver.close()
 
 
 

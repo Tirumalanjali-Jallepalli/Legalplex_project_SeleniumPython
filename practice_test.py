@@ -3,31 +3,53 @@ from webdriver_manager.chrome import ChromeDriverManager
 import time
 from selenium.webdriver.common.by import By
 from selenium.webdriver.support.ui import Select
+#driver = webdriver.Ie(executable_path=".\\drivers\\IEDriverServer.exe")
 driver = webdriver.Chrome(ChromeDriverManager().install())
 driver.get("http://d21.dit.dharani.org/")
+driver.maximize_window()
 driver.find_element(By.ID, 'contentMainBody_txtEmailID').send_keys('hr@dharani.co.in')
 driver.find_element(By.ID, 'contentMainBody_txtPassword').send_keys('sdlkvj54hit78')
 driver.find_element(By.ID, 'contentMainBody_btnSubmit').click()
 time.sleep(2)
-driver.find_element(By.XPATH, "//a[@href='mycontacts']//span").click()
+driver.find_element(By.XPATH, "//a[@href='leadslist']//span").click()
 time.sleep(2)
-driver.find_element(By.XPATH, '//*[@id="contentMainbody_lnkAddMyContact"]/span').click()
+driver.find_element(By.ID,"contentMainbody_btnVacationScheduler").click()
 time.sleep(2)
-driver.find_element(By.ID, "personlnk").click()
+driver.find_element(By.ID,"contentbody_txtStartDate").click()
+time.sleep(5)
+#driver.find_element(By.ID, 'contentbody_ajxCalStartDate_nextArrow').click()
+#time.sleep(3)
+elements=driver.find_elements(By.XPATH, "//table//tbody[@id='contentbody_ajxCalStartDate_daysBody']//td[@class!='ajax__calendar_other']//div")
 time.sleep(2)
+for ele in elements:
+    time.sleep(1)
+    print(ele.text)
+
+
+
+
+
+
+
+# driver.find_element(By.XPATH, "//a[@href='mycontacts']//span").click()
+# time.sleep(2)
+# driver.find_element(By.XPATH, '//*[@id="contentMainbody_lnkAddMyContact"]/span').click()
+# time.sleep(2)
+# driver.find_element(By.ID, "personlnk").click()
+# time.sleep(2)
 
 
 #driver.find_element(By.XPATH, '//*[@id="pnlMyContactsAdd-info"]/div/table/tbody/tr[2]/td[2]/div[1]/div/a').click() #mounth
 #driver.find_element(By.XPATH, '//*[@id="pnlMyContactsAdd-info"]/div/table/tbody/tr[2]/td[2]/div[2]/div/a').click()  #day
-driver.find_element(By.XPATH, '//*[@id="pnlMyContactsAdd-info"]/div/table/tbody/tr[2]/td[2]/div[3]/div/a').click()
-time.sleep(2)
-all_mounths = driver.find_elements(By.XPATH, "//table[@class='cd_table']//tbody//ul//li//a[@href='#']")
-for mounth in all_mounths:
-    print(mounth.text)
-    if mounth.text == '1997':
-        mounth.click()
-        time.sleep(5)
-        break
+# driver.find_element(By.XPATH, '//*[@id="pnlMyContactsAdd-info"]/div/table/tbody/tr[2]/td[2]/div[3]/div/a').click()
+# time.sleep(2)
+# all_mounths = driver.find_elements(By.XPATH, "//table[@class='cd_table']//tbody//ul//li//a[@href='#']")
+# for mounth in all_mounths:
+#     print(mounth.text)
+#     if mounth.text == '1997':
+#         mounth.click()
+#         time.sleep(5)
+#         break
 
 # def clkonday(self,'12'):
 #         all_days=self.driver.find_elements(By.XPATH, self.drp_sele_day_xpath)
@@ -55,7 +77,7 @@ for mounth in all_mounths:
 #     print(ele.text)
 
 
-print('for loop is not executed')
+#print('for loop is not executed')
 
 # to select dates belongs to same mounths  //table//tbody[@id='contentbody_ajxCalStartDate_daysBody']//td[@class!='ajax__calendar_other']
 #time.sleep(5)

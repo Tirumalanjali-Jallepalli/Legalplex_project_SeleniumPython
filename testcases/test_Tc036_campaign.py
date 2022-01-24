@@ -49,6 +49,7 @@ class Test_Tc036_campaign:
             self.logger.info("*****Testcase is passed*******")
             time.sleep(2)
             self.le.logoutclick()
+            self.driver.close()
 
         else:
             allure.attach(self.driver.get_screenshot_as_png(), name="unable to add campaignname",
@@ -57,7 +58,7 @@ class Test_Tc036_campaign:
             self.logger.info("***********Testcase is Failed***************************")
             time.sleep(2)
             assert False
-        self.driver.close()
+            self.driver.close()
 
 
 

@@ -37,10 +37,12 @@ class Test_002_login:
                               attachment_type=AttachmentType.PNG)
             # self.driver.save_screenshot(".\\screenshots" + "\\loginsuccess_page.png")
             self.le.logoutclick()
+            self.driver.close()
         else:
              allure.attach(self.driver.get_screenshot_as_png(), name="loginfailed",
                 attachment_type=AttachmentType.PNG)
             # self.driver.save_screenshot(".\\screenshots" + "\\loginfail_page.png")
              self.logger.error("**********Login Failed************")
              assert False
-        self.driver.close()
+             self.driver.close()
+

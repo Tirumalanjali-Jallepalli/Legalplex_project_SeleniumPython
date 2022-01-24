@@ -33,4 +33,8 @@ class Test_Home:
             self.logger.warning("******** Homepage not found *********")
             self.logger.warning("**************Home Page Title Testcase is Failed***********************")
             assert False
+            self.driver.close()
+
+
+
 

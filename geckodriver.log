@@ -1137,3 +1137,811 @@ DevTools listening on ws://localhost:55972/devtools/browser/48b1fd30-dfdb-4140-a
 JavaScript warning: http://d21.dit.dharani.org/js/jqueryLeadsList.js?ID=12113, line 92: unreachable code after return statement
 JavaScript error: http://d21.dit.dharani.org/Logout, line 174: ReferenceError: windows is not defined
 1642670016743	Marionette	INFO	Stopped listening on port 55979
+1643017200542	geckodriver	INFO	Listening on 127.0.0.1:49861
+1643017203561	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "49862" "-no-remote" "-profile" "C:\\Users\\GOVIND~1.ANN\\AppData\\Local\\Temp\\rust_mozprofileEfKQ93"
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643017210333	Marionette	INFO	Marionette enabled
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\govinda.annapareddy\\AppData\\Local\\Temp\\rust_mozprofileEfKQ93\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:49862/devtools/browser/ff3ff17c-5b18-4c1e-ba54-cc043592760c
+1643017224528	Marionette	INFO	Listening on port 49869
+console.error: Region.jsm: "Error fetching region" (new Error("TIMEOUT", "resource://gre/modules/Region.jsm", 772))
+console.error: Region.jsm: "Failed to fetch region" (new Error("TIMEOUT", "resource://gre/modules/Region.jsm", 419))
+1643017224967	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+1643017236849	Marionette	INFO	Stopped listening on port 49869
+[Parent 1028, IPC I/O Parent] WARNING: file /builds/worker/checkouts/gecko/ipc/chromium/src/base/process_util_win.cc:167
+1643017238289	geckodriver	INFO	Listening on 127.0.0.1:49947
+1643017241331	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "49948" "-no-remote" "-profile" "C:\\Users\\GOVIND~1.ANN\\AppData\\Local\\Temp\\rust_mozprofileRO9JVd"
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643017242520	Marionette	INFO	Marionette enabled
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\govinda.annapareddy\\AppData\\Local\\Temp\\rust_mozprofileRO9JVd\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:49948/devtools/browser/c7efe6c5-334b-4821-923e-1a3229101454
+1643017245303	Marionette	INFO	Listening on port 49955
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643017245539	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+1643017378010	Marionette	INFO	Stopped listening on port 49955
+JavaScript error: chrome://remote/content/marionette/cert.js, line 55: NS_ERROR_NOT_AVAILABLE: Component returned failure code: 0x80040111 (NS_ERROR_NOT_AVAILABLE) [nsICertOverrideService.setDisableAllSecurityChecksAndLetAttackersInterceptMyData]
+X1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643017264295	Marionette	INFO	Marionette enabled
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\govinda.annapareddy\\AppData\\Local\\Temp\\rust_mozprofileAt6Q7b\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:50022/devtools/browser/2a850936-9bdf-4667-a080-23841a4643e0
+1643017266970	Marionette	INFO	Listening on port 50028
+1643017267041	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+console.error: Region.jsm: "Error fetching region" (new Error("TIMEOUT", "resource://gre/modules/Region.jsm", 772))
+console.error: Region.jsm: "Failed to fetch region" (new Error("TIMEOUT", "resource://gre/modules/Region.jsm", 419))
+1643017376153	Marionette	INFO	Stopped listening on port 50028
+console.warn: TopSitesFeed: Failed to fetch data from Contile server: NetworkError when attempting to fetch resource.
+JavaScript error: chrome://remote/content/marionette/cert.js, line 55: NS_ERROR_NOT_AVAILABLE: Component returned failure code: 0x80040111 (NS_ERROR_NOT_AVAILABLE) [nsICertOverrideService.setDisableAllSecurityChecksAndLetAttackersInterceptMyData]
+onette	INFO	Marionette enabled
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\govinda.annapareddy\\AppData\\Local\\Temp\\rust_mozprofilexfy6BP\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:50096/devtools/browser/ab5dd146-0e9b-48f8-9245-9dc692e09103
+1643017289599	Marionette	INFO	Listening on port 50102
+1643017289889	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+JavaScript error: http://d21.dit.dharani.org/Logout, line 174: ReferenceError: windows is not defined
+1643017297786	Marionette	INFO	Stopped listening on port 50102
+1643017298678	geckodriver	INFO	Listening on 127.0.0.1:50165
+1643017301679	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "50166" "-no-remote" "-profile" "C:\\Users\\GOVIND~1.ANN\\AppData\\Local\\Temp\\rust_mozprofilePN7t6A"
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643017302076	Marionette	INFO	Marionette enabled
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\govinda.annapareddy\\AppData\\Local\\Temp\\rust_mozprofilePN7t6A\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:50166/devtools/browser/2ac74424-b199-4cae-8a64-a57a333e76eb
+1643017304736	Marionette	INFO	Listening on port 50172
+1643017304991	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+JavaScript error: http://d21.dit.dharani.org/Logout, line 174: ReferenceError: windows is not defined
+1643017323183	Marionette	INFO	Stopped listening on port 50172
+1643017324099	geckodriver	INFO	Listening on 127.0.0.1:50247
+1643017327124	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "50248" "-no-remote" "-profile" "C:\\Users\\GOVIND~1.ANN\\AppData\\Local\\Temp\\rust_mozprofileCt0B1V"
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643017327462	Marionette	INFO	Marionette enabled
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\govinda.annapareddy\\AppData\\Local\\Temp\\rust_mozprofileCt0B1V\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:50248/devtools/browser/440764bb-0263-418d-9b3d-7e33a868b0a7
+1643017330095	Marionette	INFO	Listening on port 50256
+1643017330269	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+console.error: Region.jsm: "Error fetching region" (new Error("TIMEOUT", "resource://gre/modules/Region.jsm", 772))
+console.error: Region.jsm: "Failed to fetch region" (new Error("TIMEOUT", "resource://gre/modules/Region.jsm", 419))
+1643017373023	Marionette	INFO	Stopped listening on port 50256
+console.warn: TopSitesFeed: Failed to fetch data from Contile server: NetworkError when attempting to fetch resource.
+JavaScript error: chrome://remote/content/marionette/cert.js, line 55: NS_ERROR_NOT_AVAILABLE: Component returned failure code: 0x80040111 (NS_ERROR_NOT_AVAILABLE) [nsICertOverrideService.setDisableAllSecurityChecksAndLetAttackersInterceptMyData]
+1643017373928	geckodriver	INFO	Listening on 127.0.0.1:50335
+1643017376974	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "50336" "-no-remote" "-profile" "C:\\Users\\GOVIND~1.ANN\\AppData\\Local\\Temp\\rust_mozprofileshKRTa"
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643017377349	Marionette	INFO	Marionette enabled
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\govinda.annapareddy\\AppData\\Local\\Temp\\rust_mozprofileshKRTa\\search.json.mozlz4", (void 0)))
+JavaScript error: resource://activity-stream/lib/ActivityStreamPrefs.jsm, line 27: NS_ERROR_ILLEGAL_VALUE: Component returned failure code: 0x80070057 (NS_ERROR_ILLEGAL_VALUE) [nsIPrefBranch.removeObserver]
+console.warn: TopSitesFeed: Failed to fetch data from Contile server: NetworkError when attempting to fetch resource.
+console.error: Region.jsm: "Error fetching region" (new TypeError("NetworkError when attempting to fetch resource.", ""))
+console.error: Region.jsm: "Failed to fetch region" (new Error("NO_RESULT", "resource://gre/modules/Region.jsm", 419))
+console.log: "RemoteSettingsWorker error: AbortError: IndexedDB:  execute() A request was aborted, for example through a call to IDBTransaction.abort."
+console.error: "Could not load engine google@search.mozilla.org: [Exception... \"AddonManager is not initialized\"  nsresult: \"0xc1f30001 (NS_ERROR_NOT_INITIALIZED)\"  location: \"JS frame :: resource://gre/modules/AddonManager.jsm :: installBuiltinAddon :: line 2541\"  data: no]"
+console.error: "Could not load engine amazondotcom@search.mozilla.org: [Exception... \"AddonManager is not initialized\"  nsresult: \"0xc1f30001 (NS_ERROR_NOT_INITIALIZED)\"  location: \"JS frame :: resource://gre/modules/AddonManager.jsm :: installBuiltinAddon :: line 2541\"  data: no]"
+console.error: "Could not load engine wikipedia@search.mozilla.org: [Exception... \"AddonManager is not initialized\"  nsresult: \"0xc1f30001 (NS_ERROR_NOT_INITIALIZED)\"  location: \"JS frame :: resource://gre/modules/AddonManager.jsm :: installBuiltinAddon :: line 2541\"  data: no]"
+console.error: "Could not load engine bing@search.mozilla.org: [Exception... \"AddonManager is not initialized\"  nsresult: \"0xc1f30001 (NS_ERROR_NOT_INITIALIZED)\"  location: \"JS frame :: resource://gre/modules/AddonManager.jsm :: installBuiltinAddon :: line 2541\"  data: no]"
+console.error: "Could not load engine ddg@search.mozilla.org: [Exception... \"AddonManager is not initialized\"  nsresult: \"0xc1f30001 (NS_ERROR_NOT_INITIALIZED)\"  location: \"JS frame :: resource://gre/modules/AddonManager.jsm :: installBuiltinAddon :: line 2541\"  data: no]"
+console.warn: SearchService: "_init: abandoning init due to shutting down"
+JavaScript error: resource://gre/modules/AsyncShutdown.jsm, line 575: uncaught exception: 2147500036
+JavaScript error: resource://gre/modules/AsyncShutdown.jsm, line 575: uncaught exception: 2147500036
+JavaScript error: resource://gre/modules/AsyncShutdown.jsm, line 575: uncaught exception: 2147500036
+JavaScript error: resource://gre/modules/AsyncShutdown.jsm, line 575: uncaught exception: 2147500036
+console.log: "RemoteSettingsWorker error: Error: Can't import when we've started shutting down."
+console.log: "RemoteSettingsWorker error: Error: Can't import when we've started shutting down."
+JavaScript error: resource://gre/modules/AsyncShutdown.jsm, line 575: uncaught exception: 2147500036
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643017383582	geckodriver	INFO	Listening on 127.0.0.1:50364
+1643017386624	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "50365" "-no-remote" "-profile" "C:\\Users\\GOVIND~1.ANN\\AppData\\Local\\Temp\\rust_mozprofilex5V0LO"
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643017386974	Marionette	INFO	Marionette enabled
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\govinda.annapareddy\\AppData\\Local\\Temp\\rust_mozprofilex5V0LO\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:50365/devtools/browser/3b99dc47-66be-438f-867b-e4a1049f81c7
+1643017389620	Marionette	INFO	Listening on port 50371
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643017389780	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+1643017400239	Marionette	INFO	Stopped listening on port 50371
+console.warn: TopSitesFeed: Failed to fetch data from Contile server: NetworkError when attempting to fetch resource.
+JavaScript error: chrome://remote/content/marionette/cert.js, line 55: NS_ERROR_NOT_AVAILABLE: Component returned failure code: 0x80040111 (NS_ERROR_NOT_AVAILABLE) [nsICertOverrideService.setDisableAllSecurityChecksAndLetAttackersInterceptMyData]
+JavaScript error: resource://gre/modules/Sqlite.jsm, line 950: Error: Connection is not open.
+1643017402484	geckodriver	INFO	Listening on 127.0.0.1:50434
+1643017405620	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "50435" "-no-remote" "-profile" "C:\\Users\\GOVIND~1.ANN\\AppData\\Local\\Temp\\rust_mozprofile6NScOr"
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643017405942	Marionette	INFO	Marionette enabled
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\govinda.annapareddy\\AppData\\Local\\Temp\\rust_mozprofile6NScOr\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:50435/devtools/browser/4cc7417b-0c3c-4d4c-ba19-b32f4b41cfa7
+1643017408396	Marionette	INFO	Listening on port 50442
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643017408804	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+1643017409430	Marionette	INFO	Stopped listening on port 50442
+console.error: Region.jsm: "Error fetching region" (new TypeError("NetworkError when attempting to fetch resource.", ""))
+console.error: Region.jsm: "Failed to fetch region" (new Error("NO_RESULT", "resource://gre/modules/Region.jsm", 419))
+JavaScript error: chrome://remote/content/marionette/cert.js, line 55: NS_ERROR_NOT_AVAILABLE: Component returned failure code: 0x80040111 (NS_ERROR_NOT_AVAILABLE) [nsICertOverrideService.setDisableAllSecurityChecksAndLetAttackersInterceptMyData]
+
+###!!! [Child][RunMessage] Error: Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][RunMessage] Error: Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][RunMessage] Error: Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][RunMessage] Error: Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][RunMessage] Error: Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][RunMessage] Error: Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][RunMessage] Error: Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][RunMessage] Error: Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][RunMessage] Error: Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][RunMessage] Error: Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][RunMessage] Error: Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][RunMessage] Error: Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][RunMessage] Error: Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][RunMessage] Error: Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][RunMessage] Error: Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][RunMessage] Error: Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][RunMessage] Error: Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][RunMessage] Error: Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][RunMessage] Error: Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][RunMessage] Error: Channel closing: too late to send/recv, messages will be lost
+
+JavaScript error: resource://gre/modules/AsyncShutdown.jsm, line 718: Error: Phase "Sqlite.jsm: wait until all connections are closed" is finished, it is too late to register completion condition "protections.sqlite#0: waiting for shutdown"
+1643017414639	geckodriver	INFO	Listening on 127.0.0.1:50480
+1643017417719	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "50481" "-no-remote" "-profile" "C:\\Users\\GOVIND~1.ANN\\AppData\\Local\\Temp\\rust_mozprofilemPbLyR"
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643017418072	Marionette	INFO	Marionette enabled
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\govinda.annapareddy\\AppData\\Local\\Temp\\rust_mozprofilemPbLyR\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:50481/devtools/browser/1aa5a0a5-534c-4012-b325-44a26b46c222
+1643017420793	Marionette	INFO	Listening on port 50487
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643017420898	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+1643017422772	Marionette	INFO	Stopped listening on port 50487
+console.error: Region.jsm: "Error fetching region" (new TypeError("NetworkError when attempting to fetch resource.", ""))
+console.error: Region.jsm: "Failed to fetch region" (new Error("NO_RESULT", "resource://gre/modules/Region.jsm", 419))
+console.warn: TopSitesFeed: Failed to fetch data from Contile server: NetworkError when attempting to fetch resource.
+JavaScript error: chrome://remote/content/marionette/cert.js, line 55: NS_ERROR_NOT_AVAILABLE: Component returned failure code: 0x80040111 (NS_ERROR_NOT_AVAILABLE) [nsICertOverrideService.setDisableAllSecurityChecksAndLetAttackersInterceptMyData]
+1643017601050	geckodriver	INFO	Listening on 127.0.0.1:50626
+1643017604117	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "50627" "-no-remote" "-profile" "C:\\Users\\GOVIND~1.ANN\\AppData\\Local\\Temp\\rust_mozprofile1ceAzT"
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643017604434	Marionette	INFO	Marionette enabled
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\govinda.annapareddy\\AppData\\Local\\Temp\\rust_mozprofile1ceAzT\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:50627/devtools/browser/82fdd55e-7b96-4a46-937e-57f2c4358f8b
+1643017607130	Marionette	INFO	Listening on port 50633
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643017607390	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: http://d21.dit.dharani.org/Logout, line 174: ReferenceError: windows is not defined
+1643017615836	Marionette	INFO	Stopped listening on port 50633
+1643017638095	geckodriver	INFO	Listening on 127.0.0.1:50709
+1643017641147	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "50710" "-no-remote" "-profile" "C:\\Users\\GOVIND~1.ANN\\AppData\\Local\\Temp\\rust_mozprofilepRn2HJ"
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643017641481	Marionette	INFO	Marionette enabled
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\govinda.annapareddy\\AppData\\Local\\Temp\\rust_mozprofilepRn2HJ\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:50710/devtools/browser/46004ec8-32df-4fd7-9ad9-47c46eab4afe
+1643017643911	Marionette	INFO	Listening on port 50716
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643017644327	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.error: Region.jsm: "Error fetching region" (new Error("TIMEOUT", "resource://gre/modules/Region.jsm", 772))
+console.error: Region.jsm: "Failed to fetch region" (new Error("TIMEOUT", "resource://gre/modules/Region.jsm", 419))
+JavaScript error: http://d21.dit.dharani.org/Logout, line 174: ReferenceError: windows is not defined
+1643017662294	Marionette	INFO	Stopped listening on port 50716
+
+###!!! [Child][RunMessage] Error: Channel closing: too late to send/recv, messages will be lost
+
+1643017696897	geckodriver	INFO	Listening on 127.0.0.1:50808
+1643017699966	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "50809" "-no-remote" "-profile" "C:\\Users\\GOVIND~1.ANN\\AppData\\Local\\Temp\\rust_mozprofile8Rhll2"
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643017700290	Marionette	INFO	Marionette enabled
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\govinda.annapareddy\\AppData\\Local\\Temp\\rust_mozprofile8Rhll2\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:50809/devtools/browser/220ca03e-525b-434a-8057-0c4e6e0f8521
+1643017702877	Marionette	INFO	Listening on port 50815
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643017703143	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: http://d21.dit.dharani.org/Logout, line 174: ReferenceError: windows is not defined
+1643017723732	Marionette	INFO	Stopped listening on port 50815
+1643017780776	geckodriver	INFO	Listening on 127.0.0.1:50915
+1643017783830	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "50916" "-no-remote" "-profile" "C:\\Users\\GOVIND~1.ANN\\AppData\\Local\\Temp\\rust_mozprofilekPySwt"
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643017784184	Marionette	INFO	Marionette enabled
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\govinda.annapareddy\\AppData\\Local\\Temp\\rust_mozprofilekPySwt\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:50916/devtools/browser/7a1491d6-a409-4ad0-b69e-57ee284ff341
+1643017786780	Marionette	INFO	Listening on port 50922
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643017787108	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: http://d21.dit.dharani.org/Logout, line 174: ReferenceError: windows is not defined
+1643017838406	Marionette	INFO	Stopped listening on port 50922
+1643017971944	geckodriver	INFO	Listening on 127.0.0.1:51078
+1643017975038	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "51079" "-no-remote" "-profile" "C:\\Users\\GOVIND~1.ANN\\AppData\\Local\\Temp\\rust_mozprofileIyaEsf"
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643017975374	Marionette	INFO	Marionette enabled
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\govinda.annapareddy\\AppData\\Local\\Temp\\rust_mozprofileIyaEsf\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:51079/devtools/browser/983239b9-48f6-4a98-8eb6-8a00d639f4d2
+1643017978068	Marionette	INFO	Listening on port 51086
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643017978430	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: http://d21.dit.dharani.org/Logout, line 174: ReferenceError: windows is not defined
+1643018030271	Marionette	INFO	Stopped listening on port 51086
+1643018130238	geckodriver	INFO	Listening on 127.0.0.1:51224
+1643018133308	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "51225" "-no-remote" "-profile" "C:\\Users\\GOVIND~1.ANN\\AppData\\Local\\Temp\\rust_mozprofilevbi9Au"
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643018133656	Marionette	INFO	Marionette enabled
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\govinda.annapareddy\\AppData\\Local\\Temp\\rust_mozprofilevbi9Au\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:51225/devtools/browser/695d679e-8e03-48c8-a037-f5234e73448d
+1643018136274	Marionette	INFO	Listening on port 51231
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643018136570	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: , line 0: NS_ERROR_NOT_AVAILABLE
+1643019415871	Marionette	INFO	Stopped listening on port 51231
+console.warn: TopSitesFeed: Failed to fetch data from Contile server: NetworkError when attempting to fetch resource.
+JavaScript error: chrome://remote/content/marionette/cert.js, line 55: NS_ERROR_NOT_AVAILABLE: Component returned failure code: 0x80040111 (NS_ERROR_NOT_AVAILABLE) [nsICertOverrideService.setDisableAllSecurityChecksAndLetAttackersInterceptMyData]
+[Parent 5536, IPC I/O Parent] WARNING: file /builds/worker/checkouts/gecko/ipc/chromium/src/base/process_util_win.cc:167
+tch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\govinda.annapareddy\\AppData\\Local\\Temp\\rust_mozprofileV5Xxb2\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:51348/devtools/browser/8520910c-3634-45a0-aee2-eeb37810edfb
+1643018221730	Marionette	INFO	Listening on port 51355
+1643018222013	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+JavaScript error: , line 0: NS_ERROR_NOT_AVAILABLE
+1643019415113	Marionette	INFO	Stopped listening on port 51355
+console.warn: TopSitesFeed: Failed to fetch data from Contile server: NetworkError when attempting to fetch resource.
+JavaScript error: chrome://remote/content/marionette/cert.js, line 55: NS_ERROR_NOT_AVAILABLE: Component returned failure code: 0x80040111 (NS_ERROR_NOT_AVAILABLE) [nsICertOverrideService.setDisableAllSecurityChecksAndLetAttackersInterceptMyData]
+iver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\govinda.annapareddy\\AppData\\Local\\Temp\\rust_mozprofileth1gCl\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:51536/devtools/browser/f57d55e7-d25a-43a5-855d-72377edf7ccc
+1643018445113	Marionette	INFO	Listening on port 51543
+1643018445359	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+JavaScript error: , line 0: NS_ERROR_NOT_AVAILABLE
+1643019414030	Marionette	INFO	Stopped listening on port 51543
+console.warn: TopSitesFeed: Failed to fetch data from Contile server: NetworkError when attempting to fetch resource.
+JavaScript error: chrome://remote/content/marionette/cert.js, line 55: NS_ERROR_NOT_AVAILABLE: Component returned failure code: 0x80040111 (NS_ERROR_NOT_AVAILABLE) [nsICertOverrideService.setDisableAllSecurityChecksAndLetAttackersInterceptMyData]
+iver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\govinda.annapareddy\\AppData\\Local\\Temp\\rust_mozprofile5Nv7Td\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:51749/devtools/browser/cc65c138-eb28-49dd-8092-1ab688ce5a04
+1643018760487	Marionette	INFO	Listening on port 51755
+1643018760861	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+JavaScript error: http://d21.dit.dharani.org/Logout, line 174: ReferenceError: windows is not defined
+1643018804025	Marionette	INFO	Stopped listening on port 51755
+[Parent 12636, IPC I/O Parent] WARNING: file /builds/worker/checkouts/gecko/ipc/chromium/src/base/process_util_win.cc:167
+1643019240099	geckodriver	INFO	Listening on 127.0.0.1:52085
+1643019243147	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "52082" "-no-remote" "-profile" "C:\\Users\\GOVIND~1.ANN\\AppData\\Local\\Temp\\rust_mozprofile5asCE1"
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643019245107	Marionette	INFO	Marionette enabled
+[GFX1-]: Fallback WR to SW-WR + D3D11
+[GFX1-]: Failed to connect GPU process
+[GFX1-]: [D3D11] failed to get compositor device.
+[GFX1-]: Failed to initialize CompositorD3D11 for SWGL: FEATURE_FAILURE_D3D11_NO_DEVICE
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\govinda.annapareddy\\AppData\\Local\\Temp\\rust_mozprofileac3EOu\\search.json.mozlz4", (void 0)))
+[GFX1-]: [D3D11] failed to get compositor device.
+[GFX1-]: Failed to initialize CompositorD3D11 for SWGL: FEATURE_FAILURE_D3D11_NO_DEVICE
+console.error: Region.jsm: "Error fetching region" (new Error("TIMEOUT", "resource://gre/modules/Region.jsm", 772))
+console.error: Region.jsm: "Failed to fetch region" (new Error("TIMEOUT", "resource://gre/modules/Region.jsm", 419))
+DevTools listening on ws://localhost:52080/devtools/browser/9291514d-b2a8-44b5-9c99-a50f1c91d12c
+1643019279540	Marionette	INFO	Listening on port 52118
+1643019282062	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643019412045	Marionette	INFO	Stopped listening on port 52125
+console.warn: TopSitesFeed: Failed to fetch data from Contile server: NetworkError when attempting to fetch resource.
+JavaScript error: c1643019413057	Marionette	INFO	Stopped listening on port 52129
+console.warn: TopSitesFeed: Failed to fetch data from Contile server: NetworkError when attempting to fetch resource.
+JavaScript error: chrome://remote/content/marionette/cert.js, line 55: NS_ERROR_NOT_AVAILABLE: Component returned failure code: 0x80040111 (NS_ERROR_NOT_AVAILABLE) [nsICertOverrideService.setDisableAllSecurityChecksAndLetAttackersInterceptMyData]
+[Parent 6012, IPC I/O Parent] WARNING: file /builds/worker/checkouts/gecko/ipc/chromium/src/base/process_util_win.cc:167
+
+###!!! [Parent][RunMessage] Error: Channel closing: too late to send/recv, messages will be lost
+
+sAndLetAttackersInterceptMyData]
+1643020276952	geckodriver	INFO	Listening on 127.0.0.1:53414
+1643020279996	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "53415" "-no-remote" "-profile" "C:\\Users\\GOVIND~1.ANN\\AppData\\Local\\Temp\\rust_mozprofileeR3fW3"
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643020281447	Marionette	INFO	Marionette enabled
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\govinda.annapareddy\\AppData\\Local\\Temp\\rust_mozprofileeR3fW3\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:53415/devtools/browser/3e561201-7b52-4add-b037-1617135be388
+1643020284425	Marionette	INFO	Listening on port 53420
+1643020284802	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643020294668	Marionette	INFO	Stopped listening on port 53420
+
+###!!! [Child][RunMessage] Error: Channel closing: too late to send/recv, messages will be lost
+
+1643020462232	geckodriver	INFO	Listening on 127.0.0.1:53499
+1643020465308	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "53500" "-no-remote" "-profile" "C:\\Users\\GOVIND~1.ANN\\AppData\\Local\\Temp\\rust_mozprofileEaH1kZ"
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643020465630	Marionette	INFO	Marionette enabled
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\govinda.annapareddy\\AppData\\Local\\Temp\\rust_mozprofileEaH1kZ\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:53500/devtools/browser/4d3d1149-c0b0-4bde-9ad1-b99a51928d61
+1643020468108	Marionette	INFO	Listening on port 53505
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643020468475	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: http://d21.dit.dharani.org/Logout, line 174: ReferenceError: windows is not defined
+1643020476591	Marionette	INFO	Stopped listening on port 53505
+1643020591281	geckodriver	INFO	Listening on 127.0.0.1:53581
+1643020594337	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "53582" "-no-remote" "-profile" "C:\\Users\\GOVIND~1.ANN\\AppData\\Local\\Temp\\rust_mozprofileuduvms"
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643020594665	Marionette	INFO	Marionette enabled
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\govinda.annapareddy\\AppData\\Local\\Temp\\rust_mozprofileuduvms\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:53582/devtools/browser/1afa23c2-7ca5-4885-b50b-74504c53d18c
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643020597628	Marionette	INFO	Listening on port 53587
+1643020598002	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+1643020607155	Marionette	INFO	Stopped listening on port 53587
+
+###!!! [Child][RunMessage] Error: Channel closing: too late to send/recv, messages will be lost
+
+1643020710218	geckodriver	INFO	Listening on 127.0.0.1:53746
+1643020713281	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "53747" "-no-remote" "-profile" "C:\\Users\\GOVIND~1.ANN\\AppData\\Local\\Temp\\rust_mozprofile6QNVHI"
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643020713624	Marionette	INFO	Marionette enabled
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\govinda.annapareddy\\AppData\\Local\\Temp\\rust_mozprofile6QNVHI\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:53747/devtools/browser/5558b784-a646-445b-a244-a7a9d70a8eb4
+1643020716394	Marionette	INFO	Listening on port 53752
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643020716511	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+1643020725526	Marionette	INFO	Stopped listening on port 53752
+1643021414988	geckodriver	INFO	Listening on 127.0.0.1:53939
+1643021418045	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "53940" "-no-remote" "-profile" "C:\\Users\\GOVIND~1.ANN\\AppData\\Local\\Temp\\rust_mozprofilez3s2xp"
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643021418427	Marionette	INFO	Marionette enabled
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\govinda.annapareddy\\AppData\\Local\\Temp\\rust_mozprofilez3s2xp\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:53940/devtools/browser/3838c747-12ea-490f-9a89-6df64ab408b0
+1643021421254	Marionette	INFO	Listening on port 53945
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643021421746	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+1643021431797	Marionette	INFO	Stopped listening on port 53945
+
+###!!! [Parent][MessageChannel] Error: (msgtype=0x39007A,name=PContent::Msg_DestroyBrowsingContextGroup) Closed channel: cannot send/recv
+
+
+###!!! [Child][RunMessage] Error: Channel closing: too late to send/recv, messages will be lost
+
+1643021676536	geckodriver	INFO	Listening on 127.0.0.1:54049
+1643021679599	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "54050" "-no-remote" "-profile" "C:\\Users\\GOVIND~1.ANN\\AppData\\Local\\Temp\\rust_mozprofileInFX5l"
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643021679921	Marionette	INFO	Marionette enabled
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\govinda.annapareddy\\AppData\\Local\\Temp\\rust_mozprofileInFX5l\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:54050/devtools/browser/b8fa6860-0788-4437-aa28-85fda44eb7b0
+1643021682621	Marionette	INFO	Listening on port 54055
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643021682863	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.error: Region.jsm: "Error fetching region" (new Error("TIMEOUT", "resource://gre/modules/Region.jsm", 772))
+console.error: Region.jsm: "Failed to fetch region" (new Error("TIMEOUT", "resource://gre/modules/Region.jsm", 419))
+1643021691767	Marionette	INFO	Stopped listening on port 54055
+
+###!!! [Parent][MessageChannel] Error: (msgtype=0x39007A,name=PContent::Msg_DestroyBrowsingContextGroup) Closed channel: cannot send/recv
+
+
+###!!! [Child][RunMessage] Error: Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x230030,name=PBrowser::Msg___delete__) Channel closing: too late to send/recv, messages will be lost
+
+1643021810796	geckodriver	INFO	Listening on 127.0.0.1:54130
+1643021813873	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "54131" "-no-remote" "-profile" "C:\\Users\\GOVIND~1.ANN\\AppData\\Local\\Temp\\rust_mozprofileXwaEkU"
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643021814227	Marionette	INFO	Marionette enabled
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\govinda.annapareddy\\AppData\\Local\\Temp\\rust_mozprofileXwaEkU\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:54131/devtools/browser/28e5e263-c408-495b-a25f-0f2367890f2f
+1643021816691	Marionette	INFO	Listening on port 54137
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643021817070	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: http://d21.dit.dharani.org/Logout, line 174: ReferenceError: windows is not defined
+1643021825311	Marionette	INFO	Stopped listening on port 54137
+
+###!!! [Parent][MessageChannel] Error: (msgtype=0x39007A,name=PContent::Msg_DestroyBrowsingContextGroup) Closed channel: cannot send/recv
+
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x590008,name=PHttpChannel::Msg_DeletingChannel) Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x230030,name=PBrowser::Msg___delete__) Channel closing: too late to send/recv, messages will be lost
+
+1643022112974	geckodriver	INFO	Listening on 127.0.0.1:54228
+1643022116046	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "54235" "-no-remote" "-profile" "C:\\Users\\GOVIND~1.ANN\\AppData\\Local\\Temp\\rust_mozprofile34vSig"
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643022116383	Marionette	INFO	Marionette enabled
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\govinda.annapareddy\\AppData\\Local\\Temp\\rust_mozprofile34vSig\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:54235/devtools/browser/7ecc1b2c-84d1-4b3b-b087-2c00a40df298
+1643022119023	Marionette	INFO	Listening on port 54241
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643022119251	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: http://d21.dit.dharani.org/Logout, line 174: ReferenceError: windows is not defined
+1643022129168	Marionette	INFO	Stopped listening on port 54241
+1643022605486	geckodriver	INFO	Listening on 127.0.0.1:54448
+1643022608565	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "54449" "-no-remote" "-profile" "C:\\Users\\GOVIND~1.ANN\\AppData\\Local\\Temp\\rust_mozprofilegQqmGR"
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643022608934	Marionette	INFO	Marionette enabled
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\govinda.annapareddy\\AppData\\Local\\Temp\\rust_mozprofilegQqmGR\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:54449/devtools/browser/71463ed8-888d-4d20-9918-238c7e011095
+1643022611610	Marionette	INFO	Listening on port 54454
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643022611879	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: http://d21.dit.dharani.org/Logout, line 174: ReferenceError: windows is not defined
+1643022622095	Marionette	INFO	Stopped listening on port 54454
+1643023242907	geckodriver	INFO	Listening on 127.0.0.1:54625
+1643023245967	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "54626" "-no-remote" "-profile" "C:\\Users\\GOVIND~1.ANN\\AppData\\Local\\Temp\\rust_mozprofilesARXhJ"
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643023246320	Marionette	INFO	Marionette enabled
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\govinda.annapareddy\\AppData\\Local\\Temp\\rust_mozprofilesARXhJ\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:54626/devtools/browser/ac2a7f5b-9e94-4da6-b61b-fe9ba08d944d
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643023248963	Marionette	INFO	Listening on port 54631
+1643023249143	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: http://d21.dit.dharani.org/Logout, line 174: ReferenceError: windows is not defined
+1643023257960	Marionette	INFO	Stopped listening on port 54631
+
+###!!! [Child][RunMessage] Error: Channel closing: too late to send/recv, messages will be lost
+
+1643023714793	geckodriver	INFO	Listening on 127.0.0.1:59471
+1643023717864	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "59472" "-no-remote" "-profile" "C:\\Users\\GOVIND~1.ANN\\AppData\\Local\\Temp\\rust_mozprofileeIhVGM"
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643023718206	Marionette	INFO	Marionette enabled
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\govinda.annapareddy\\AppData\\Local\\Temp\\rust_mozprofileeIhVGM\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:59472/devtools/browser/777336ca-2529-4fd6-8e8f-aa17858d98dc
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643023720910	Marionette	INFO	Listening on port 59477
+1643023721112	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: http://d21.dit.dharani.org/Logout, line 174: ReferenceError: windows is not defined
+1643023729780	Marionette	INFO	Stopped listening on port 59477
+1643025236125	geckodriver	INFO	Listening on 127.0.0.1:54354
+1643025239178	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "54355" "-no-remote" "-profile" "C:\\Users\\GOVIND~1.ANN\\AppData\\Local\\Temp\\rust_mozprofileFNCauI"
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643025239882	Marionette	INFO	Marionette enabled
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\govinda.annapareddy\\AppData\\Local\\Temp\\rust_mozprofileFNCauI\\search.json.mozlz4", (void 0)))
+console.error: Region.jsm: "Error fetching region" (new AbortError("The operation was aborted. ", (void 0), 770))
+console.error: Region.jsm: "Failed to fetch region" (new Error("NO_RESULT", "resource://gre/modules/Region.jsm", 419))
+DevTools listening on ws://localhost:54355/devtools/browser/c7f1f048-29fb-4b46-b948-624710ca3d0c
+1643025253541	Marionette	INFO	Listening on port 54362
+1643025253763	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+JavaScript error: http://d21.dit.dharani.org/Logout, line 174: ReferenceError: windows is not defined
+1643025267647	Marionette	INFO	Stopped listening on port 54362
+[Parent 18588, IPC I/O Parent] WARNING: file /builds/worker/checkouts/gecko/ipc/chromium/src/base/process_util_win.cc:167
+[Parent 18588, IPC I/O Parent] WARNING: file /builds/worker/checkouts/gecko/ipc/chromium/src/base/process_util_win.cc:167
+1643025419196	geckodriver	INFO	Listening on 127.0.0.1:58979
+1643025422267	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "58980" "-no-remote" "-profile" "C:\\Users\\GOVIND~1.ANN\\AppData\\Local\\Temp\\rust_mozprofileYvrstf"
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643025423024	Marionette	INFO	Marionette enabled
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\govinda.annapareddy\\AppData\\Local\\Temp\\rust_mozprofileYvrstf\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:58980/devtools/browser/6e60f46e-3099-40b8-ae6c-e163b3013cf9
+1643025425713	Marionette	INFO	Listening on port 58987
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643025426040	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: http://d21.dit.dharani.org/Logout, line 174: ReferenceError: windows is not defined
+1643025433809	Marionette	INFO	Stopped listening on port 58987
+
+###!!! [Child][RunMessage] Error: Channel closing: too late to send/recv, messages will be lost
+
+1643030426684	geckodriver	INFO	Listening on 127.0.0.1:57783
+1643030429737	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "57784" "-no-remote" "-profile" "C:\\Users\\GOVIND~1.ANN\\AppData\\Local\\Temp\\rust_mozprofilednibD6"
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643030430708	Marionette	INFO	Marionette enabled
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\govinda.annapareddy\\AppData\\Local\\Temp\\rust_mozprofilednibD6\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:57784/devtools/browser/d8c656b3-dd57-4154-ad25-8480aeabd7b5
+1643030433366	Marionette	INFO	Listening on port 57790
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643030433604	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+1643030442740	Marionette	INFO	Stopped listening on port 57790
+1643030456258	geckodriver	INFO	Listening on 127.0.0.1:57860
+1643030459325	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "57861" "-no-remote" "-profile" "C:\\Users\\GOVIND~1.ANN\\AppData\\Local\\Temp\\rust_mozprofileCZiVea"
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643030459688	Marionette	INFO	Marionette enabled
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\govinda.annapareddy\\AppData\\Local\\Temp\\rust_mozprofileCZiVea\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:57861/devtools/browser/9a7058cb-7b33-4602-a0ce-2bebbba91ea5
+1643030462238	Marionette	INFO	Listening on port 57867
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643030462543	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: http://d21.dit.dharani.org/Logout, line 174: ReferenceError: windows is not defined
+1643030471411	Marionette	INFO	Stopped listening on port 57867
+
+###!!! [Child][RunMessage] Error: Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][RunMessage] Error: Channel closing: too late to send/recv, messages will be lost
+
+1643030563071	geckodriver	INFO	Listening on 127.0.0.1:57971
+1643030566159	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "57972" "-no-remote" "-profile" "C:\\Users\\GOVIND~1.ANN\\AppData\\Local\\Temp\\rust_mozprofileJ1ijMz"
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643030566477	Marionette	INFO	Marionette enabled
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\govinda.annapareddy\\AppData\\Local\\Temp\\rust_mozprofileJ1ijMz\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:57972/devtools/browser/b633ec06-bfd6-4021-b216-b15767e310de
+1643030569028	Marionette	INFO	Listening on port 57979
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643030569379	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: http://d21.dit.dharani.org/Logout, line 174: ReferenceError: windows is not defined
+1643030588996	Marionette	INFO	Stopped listening on port 57979
+1643030602888	geckodriver	INFO	Listening on 127.0.0.1:58054
+1643030605945	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "58055" "-no-remote" "-profile" "C:\\Users\\GOVIND~1.ANN\\AppData\\Local\\Temp\\rust_mozprofilet0Jk8X"
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643030606279	Marionette	INFO	Marionette enabled
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\govinda.annapareddy\\AppData\\Local\\Temp\\rust_mozprofilet0Jk8X\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:58055/devtools/browser/7abada9f-cf6c-4e98-909b-793e8c4b1a0d
+1643030608772	Marionette	INFO	Listening on port 58062
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643030609114	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: http://d21.dit.dharani.org/Logout, line 174: ReferenceError: windows is not defined
+1643030659266	Marionette	INFO	Stopped listening on port 58062
+1643030681442	geckodriver	INFO	Listening on 127.0.0.1:58165
+1643030684502	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "58166" "-no-remote" "-profile" "C:\\Users\\GOVIND~1.ANN\\AppData\\Local\\Temp\\rust_mozprofilevxWQ5B"
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643030684820	Marionette	INFO	Marionette enabled
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\govinda.annapareddy\\AppData\\Local\\Temp\\rust_mozprofilevxWQ5B\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:58166/devtools/browser/f1da3fd7-4cf1-4059-907c-a5e57c4456f0
+1643030687567	Marionette	INFO	Listening on port 58173
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643030687872	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: http://d21.dit.dharani.org/Logout, line 174: ReferenceError: windows is not defined
+1643030730191	Marionette	INFO	Stopped listening on port 58173
+1643030773657	geckodriver	INFO	Listening on 127.0.0.1:58277
+1643030776773	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "58278" "-no-remote" "-profile" "C:\\Users\\GOVIND~1.ANN\\AppData\\Local\\Temp\\rust_mozprofilexg15qS"
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643030777094	Marionette	INFO	Marionette enabled
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\govinda.annapareddy\\AppData\\Local\\Temp\\rust_mozprofilexg15qS\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:58278/devtools/browser/dfcd1af4-818a-4c8d-ae2e-9b9f28250ff8
+1643030780021	Marionette	INFO	Listening on port 58285
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643030780510	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: http://d21.dit.dharani.org/Logout, line 174: ReferenceError: windows is not defined
+1643030822802	Marionette	INFO	Stopped listening on port 58285
+
+###!!! [Parent][MessageChannel] Error: (msgtype=0x39007A,name=PContent::Msg_DestroyBrowsingContextGroup) Closed channel: cannot send/recv
+
+
+###!!! [Child][RunMessage] Error: Channel closing: too late to send/recv, messages will be lost
+
+1643030843269	geckodriver	INFO	Listening on 127.0.0.1:58376
+1643030846312	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "58377" "-no-remote" "-profile" "C:\\Users\\GOVIND~1.ANN\\AppData\\Local\\Temp\\rust_mozprofileWrg8FQ"
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643030846689	Marionette	INFO	Marionette enabled
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\govinda.annapareddy\\AppData\\Local\\Temp\\rust_mozprofileWrg8FQ\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:58377/devtools/browser/3e5d86a5-c4b8-43c2-9344-a86e9e24e4c1
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643030849443	Marionette	INFO	Listening on port 58383
+1643030849557	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: , line 0: NS_ERROR_NOT_AVAILABLE
+1:58495
+1643030942508	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "58496" "-no-remote" "-profile" "C:\\Users\\GOVIND~1.ANN\\AppData\\Local\\Temp\\rust_mozprofilenZF7KF"
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643030942858	Marionette	INFO	Marionette enabled
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\govinda.annapareddy\\AppData\\Local\\Temp\\rust_mozprofilenZF7KF\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:58496/devtools/browser/3e4d8b60-6c5f-4546-8543-7b4b2c5dea33
+1643030945726	Marionette	INFO	Listening on port 58502
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643030946179	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: http://d21.dit.dharani.org/Logout, line 174: ReferenceError: windows is not defined
+1643030988914	Marionette	INFO	Stopped listening on port 58502
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x390145,name=PContent::Msg_ScriptError) Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][RunMessage] Error: Channel closing: too late to send/recv, messages will be lost
+
+1643031003771	geckodriver	INFO	Listening on 127.0.0.1:58591
+1643031006821	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "58592" "-no-remote" "-profile" "C:\\Users\\GOVIND~1.ANN\\AppData\\Local\\Temp\\rust_mozprofileuC4LaZ"
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643031007136	Marionette	INFO	Marionette enabled
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\govinda.annapareddy\\AppData\\Local\\Temp\\rust_mozprofileuC4LaZ\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:58592/devtools/browser/ca2c5e16-2678-4a13-af14-74d31452fa94
+1643031009731	Marionette	INFO	Listening on port 58599
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643031010001	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript warning: http://d21.dit.dharani.org/js/jqueryLeadsList.js?ID=12113, line 92: unreachable code after return statement
+JavaScript warning: http://d21.dit.dharani.org/js/jqueryLeadsList.js?ID=12113, line 92: unreachable code after return statement
+JavaScript error: http://d21.dit.dharani.org/Logout, line 174: ReferenceError: windows is not defined
+1643031026963	Marionette	INFO	Stopped listening on port 58599
+
+###!!! [Parent][MessageChannel] Error: (msgtype=0x39007A,name=PContent::Msg_DestroyBrowsingContextGroup) Closed channel: cannot send/recv
+
+
+###!!! [Child][RunMessage] Error: Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x390145,name=PContent::Msg_ScriptError) Channel closing: too late to send/recv, messages will be lost
+
+1643031043869	geckodriver	INFO	Listening on 127.0.0.1:58677
+1643031046894	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "58678" "-no-remote" "-profile" "C:\\Users\\GOVIND~1.ANN\\AppData\\Local\\Temp\\rust_mozprofileu5Pu6A"
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643031047210	Marionette	INFO	Marionette enabled
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\govinda.annapareddy\\AppData\\Local\\Temp\\rust_mozprofileu5Pu6A\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:58678/devtools/browser/9a7b4b1b-0a21-4af8-940d-e7f77e82776b
+1643031049929	Marionette	INFO	Listening on port 58684
+1643031050145	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+JavaScript warning: http://d21.dit.dharani.org/js/jqueryLeadsList.js?ID=12113, line 92: unreachable code after return statement
+JavaScript warning: http://d21.dit.dharani.org/js/jqueryLeadsList.js?ID=12113, line 92: unreachable code after return statement
+JavaScript error: http://d21.dit.dharani.org/Logout, line 174: ReferenceError: windows is not defined
+1643031080995	Marionette	INFO	Stopped listening on port 58684
+1643031118128	geckodriver	INFO	Listening on 127.0.0.1:58779
+1643031121183	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "58780" "-no-remote" "-profile" "C:\\Users\\GOVIND~1.ANN\\AppData\\Local\\Temp\\rust_mozprofileA8VFvT"
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643031121542	Marionette	INFO	Marionette enabled
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\govinda.annapareddy\\AppData\\Local\\Temp\\rust_mozprofileA8VFvT\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:58780/devtools/browser/69b9441f-954c-4d71-bcd2-2295fe2a727a
+1643031124242	Marionette	INFO	Listening on port 58787
+1643031124458	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+JavaScript warning: http://d21.dit.dharani.org/js/jqueryLeadsList.js?ID=12113, line 92: unreachable code after return statement
+JavaScript error: http://cdn.livechatinc.com/tracking.js, line 1: Error: JSONP request failed.
+JavaScript error: http://d21.dit.dharani.org/Logout, line 174: ReferenceError: windows is not defined
+1643031157844	Marionette	INFO	Stopped listening on port 58787
+
+###!!! [Parent][MessageChannel] Error: (msgtype=0x39007A,name=PContent::Msg_DestroyBrowsingContextGroup) Closed channel: cannot send/recv
+
+
+###!!! [Child][RunMessage] Error: Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x590008,name=PHttpChannel::Msg_DeletingChannel) Channel closing: too late to send/recv, messages will be lost
+
+1643031173005	geckodriver	INFO	Listening on 127.0.0.1:58874
+1643031176067	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "58875" "-no-remote" "-profile" "C:\\Users\\GOVIND~1.ANN\\AppData\\Local\\Temp\\rust_mozprofileZPKDW1"
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643031176392	Marionette	INFO	Marionette enabled
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\govinda.annapareddy\\AppData\\Local\\Temp\\rust_mozprofileZPKDW1\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:58875/devtools/browser/c2d00bee-3ce8-4f95-8226-2d26e2d96c63
+1643031178917	Marionette	INFO	Listening on port 58881
+1643031179230	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+JavaScript warning: http://d21.dit.dharani.org/js/jqueryLeadsList.js?ID=12113, line 92: unreachable code after return statement
+JavaScript error: http://d21.dit.dharani.org/Logout, line 174: ReferenceError: windows is not defined
+1643031212236	Marionette	INFO	Stopped listening on port 58881
+[Parent 12884, IPC I/O Parent] WARNING: file /builds/worker/checkouts/gecko/ipc/chromium/src/base/process_util_win.cc:167

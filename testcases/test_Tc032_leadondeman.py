@@ -54,6 +54,7 @@ class Test_lea:
             self.logger.info("***********Testcase is Passed***************************")
             time.sleep(2)
             self.le.logoutclick()
+            self.driver.close()
         else:
              allure.attach(self.driver.get_screenshot_as_png(), name="delivery mail Failed",
                                        attachment_type=AttachmentType.PNG)
@@ -61,7 +62,8 @@ class Test_lea:
              self.logger.info("***********Testcase is Failed***************************")
              time.sleep(2)
              assert False
-        self.driver.close()
+             self.driver.close()
+
 
        #self.driver.switch_to.alert.accept()
         #self.driver.default_content()

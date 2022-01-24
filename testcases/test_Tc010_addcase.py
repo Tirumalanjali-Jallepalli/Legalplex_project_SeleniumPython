@@ -30,8 +30,8 @@ class Test_AddCase:
         self.add=AddCaseLE(self.driver)
         self.add.clkonaddcasebtn()
         time.sleep(2)
-        self.add.set_firstname('testfname')
-        self.add.set_lastname('testlname')
+        self.add.set_firstname('testfname1')
+        self.add.set_lastname('testlname2')
         self.add.clkondropdown()
         time.sleep(2)
         self.add.clkonsubdropdown('Defense Attorney')
@@ -65,6 +65,8 @@ class Test_AddCase:
             self.logger.info("*********Testcase passed**************")
             self.le.logoutclick()
             time.sleep(3)
+            self.driver.close()
+            time.sleep(2)
         else:
             allure.attach(self.driver.get_screenshot_as_png(), name="addcase Failed",
                           attachment_type=AttachmentType.PNG)
@@ -72,8 +74,10 @@ class Test_AddCase:
             self.logger.info("*********add case failed**************")
             self.logger.info("*********Testcase failed**************")
             assert False
+            self.driver.close()
 
-        self.driver.close()
+
+
 
 
 
