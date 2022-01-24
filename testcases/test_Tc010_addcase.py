@@ -1,5 +1,6 @@
 import allure
 import pytest
+from allure_commons.types import AttachmentType
 from selenium import webdriver
 from pageobjects.loginpage import Loginpage
 from pageobjects.addcasepage import AddCaseLE
@@ -55,20 +56,29 @@ class Test_AddCase:
         self.logger.info("******* ADD CASE DETAILS added  SUCCESSFULLY *******")
         time.sleep(3)
         self.msg = self.driver.find_element_by_tag_name("body").text
-        if "GOVINDH ANNAPAREDDY" in self.msg:
+        print(self.msg)
+        if "TESTFNAME TESTLNAME" in self.msg:
             assert True
-            #allure.attach(self.driver.get_screenshot_as_png(),name="addcase suceess",attachment_type=AttachmentType.PNG)
-            #self.driver.save_screenshot(".\\screenshots" + "\\addcasesuccess_page.png")
+            allure.attach(self.driver.get_screenshot_as_png(), name="addcase suceess",attachment_type=AttachmentType.PNG)
+            self.driver.save_screenshot(".\\screenshots" + "\\addcasesuccess_page.png")
             self.logger.info("*********add case success **************")
+            self.logger.info("*********Testcase passed**************")
             self.le.logoutclick()
             time.sleep(3)
-
         else:
-           # allure.attach(self.driver.get_screenshot_as_png(), name="addcase Failed",
-            #              attachment_type=AttachmentType.PNG)
-            #self.driver.save_screenshot(".\\screenshots" + "\\addcasefail_page.png")
+            allure.attach(self.driver.get_screenshot_as_png(), name="addcase Failed",
+                          attachment_type=AttachmentType.PNG)
+            # self.driver.save_screenshot(".\\screenshots" + "\\addcasefail_page.png")
             self.logger.info("*********add case failed**************")
+            self.logger.info("*********Testcase failed**************")
             assert False
+
         self.driver.close()
+
+
+
+
+
+
 
 

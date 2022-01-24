@@ -1,4 +1,5 @@
 #from allure_commons.types import AttachmentType
+from allure_commons.types import AttachmentType
 
 from pageobjects.loginpage import Loginpage
 import time
@@ -32,14 +33,14 @@ class Test_002_login:
         if actual_title == "LegalPlex- Today":
             assert True
             self.logger.info("***********Login Successfully Completed****************")
-            # allure.attach(self.driver.get_screenshot_as_png(), name="loginsuccess",
-            # attachment_type=AttachmentType.PNG)
+            allure.attach(self.driver.get_screenshot_as_png(), name="loginsuccess",
+                              attachment_type=AttachmentType.PNG)
             # self.driver.save_screenshot(".\\screenshots" + "\\loginsuccess_page.png")
             self.le.logoutclick()
         else:
-            # allure.attach(self.driver.get_screenshot_as_png(), name="loginfailed",
-            # attachment_type=AttachmentType.PNG)
+             allure.attach(self.driver.get_screenshot_as_png(), name="loginfailed",
+                attachment_type=AttachmentType.PNG)
             # self.driver.save_screenshot(".\\screenshots" + "\\loginfail_page.png")
-            self.logger.error("**********Login Failed************")
-            assert False
+             self.logger.error("**********Login Failed************")
+             assert False
         self.driver.close()

@@ -8,7 +8,7 @@ from utilities.customLogger import LogGen
 from utilities.readproperties import Readdata
 from pageobjects.searchcase import Searchcase
 import allure
-#from allure_commons.types import AttachmentType
+from allure_commons.types import AttachmentType
 
 
 class Test_TC008_Searchcase:
@@ -16,7 +16,7 @@ class Test_TC008_Searchcase:
     username = Readdata.username()
     password = Readdata.password()
     logger = LogGen.log()
-    #@allure.severity(allure.severity_level.MINOR)
+    @allure.severity(allure.severity_level.MINOR)
     def test_searchcase(self, test_setup):
         self.logger.info("**********Test_008_searchcase*********")
         self.driver = test_setup
@@ -50,8 +50,8 @@ class Test_TC008_Searchcase:
         if person in self.messages:
             person.title()
             assert True
-           # allure.attach(self.driver.get_screenshot_as_png(), name="given name is found",
-              #            attachment_type=AttachmentType.PNG)
+            allure.attach(self.driver.get_screenshot_as_png(), name="given name is found",
+                         attachment_type=AttachmentType.PNG)
             self.logger.info("**************Testcase is passed**********************")
             print('testcase is passed')
             self.le.logoutclick()

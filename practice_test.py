@@ -8,17 +8,67 @@ driver.get("http://d21.dit.dharani.org/")
 driver.find_element(By.ID, 'contentMainBody_txtEmailID').send_keys('hr@dharani.co.in')
 driver.find_element(By.ID, 'contentMainBody_txtPassword').send_keys('sdlkvj54hit78')
 driver.find_element(By.ID, 'contentMainBody_btnSubmit').click()
-time.sleep(5)
-driver.get("http://d21.dit.dharani.org/addcase-MA==")
-time.sleep(5)
+time.sleep(2)
+driver.find_element(By.XPATH, "//a[@href='mycontacts']//span").click()
+time.sleep(2)
+driver.find_element(By.XPATH, '//*[@id="contentMainbody_lnkAddMyContact"]/span').click()
+time.sleep(2)
+driver.find_element(By.ID, "personlnk").click()
+time.sleep(2)
+
+
+#driver.find_element(By.XPATH, '//*[@id="pnlMyContactsAdd-info"]/div/table/tbody/tr[2]/td[2]/div[1]/div/a').click() #mounth
+#driver.find_element(By.XPATH, '//*[@id="pnlMyContactsAdd-info"]/div/table/tbody/tr[2]/td[2]/div[2]/div/a').click()  #day
+driver.find_element(By.XPATH, '//*[@id="pnlMyContactsAdd-info"]/div/table/tbody/tr[2]/td[2]/div[3]/div/a').click()
+time.sleep(2)
+all_mounths = driver.find_elements(By.XPATH, "//table[@class='cd_table']//tbody//ul//li//a[@href='#']")
+for mounth in all_mounths:
+    print(mounth.text)
+    if mounth.text == '1997':
+        mounth.click()
+        time.sleep(5)
+        break
+
+# def clkonday(self,'12'):
+#         all_days=self.driver.find_elements(By.XPATH, self.drp_sele_day_xpath)
+#         for day in all_days:
+#             if day.text==12:
+#                 day.click()
+#                 break
+
+# def clkonyear(self,yearvalue):
+#     all_year=self.driver.find_elements(By.XPATH, self.drp_sele_year_xpath)
+#     for year in all_year:
+#         if year.text==yearvalue:
+#             year.click()
+#             break
+
+# driver.find_element(By.XPATH, "//a[@href='leadslist']//span").click()
+# time.sleep(2)
+# driver.find_element(By.ID,"contentMainbody_btnVacationScheduler").click()
+# time.sleep(2)
+# driver.find_element(By.ID,"contentbody_txtStartDate").click()
+# elements=driver.find_elements(By.XPATH, "//table[@id='contentbody_ajxCalStartDate_daysTable']//td")
+# time.sleep(2)
+# for ele in elements:
+#     print(ele.get_attribute('title'))
+#     print(ele.text)
+
+
+print('for loop is not executed')
+
+# to select dates belongs to same mounths  //table//tbody[@id='contentbody_ajxCalStartDate_daysBody']//td[@class!='ajax__calendar_other']
+#time.sleep(5)
+#driver.get("http://d21.dit.dharani.org/addcase-MA==")
+#time.sleep(5)
 #drp=driver.find_element(By.XPATH, '//*[@id="Table2"]/tbody/tr[2]/td[1]/div[2]/div/div/a')
 #drp = driver.find_elements(By.XPATH , "//select[@class='validate[required] jqTransformHidden' and @id='ddlRelationShips']//option")
 #print(drp.is_displayed())
-drp = driver.find_element(By.XPATH, "//*[@id='ddlRelationShips']")
-select = Select(drp)
-select_options=select.options
-for r in select_options:
-    print(r.text)
+# drp = driver.find_element(By.XPATH, "//*[@id='ddlRelationShips']")
+# select = Select(drp)
+# select_options=select.options
+# for r in select_options:
+#     print(r.text)
     #if r.text=="NJ Small Claims":
         #r.click()
        # break

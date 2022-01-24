@@ -20,15 +20,17 @@ class Test_Home:
         time.sleep(5)
         hometitle = self.driver.title
         if hometitle == "LegalPlex- Login":  # to check given Url is belongs to the legal plex or not.
+            time.sleep(2)
             assert True
             allure.attach(self.driver.get_screenshot_as_png(), name="Home page Title is Found.",
                           attachment_type=AttachmentType.PNG)
             self.logger.info("******** Homepage found *********")
             self.logger.info("*************Home page Title Testcase Passed********************")
+            self.driver.close()
         else:
             allure.attach(self.driver.get_screenshot_as_png(), name="Home page Title is Not Found.",
                           attachment_type=AttachmentType.PNG)
             self.logger.warning("******** Homepage not found *********")
             self.logger.warning("**************Home Page Title Testcase is Failed***********************")
             assert False
-        self.driver.close()
+

@@ -1,6 +1,7 @@
 import time
 
 import allure
+from allure_commons.types import AttachmentType
 from selenium.webdriver.common.by import By
 #from allure_commons.types import AttachmentType
 
@@ -10,32 +11,6 @@ from pageobjects.leadondemand import LeadOnDemand
 from pageobjects.loginpage import Loginpage
 from utilities.readproperties import Readdata
 from utilities.customLogger import LogGen
-
-'''
-class Lead:
-    baseurl = Readdata.applicationurl()
-    username = Readdata.username()
-    password = Readdata.password()
-    leadurl = Readdata.leads()
-    loggen = LogGen()
-
-
-def test_leadonde(self, test_setup):
-     self.driver = test_setup
-       self.loggen.info("**********Testcase started*************")
-      self.driver.get(self.baseurl)
-      self.le = Loginpage(self.driver)
-      self.le.setusername(self.username)
-      self.le.setpassword(self.password)
-      self.le.loginclick()
-      time.sleep(2)
-      self.lead = LeadOnDemand(self.driver)
-      self.driver.get(self.leadurl)
-      time.sleep(5)
-      self.lead.leadondemand()
-      self.lead.drop_dataset_id('NJ Small Claims')
-      '''
-
 
 class Test_lea:
     baseurl = Readdata.applicationurl()
@@ -74,18 +49,18 @@ class Test_lea:
         print(self.message)
         if "Successfully Added Mailer Job." in self.message:
             assert True
-            #allure.attach(self.driver.get_screenshot_as_png(),name="delivery mail success",attachment_type=AttachmentType.PNG)
+            allure.attach(self.driver.get_screenshot_as_png(),name="delivery mail success",attachment_type=AttachmentType.PNG)
             self.logger.info("***********successfully updated Leads on demand*******************")
             self.logger.info("***********Testcase is Passed***************************")
             time.sleep(2)
             self.le.logoutclick()
         else:
-            #allure.attach(self.driver.get_screenshot_as_png(), name="delivery mail success",
-             #             attachment_type=AttachmentType.PNG)
-            self.logger.info("***********successfully updated Leads on demand*******************")
-            self.logger.info("***********Testcase is Passed***************************")
-            time.sleep(2)
-            assert False
+             allure.attach(self.driver.get_screenshot_as_png(), name="delivery mail Failed",
+                                       attachment_type=AttachmentType.PNG)
+             self.logger.info("***********Un-successfully updated Leads on demand*******************")
+             self.logger.info("***********Testcase is Failed***************************")
+             time.sleep(2)
+             assert False
         self.driver.close()
 
        #self.driver.switch_to.alert.accept()

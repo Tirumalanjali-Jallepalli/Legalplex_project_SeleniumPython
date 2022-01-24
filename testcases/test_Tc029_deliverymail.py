@@ -1,4 +1,6 @@
 import time
+
+from allure_commons.types import AttachmentType
 from selenium.webdriver.common.by import By
 import random
 import string
@@ -16,7 +18,7 @@ class Test_TC029_Deliverymail:
     username = Readdata.username()
     password = Readdata.password()
     logger = LogGen.log()
-    #@allure.severity(allure.severity_level.MINOR)
+    @allure.severity(allure.severity_level.MINOR)
     def test_deliverymail(self, test_setup,):
         self.logger.info("**********Test_029_searchcase*********")
         self.driver = test_setup
@@ -41,15 +43,15 @@ class Test_TC029_Deliverymail:
         self.message=self.driver.find_element(By.TAG_NAME,"body").text
         print(self.message)
         if "Delivery mail Updated successfully." in self.message:
-            assert True # TO CHECK GIVEN NAME IS IN WEBPORTAL BODY ITEMS.
-           # allure.attach(self.driver.get_screenshot_as_png(), name="DELIVERY MAIL CHANGED",
-                          #attachment_type=AttachmentType.PNG)
-            self.logger.info("***************** DELIVERY MAIL IS CHANGED SUCCESSFULLY***************************")
-            time.sleep(2)
-            self.le.logoutclick()
+         assert True # TO CHECK GIVEN NAME IS IN WEBPORTAL BODY ITEMS.
+         allure.attach(self.driver.get_screenshot_as_png(), name="DELIVERY MAIL CHANGED",
+                      attachment_type=AttachmentType.PNG)
+         self.logger.info("***************** DELIVERY MAIL IS CHANGED SUCCESSFULLY***************************")
+         time.sleep(2)
+         self.le.logoutclick()
         else:
-           # allure.attach(self.driver.get_screenshot_as_png(), name="DELIVERY MAIL NOT CHANGED",
-                       #   attachment_type=AttachmentType.PNG)
+            allure.attach(self.driver.get_screenshot_as_png(), name="DELIVERY MAIL NOT CHANGED",
+                          attachment_type=AttachmentType.PNG)
             self.logger.info("***************** DELIVERY MAIL IS NOT CHANGED ***************************")
             assert False
         self.driver.close()
