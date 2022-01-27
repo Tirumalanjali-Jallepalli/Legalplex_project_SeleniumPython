@@ -6,24 +6,40 @@ from selenium.webdriver.support.ui import Select
 #driver = webdriver.Ie(executable_path=".\\drivers\\IEDriverServer.exe")
 driver = webdriver.Chrome(ChromeDriverManager().install())
 driver.get("http://d21.dit.dharani.org/")
+mounth="May"
+year="2022"
+day="10"
+# print(type(mounth))
+# print(type(year))
+# print(type(day))
 driver.maximize_window()
 driver.find_element(By.ID, 'contentMainBody_txtEmailID').send_keys('hr@dharani.co.in')
 driver.find_element(By.ID, 'contentMainBody_txtPassword').send_keys('sdlkvj54hit78')
 driver.find_element(By.ID, 'contentMainBody_btnSubmit').click()
 time.sleep(2)
+# for year xpath :-//*[@id="contentbody_ajxCalStartDate_title"]
+#for mounth xpath :-//table//tbody[@id='contentbody_ajxCalStartDate_monthsBody']//td
 driver.find_element(By.XPATH, "//a[@href='leadslist']//span").click()
 time.sleep(2)
 driver.find_element(By.ID,"contentMainbody_btnVacationScheduler").click()
 time.sleep(2)
 driver.find_element(By.ID,"contentbody_txtStartDate").click()
-time.sleep(5)
-#driver.find_element(By.ID, 'contentbody_ajxCalStartDate_nextArrow').click()
-#time.sleep(3)
-elements=driver.find_elements(By.XPATH, "//table//tbody[@id='contentbody_ajxCalStartDate_daysBody']//td[@class!='ajax__calendar_other']//div")
 time.sleep(2)
-for ele in elements:
-    time.sleep(1)
+mounthyear=driver.find_elements(By.XPATH, "//table//tbody[@id='contentbody_ajxCalStartDate_monthsBody']//td")
+for ele in mounthyear:
     print(ele.text)
+# #driver.find_element(By.ID, 'contentbody_ajxCalStartDate_nextArrow').click()
+# #time.sleep(3)
+# elements=driver.find_elements(By.XPATH, "//table[@id='contentbody_ajxCalStartDate_daysTable']//tbody//td")
+# for ele in elements:
+#     time.sleep(1)
+#     print(ele.text)
+#     if ele.text=="26":
+#         ele.click()
+#         time.sleep(5)
+# driver.close()
+
+
 
 
 

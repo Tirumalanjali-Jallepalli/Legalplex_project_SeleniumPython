@@ -14,7 +14,7 @@ class Test_AddCase:
     username = Readdata.username()
     password = Readdata.password()
     logger=LogGen.log()
-   # @allure.severity(allure.severity_level.CRITICAL)
+    @allure.severity(allure.severity_level.CRITICAL)
     def test_addcase(self, test_setup):
         self.logger.info("**********Test_AddCase*********")
         self.driver = test_setup
@@ -52,6 +52,10 @@ class Test_AddCase:
         time.sleep(2)
         self.add.clkondrp3menu()
         self.add.clkondrp3sub("Open Case")
+        self.add.entcasememo('this is test case discription')
+        self.add.entaddtagname("Testing")
+        self.add.clkonaddtagname()
+        time.sleep(2)
         self.add.addcasesave()
         self.logger.info("******* ADD CASE DETAILS added  SUCCESSFULLY *******")
         time.sleep(3)

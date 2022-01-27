@@ -1843,11 +1843,10 @@ DevTools listening on ws://localhost:58377/devtools/browser/3e5d86a5-c4b8-43c2-9
 1643030849443	Marionette	INFO	Listening on port 58383
 1643030849557	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
 JavaScript error: , line 0: NS_ERROR_NOT_AVAILABLE
-1:58495
-1643030942508	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "58496" "-no-remote" "-profile" "C:\\Users\\GOVIND~1.ANN\\AppData\\Local\\Temp\\rust_mozprofilenZF7KF"
-[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
-1643030942858	Marionette	INFO	Marionette enabled
-[GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
+1643032243208	Marionette	INFO	Stopped listening on port 58383
+console.warn: TopSitesFeed: Failed to fetch data from Contile server: NetworkError when attempting to fetch resource.
+JavaScript error: chrome://remote/content/marionette/cert.js, line 55: NS_ERROR_NOT_AVAILABLE: Component returned failure code: 0x80040111 (NS_ERROR_NOT_AVAILABLE) [nsICertOverrideService.setDisableAllSecurityChecksAndLetAttackersInterceptMyData]
+iver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
 [GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
 [GFX1]: Potential driver version mismatch ignored due to missing DLLs igd10umd64 v= and igd10iumd64 v=
 console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\govinda.annapareddy\\AppData\\Local\\Temp\\rust_mozprofilenZF7KF\\search.json.mozlz4", (void 0)))

@@ -1,6 +1,7 @@
 from selenium import webdriver
 from selenium.webdriver.common.by import By
 import time
+from selenium.webdriver.support.ui import Select
 
 
 class AddCaseLE:
@@ -56,6 +57,26 @@ class AddCaseLE:
     drp3_PaymentPending_xpath = "//*[@id='cases']/div[2]/fieldset/table/tbody/tr[2]/td[2]/div[2]/div/ul/li[6]/a"
 
     ''' fourth dropdown didn't complete'''
+    txt_casememo_id="txtdescription"
+    txt_addtag_name="ctl00$contentMainbody$txtCaseTags"
+    btn_clkonaddtag_id="lnkbtnAddTag"
+
+    # this web elements belongs to Add credit testcase.
+    btn_addcredit_id="btnAddCredit"
+    btn_popupyes_id="btnYes"  # if you click on yes automatically case will be added.
+    txt_add_amount_id="txtcreditAmount"
+    drp_type_xpath='//*[@id="pnlCreditAdd"]/div/div[2]/div/div[1]/div[2]/div/div/select'
+    drp_date_id="txtcreditDate"  #click on datetime picker.
+    drp_selectdate_xpath="//table[@id='ajxCalendarCredit_daysTable']//tbody//td"   #total dates
+    #need to add date time picker value xpath
+    txt_notes_name="ctl00$contentMainbody$ucCreditAdd$txtcreditNote"
+    btn_addcredit_save_id="btnCreditAdd"
+    btn_addcredit_clear_id="btnCreditAddClear"
+    btn_addcredit_cancel_id="btnCreditAddCancel"
+
+    # below id belongs to addcase
+    btn_addcase_clear_id="btnClearCase"
+    btn_addcase_cancel_id="btnCancleCase"
 
     btn_save_id = "btnAddcase"
 
@@ -218,6 +239,55 @@ class AddCaseLE:
 
         self.setitem.click()
 
+    def entcasememo(self,text):
+        self.driver.find_element(By.ID, self.txt_casememo_id).clear()
+        self.driver.find_element(By.ID, self.txt_casememo_id ).send_keys(text)
+
+
+    def entaddtagname(self,text):
+        self.driver.find_element(By.NAME, self.txt_addtag_name).clear()
+        self.driver.find_element(By.NAME, self.txt_addtag_name).send_keys(text)
+
+    def clkonaddtagname(self):
+        self.driver.find_element(By.ID, self.btn_clkonaddtag_id).click()
+
+    def clkonbtncredit(self):
+        self.driver.find_element(By.ID, self.btn_addcredit_id).click()
+
+    def clkonyes(self):
+        self.driver.find_element(By.ID, self.btn_popupyes_id).click()
+
+    def  entcreditamt(self,amount):
+        self.driver.find_element(By.ID,self.txt_add_amount_id).send_keys(amount)
+
+    def seletype(self):
+        self.select=Select(self.driver.find_element(By.XPATH, self.drp_type_xpath))
+        self.select.select_by_index("2")
+    def seledate(self,value):
+        self.driver.find_element(By.ID, self.drp_date_id).click()
+        self.elements=self.driver.find_elements(By.XPATH, self.drp_selectdate_xpath)
+        for ele in self.elements:
+            if ele.text==value:
+                ele.click()
+                break
+
+    def entnotes(self,text):
+        self.driver.find_element(By.NAME, self.txt_notes_name).send_keys(text)
+
+    def addcreditsave(self):
+        self.driver.find_element(By.ID, self.btn_addcredit_save_id).click()
+
+    def addcreditclear(self):
+        self.driver.find_element(By.ID, self.btn_addcredit_clear_id).click()
+
+    def addcreditcancel(self):
+        self.driver.find_element(By.ID, self.btn_addcredit_cancel_id).click()
+
+    def clkonaddcaseclear(self):
+        self.driver.find_element(By.ID,self.btn_addcase_clear_id).click()
+
+    def clkonaddcasecancel(self):
+        self.driver.find_element(By.ID,self.btn_addcase_cancel_id).click()
 
     def addcasesave(self):
         time.sleep(5)
