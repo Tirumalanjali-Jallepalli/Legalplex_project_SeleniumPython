@@ -2957,3 +2957,40 @@
 2022-01-27 12:49:25,485 :INFO : utilities.customLogger :******* ADD CASE DETAILS added  SUCCESSFULLY *******
 2022-01-27 12:49:28,855 :INFO : utilities.customLogger :*********add case_cancel success **************
 2022-01-27 12:49:28,855 :INFO : utilities.customLogger :*********Testcase passed**************
+2022-01-28 15:46:28,438 :INFO : utilities.customLogger :**********Test_031_searchcase*********
+2022-01-28 15:46:28,457 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-28 15:46:40,651 :INFO : utilities.customLogger :****************SUCCESSFULLY LOGIN INTO LEGALPLEX WEBPORTAL*******************
+2022-01-28 15:53:48,368 :INFO : utilities.customLogger :**********Test_031_searchcase*********
+2022-01-28 15:53:48,368 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-28 15:53:56,796 :INFO : utilities.customLogger :****************SUCCESSFULLY LOGIN INTO LEGALPLEX WEBPORTAL*******************
+2022-01-28 16:00:07,544 :INFO : utilities.customLogger :**********Test_031_searchcase*********
+2022-01-28 16:00:07,558 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-28 16:00:17,211 :INFO : utilities.customLogger :****************SUCCESSFULLY LOGIN INTO LEGALPLEX WEBPORTAL*******************
+2022-01-28 16:03:38,695 :INFO : utilities.customLogger :**********Test_031_searchcase*********
+2022-01-28 16:03:38,696 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-28 16:03:47,402 :INFO : utilities.customLogger :****************SUCCESSFULLY LOGIN INTO LEGALPLEX WEBPORTAL*******************
+2022-01-28 16:07:58,871 :INFO : utilities.customLogger :**********Test_031_searchcase*********
+2022-01-28 16:07:58,871 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-28 16:08:07,974 :INFO : utilities.customLogger :****************SUCCESSFULLY LOGIN INTO LEGALPLEX WEBPORTAL*******************
+2022-01-28 16:14:02,163 :INFO : utilities.customLogger :**********Test_031_searchcase*********
+2022-01-28 16:14:02,164 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-28 16:14:11,116 :INFO : utilities.customLogger :****************SUCCESSFULLY LOGIN INTO LEGALPLEX WEBPORTAL*******************
+2022-01-28 16:18:22,986 :INFO : utilities.customLogger :**********Test_031_searchcase*********
+2022-01-28 16:18:22,986 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-28 16:18:31,364 :INFO : utilities.customLogger :****************SUCCESSFULLY LOGIN INTO LEGALPLEX WEBPORTAL*******************
+2022-01-28 16:41:14,517 :INFO : utilities.customLogger :**********Test_031_searchcase*********
+2022-01-28 16:41:14,517 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-28 16:41:26,808 :INFO : utilities.customLogger :****************SUCCESSFULLY LOGIN INTO LEGALPLEX WEBPORTAL*******************
+2022-01-28 16:42:30,188 :INFO : utilities.customLogger :**********Test_031_searchcase*********
+2022-01-28 16:42:30,192 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-28 16:42:39,078 :INFO : utilities.customLogger :****************SUCCESSFULLY LOGIN INTO LEGALPLEX WEBPORTAL*******************
+2022-01-28 16:48:09,222 :INFO : utilities.customLogger :**********Test_031_searchcase*********
+2022-01-28 16:48:09,222 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-28 16:48:18,265 :INFO : utilities.customLogger :****************SUCCESSFULLY LOGIN INTO LEGALPLEX WEBPORTAL*******************
+2022-01-28 16:58:08,934 :INFO : utilities.customLogger :**********Test_AddCase*********
+2022-01-28 16:58:08,935 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-28 16:59:39,706 :INFO : utilities.customLogger :**********Test_031_searchcase*********
+2022-01-28 16:59:39,724 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-28 16:59:48,495 :INFO : utilities.customLogger :****************SUCCESSFULLY LOGIN INTO LEGALPLEX WEBPORTAL*******************
+2022-01-28 17:00:02,740 :INFO : utilities.customLogger :*****************  VACCATION SCHEDULER CLEARED SUCCESSFULLY***************************
+2022-01-28 17:00:02,740 :INFO : utilities.customLogger :*****************  TESTCASE IS PASSED***************************

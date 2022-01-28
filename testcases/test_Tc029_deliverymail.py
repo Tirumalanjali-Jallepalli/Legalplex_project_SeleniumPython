@@ -19,7 +19,7 @@ class Test_TC029_Deliverymail:
     password = Readdata.password()
     logger = LogGen.log()
     @allure.severity(allure.severity_level.MINOR)
-    def test_deliverymail(self, test_setup,):
+    def test_deliverymail(self, test_setup):
         self.logger.info("**********Test_029_searchcase*********")
         self.driver = test_setup
         self.logger.info("********** login into legalplex website started*********")

@@ -25,10 +25,32 @@ driver.find_element(By.ID,"contentMainbody_btnVacationScheduler").click()
 time.sleep(2)
 driver.find_element(By.ID,"contentbody_txtStartDate").click()
 time.sleep(2)
-mounthyear=driver.find_elements(By.XPATH, "//table//tbody[@id='contentbody_ajxCalStartDate_monthsBody']//td")
+#mounthyear=driver.find_elements(By.XPATH, "//div[@id='contentbody_ajxCalStartDate_days']//tbody//td//div")
+# mounth along with year xpath ==> //div[@id='contentbody_ajxCalStartDate_months']//tbody//td//div
+mounth="August, 2022"
+#mounthyear = driver.find_elements(By.XPATH, "//div[@id='contentbody_ajxCalStartDate_days']//tbody//td//div")
+ #belongs to mounth
+while True:
+    elements = driver.find_element(By.XPATH, '//*[@id="contentbody_ajxCalStartDate_title"]')
+    if elements.text==mounth:
+        elements.click()
+        time.sleep(5)
+        break
+    else:
+        driver.find_element(By.ID, 'contentbody_ajxCalStartDate_nextArrow').click()
+print('while loop is closed')
+# print('here we have to start new loop that is belongs to the dates.')
+mounthyear=driver.find_elements(By.XPATH, "//div[@id='contentbody_ajxCalStartDate_days']//tbody//td//div")
 for ele in mounthyear:
-    print(ele.text)
-# #driver.find_element(By.ID, 'contentbody_ajxCalStartDate_nextArrow').click()
+    if ele.get_attribute("title") == "Tuesday, August 23, 2022":
+        ele.click()
+        time.sleep(5)
+        print('given values is clicked')
+        break
+print('this is printing')
+
+
+#driver.find_element(By.ID, 'contentbody_ajxCalStartDate_nextArrow').click()
 # #time.sleep(3)
 # elements=driver.find_elements(By.XPATH, "//table[@id='contentbody_ajxCalStartDate_daysTable']//tbody//td")
 # for ele in elements:
