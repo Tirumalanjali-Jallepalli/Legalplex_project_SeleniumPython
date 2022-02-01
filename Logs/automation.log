@@ -2994,3 +2994,96 @@
 2022-01-28 16:59:48,495 :INFO : utilities.customLogger :****************SUCCESSFULLY LOGIN INTO LEGALPLEX WEBPORTAL*******************
 2022-01-28 17:00:02,740 :INFO : utilities.customLogger :*****************  VACCATION SCHEDULER CLEARED SUCCESSFULLY***************************
 2022-01-28 17:00:02,740 :INFO : utilities.customLogger :*****************  TESTCASE IS PASSED***************************
+2022-01-31 15:37:51,391 :INFO : utilities.customLogger :**********Test_031_searchcase*********
+2022-01-31 15:37:51,406 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-31 15:38:30,782 :INFO : utilities.customLogger :**********Test_031_searchcase*********
+2022-01-31 15:38:30,782 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-31 15:45:35,516 :INFO : utilities.customLogger :**********Test_031_searchcase*********
+2022-01-31 15:45:35,516 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-31 15:45:43,841 :INFO : utilities.customLogger :****************SUCCESSFULLY LOGIN INTO LEGALPLEX WEBPORTAL*******************
+2022-01-31 15:45:58,529 :INFO : utilities.customLogger :*****************  VACCATION SCHEDULER ADDED SUCCESSFULLY***************************
+2022-01-31 15:45:58,529 :INFO : utilities.customLogger :*****************  TESTCASE IS PASSED***************************
+2022-01-31 15:48:35,701 :INFO : utilities.customLogger :**********Test_031_searchcase*********
+2022-01-31 15:48:35,701 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-31 15:48:45,260 :INFO : utilities.customLogger :****************SUCCESSFULLY LOGIN INTO LEGALPLEX WEBPORTAL*******************
+2022-01-31 15:48:59,374 :INFO : utilities.customLogger :*****************  VACCATION SCHEDULER ADDED SUCCESSFULLY***************************
+2022-01-31 15:48:59,374 :INFO : utilities.customLogger :*****************  TESTCASE IS PASSED***************************
+2022-01-31 15:49:29,685 :INFO : utilities.customLogger :**********Test_031_searchcase*********
+2022-01-31 15:49:29,685 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-31 15:49:37,810 :INFO : utilities.customLogger :****************SUCCESSFULLY LOGIN INTO LEGALPLEX WEBPORTAL*******************
+2022-01-31 15:49:52,107 :INFO : utilities.customLogger :*****************  VACCATION SCHEDULER ADDED SUCCESSFULLY***************************
+2022-01-31 15:49:52,107 :INFO : utilities.customLogger :*****************  TESTCASE IS PASSED***************************
+2022-01-31 15:50:33,465 :INFO : utilities.customLogger :**********Test_031_searchcase*********
+2022-01-31 15:50:33,465 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-31 15:50:41,520 :INFO : utilities.customLogger :****************SUCCESSFULLY LOGIN INTO LEGALPLEX WEBPORTAL*******************
+2022-01-31 15:50:55,796 :INFO : utilities.customLogger :*****************  VACCATION SCHEDULER ADDED SUCCESSFULLY***************************
+2022-01-31 15:50:55,796 :INFO : utilities.customLogger :*****************  TESTCASE IS PASSED***************************
+2022-01-31 15:51:28,093 :INFO : utilities.customLogger :**********Test_031_searchcase*********
+2022-01-31 15:51:28,093 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-31 15:51:36,306 :INFO : utilities.customLogger :****************SUCCESSFULLY LOGIN INTO LEGALPLEX WEBPORTAL*******************
+2022-01-31 15:51:50,606 :INFO : utilities.customLogger :*****************  VACCATION SCHEDULER ADDED SUCCESSFULLY***************************
+2022-01-31 15:51:50,606 :INFO : utilities.customLogger :*****************  TESTCASE IS PASSED***************************
+2022-01-31 15:52:28,020 :INFO : utilities.customLogger :**********Test_031_searchcase*********
+2022-01-31 15:52:28,020 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-31 15:52:36,798 :INFO : utilities.customLogger :****************SUCCESSFULLY LOGIN INTO LEGALPLEX WEBPORTAL*******************
+2022-01-31 15:52:56,058 :INFO : utilities.customLogger :*****************  VACCATION SCHEDULER ADDED SUCCESSFULLY***************************
+2022-01-31 15:52:56,059 :INFO : utilities.customLogger :*****************  TESTCASE IS PASSED***************************
+2022-01-31 15:53:59,059 :INFO : utilities.customLogger :**********Test_031_searchcase*********
+2022-01-31 15:53:59,059 :INFO : utilities.customLogger :********** login into legalplex website started*********
+2022-01-31 15:54:06,973 :INFO : utilities.customLogger :****************SUCCESSFULLY LOGIN INTO LEGALPLEX WEBPORTAL*******************
+2022-01-31 15:54:28,122 :INFO : utilities.customLogger :*****************  VACCATION SCHEDULER ADDED SUCCESSFULLY***************************
+2022-01-31 15:54:28,122 :INFO : utilities.customLogger :*****************  TESTCASE IS PASSED***************************
+2022-01-31 16:35:01,055 :INFO : utilities.customLogger :******setup Started******
+2022-01-31 16:35:09,478 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-31 16:35:17,011 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-31 16:35:17,012 :INFO : utilities.customLogger :******test_Tc038_campaign Testcase started **********
+2022-01-31 16:35:22,045 :INFO : utilities.customLogger :**** successfully added campaign Setlimits *****
+2022-01-31 16:35:22,045 :INFO : utilities.customLogger :*****Testcase is passed*******
+2022-01-31 16:36:24,399 :INFO : utilities.customLogger :******setup Started******
+2022-01-31 16:36:30,707 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-31 16:36:37,565 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-31 16:36:37,566 :INFO : utilities.customLogger :******test_Tc038_campaign Testcase started **********
+2022-01-31 16:36:43,005 :INFO : utilities.customLogger :**** successfully added campaign Setlimits *****
+2022-01-31 16:36:43,005 :INFO : utilities.customLogger :*****Testcase is passed*******
+2022-01-31 16:40:50,192 :INFO : utilities.customLogger :******setup Started******
+2022-01-31 16:40:56,811 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-31 16:41:04,731 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-31 16:41:04,733 :INFO : utilities.customLogger :******test_Tc038_campaign Testcase started **********
+2022-01-31 16:41:09,602 :INFO : utilities.customLogger :***********un-successfully enable/disable leads service*******************
+2022-01-31 16:41:09,603 :INFO : utilities.customLogger :***********Testcase is Failed***************************
+2022-01-31 16:52:33,333 :INFO : utilities.customLogger :******setup Started******
+2022-01-31 16:52:41,248 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-31 16:52:48,699 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-31 16:52:48,700 :INFO : utilities.customLogger :******test_Tc034_Print and mail enable/disable**********
+2022-01-31 16:52:55,305 :INFO : utilities.customLogger :***********un-successfully enable/disable print and mail*******************
+2022-01-31 16:52:55,305 :INFO : utilities.customLogger :***********Testcase is Failed***************************
+2022-01-31 16:54:29,803 :INFO : utilities.customLogger :******setup Started******
+2022-01-31 16:54:36,970 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-31 16:54:44,272 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-31 16:54:44,273 :INFO : utilities.customLogger :******test_Tc034_Print and mail enable/disable**********
+2022-01-31 16:54:50,225 :INFO : utilities.customLogger :***********un-successfully enable/disable print and mail*******************
+2022-01-31 16:54:50,225 :INFO : utilities.customLogger :***********Testcase is Failed***************************
+2022-01-31 16:55:15,120 :INFO : utilities.customLogger :******setup Started******
+2022-01-31 16:55:22,121 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-31 16:55:29,892 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-31 16:55:29,893 :INFO : utilities.customLogger :******test_Tc034_Print and mail enable/disable**********
+2022-01-31 16:55:35,729 :INFO : utilities.customLogger :***********un-successfully enable/disable print and mail*******************
+2022-01-31 16:55:35,729 :INFO : utilities.customLogger :***********Testcase is Failed***************************
+2022-01-31 16:56:53,923 :INFO : utilities.customLogger :******setup Started******
+2022-01-31 16:57:01,527 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-31 16:57:09,953 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-31 16:57:09,954 :INFO : utilities.customLogger :******test_Tc034_Print and mail enable/disable**********
+2022-01-31 16:57:17,063 :INFO : utilities.customLogger :***********un-successfully enable/disable print and mail*******************
+2022-01-31 16:57:17,063 :INFO : utilities.customLogger :***********Testcase is Failed***************************
+2022-01-31 16:59:10,204 :INFO : utilities.customLogger :******setup Started******
+2022-01-31 16:59:17,999 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-31 16:59:26,538 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-31 16:59:26,539 :INFO : utilities.customLogger :******test_Tc034_Print and mail enable/disable**********
+2022-01-31 16:59:33,541 :INFO : utilities.customLogger :***********un-successfully enable/disable print and mail*******************
+2022-01-31 16:59:33,541 :INFO : utilities.customLogger :***********Testcase is Failed***************************
+2022-01-31 17:02:09,729 :INFO : utilities.customLogger :******setup Started******
+2022-01-31 17:02:16,344 :INFO : utilities.customLogger :***********login into Legal plex Webportal**********************
+2022-01-31 17:02:23,856 :INFO : utilities.customLogger :***********Successfully login into Legal plex Webportal**********************
+2022-01-31 17:02:23,858 :INFO : utilities.customLogger :******test_Tc034_Print and mail enable/disable**********
+2022-01-31 17:02:30,880 :INFO : utilities.customLogger :***********un-successfully enable/disable print and mail*******************
+2022-01-31 17:02:30,881 :INFO : utilities.customLogger :***********Testcase is Failed***************************

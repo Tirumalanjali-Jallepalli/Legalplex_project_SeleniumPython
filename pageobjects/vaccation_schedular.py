@@ -14,6 +14,8 @@ class Vaccationschedular():
     sele_seconddate_xpath="//div[@id='contentbody_ajxCalEndDate_days']//tbody//td//div"    #date of secound picker xpath
     sele_checkboxes_xpath="//input[@class='chkDatasets']"  # this check box belongs to all so, if you want any one perticular then go with list[2]
     btn_clear_css="input[class*=clear]"
+    btn_save_id="contentbody_btnSave"
+    btn_confirm_save_id="contentbody_btnYes"
 
 
     def __init__(self, driver):
@@ -70,6 +72,14 @@ class Vaccationschedular():
 
     def clkonclear(self):
         self.driver.find_element(By.CSS_SELECTOR,self.btn_clear_css).click()
+
+    def clkonsave(self):
+        self.driver.find_element(By.ID, self.btn_save_id).click()
+
+    def clkonconfirm(self):
+        self.driver.find_element(By.ID, self.btn_confirm_save_id).click()
+
+
 
 
 

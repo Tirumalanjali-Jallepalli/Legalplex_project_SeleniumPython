@@ -22,14 +22,15 @@ class Test_002_login:
         self.driver = test_setup
         self.driver.get(self.baseurl)
         self.logger.info("*************** URL is Given ***********************")
-        time.sleep(2)
+        self.driver.implicitly_wait(10)
+        #time.sleep(1)
         self.le = Loginpage(self.driver)
         self.le.setusername(self.username)
         self.le.setpassword(self.password)
-        time.sleep(1)
+        #time.sleep(1)
         self.le.loginclick()
         actual_title = self.driver.title
-        time.sleep(1)
+       # time.sleep(1)
         if actual_title == "LegalPlex- Today":
             assert True
             self.logger.info("***********Login Successfully Completed****************")
