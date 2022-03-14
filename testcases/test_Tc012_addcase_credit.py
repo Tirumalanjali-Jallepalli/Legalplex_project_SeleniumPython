@@ -89,13 +89,17 @@ class Test_AddCase_Credit:
             time.sleep(3)
             self.driver.close()
         else:
-            allure.attach(self.driver.get_screenshot_as_png(), name="addcase_credit Failed",
-                          attachment_type=AttachmentType.PNG)
-            # self.driver.save_screenshot(".\\screenshots" + "\\addcasefail_page.png")
-            self.logger.info("*********add case_credit_save_failed**************")
-            self.logger.info("*********Testcase failed**************")
-            assert False
-            self.driver.close()
+            try:
+                allure.attach(self.driver.get_screenshot_as_png(), name="addcase_credit Failed",
+                              attachment_type=AttachmentType.PNG)
+                # self.driver.save_screenshot(".\\screenshots" + "\\addcasefail_page.png")
+                self.logger.info("*********add case_credit_save_failed**************")
+                self.logger.info("*********Testcase failed**************")
+                assert False
+            except Exception as e:
+                print(e)
+            finally:
+                self.driver.close()
 
 
 

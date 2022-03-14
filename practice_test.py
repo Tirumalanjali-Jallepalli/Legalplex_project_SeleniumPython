@@ -1,8 +1,12 @@
 from selenium import webdriver
+from selenium.webdriver import Keys
 from webdriver_manager.chrome import ChromeDriverManager
 import time
 from selenium.webdriver.common.by import By
+from selenium.webdriver.support.ui import WebDriverWait
+from selenium.webdriver.support import expected_conditions as Ec
 from selenium.webdriver.common.action_chains import ActionChains
+from selenium.webdriver.support.ui import Select
 from selenium.webdriver.support.ui import Select
 
 # driver = webdriver.Ie(executable_path=".\\drivers\\IEDriverServer.exe")
@@ -18,8 +22,142 @@ driver.maximize_window()
 driver.find_element(By.ID, 'contentMainBody_txtEmailID').send_keys('hr@dharani.co.in')
 driver.find_element(By.ID, 'contentMainBody_txtPassword').send_keys('sdlkvj54hit78')
 driver.find_element(By.ID, 'contentMainBody_btnSubmit').click()
+driver.implicitly_wait(10)
+driver.find_element(By.XPATH, "//div[@class='middleNav']//a//span[text()='My Cases']").click() #home button xpath
+driver.find_element(By.ID, 'contentMainbody_usSearchControl1_txtSearchText').send_keys('TESTF271 TESTLNAME271')
+driver.find_element(By.XPATH,'//*[@id="contentMainbody_usSearchControl1_dvSearch"]/div[2]/table[1]/tbody/tr/td[2]/div/div/a').click()
+elements=driver.find_elements(By.XPATH, "//select[@id='contentMainbody_usSearchControl1_ddlSearchType']//option")
+for ele in elements:
+    if ele.text=='My Clients':
+        ele.click()
+        break
+driver.find_element(By.ID, 'contentMainbody_usSearchControl1_btnSubmit').click()
+time.sleep(5)
+all_names=driver.find_elements(By.XPATH, "//table[@class='wrapText']//tbody//td//a")
+for name in all_names:
+    if name.text=='TESTF271 TESTLNAME271 ':
+        name.click()
+        break
+window_after = driver.window_handles[1]
+driver.switch_to.window(window_after)
+time.sleep(2)
+#css selector for events to click on it.
+driver.find_element(By.CSS_SELECTOR, "div[class='casemiddleNav'] ul li[class='iEvent'] a span").click()
+time.sleep(1)
+element=driver.find_element(By.XPATH, "//div[@class='optionsAddNew']//a//span//span") #new button
+element.click()
 
-# driver.implicitly_wait(10)
+# wait =WebDriverWait(driver, 10)
+# wait.until(Ec.presence_of_element_located(element)).click()
+time.sleep(2)
+driver.find_element(By.ID, 'contentBody_txtEventTitle').send_keys('this is Test Title')
+driver.find_element(By.ID, 'contentBody_txtDate').click() #click on first datetime picker.
+time.sleep(2)
+all_dates=driver.find_elements(By.XPATH, "//table[@id='contentBody_ajxCalendar_daysTable']//tbody//td//div") #first dates elements
+for date in all_dates:
+    if date.get_attribute("title")=="Friday, February 04, 2022":
+        date.click()
+        time.sleep(2)
+        break
+driver.implicitly_wait(2)
+select=Select(driver.find_element(By.ID, "contentBody_ddlEventMeridiem"))  #for first Am and Pm.
+select.select_by_index('0')
+time.sleep(2)
+driver.find_element(By.ID, 'contentBody_chkDisplayInFirmCalender').click() #secound dtp
+# element.sendKeys(Keys.TAB);
+# element.clear();
+# element.sendKeys("Some Sample Text Here");
+element=driver.find_element(By.NAME, 'ctl00$contentBody$txtEventMemo')  #ctl00$contentBody$txtEventMemo  #textarea
+#element.send_keys(Keys.TAB)
+element.clear()
+element.send_keys("Some Sample Text Here")
+
+# #driver.current_window_handle[]
+# window_after = driver.window_handles[0]
+# driver.switch_to.window(window_after)
+# time.sleep(5)
+
+
+
+
+
+
+#driver.find_element(By.XPATH, "//table[@class='cd_table']//td//textarea[@name='ctl00$ucCaseInformationControl1$txtPlaceMemo']").send_keys('memo')
+
+
+driver.find_element(By.ID, 'contentBody_btnClearEvent').click()  #clear btn
+assert True
+driver.quit()
+
+
+# driver.find_element(By.ID, "contentBody_ddlEventMeridiem").click()
+#
+# all_elements=driver.find_elements(By.XPATH, "//select[@id='contentBody_ddlEventMeridiem']//option")
+# for ele in all_elements:
+#     if ele.text=='AM':
+#         ele.click()
+#         time.sleep(5)
+#         break
+# time.sleep(5)
+# driver.find_element(By.NAME, 'ctl00$contentBody$txtHour').clear()
+# driver.find_element(By.NAME, 'ctl00$contentBody$txtHour').send_keys('03:00')
+# time.sleep(5)
+
+# time.sleep(2)
+#driver.find_element(By.XPATH, "//table//tbody//td//input[@id='contentBody_txtHour']").clear()
+# time.sleep(5)
+# driver.find_element(By.XPATH, "//table//tbody//td//input[@id='contentBody_txtHour']").send_keys('02:00')
+# time.sleep(2)
+# #driver.find_element(By.ID,"contentBody_ddlEventMeridiem").click()
+# select=Select(driver.find_element(By.ID, "contentBody_ddlEventMeridiem"))  #for Am and Pm.
+# select.select_by_index('0')
+# time.sleep(3)
+#click on secound (end) date timepicker
+#driver.find_element(By.XPATH, 'contentBody_txtEndDate').click() #contentBody_txtEndDate
+#time.sleep(3)
+# select=Select(driver.find_element(By.ID, "ccontentBody_ddlEventMeridian"))  #for Am and Pm.
+# select.select_by_index('0')
+# time.sleep(3)
+#driver.find_element(By.ID, 'contentBody_chkDisplayInFirmCalender').click()
+#time.sleep(5)
+#driver.find_element(By.ID, 'contentBody_txtEventMemo').send_keys('This is memo')
+# driver.find_element(By.XPATH, "//table[@class='cd_table']//td//textarea[@name='ctl00$ucCaseInformationControl1$txtPlaceMemo']").send_keys('memo')
+# time.sleep(5)
+# driver.find_element(By.ID, 'contentBody_btnClearEvent').click()
+# print('this testcase is passed')
+# time.sleep(2)
+# all_dates = driver.find_elements(By.XPATH, "//table[@id='contentBody_ajxCalendar_daysTable']//tbody//td//div") #secound dates elements
+# for date in all_dates:
+#     if date.get_attribute("title") == "Monday, February 21, 2022":
+#         date.click()
+#         time.sleep(2)
+#         break
+
+#
+
+#contentBody_ddlEventMeridian
+# select=Select(driver.find_element(By.ID, "contentBody_ddlEventMeridiem"))  #for Am and Pm.
+# select.select_by_index('0')
+# time.sleep(5)
+#for check boxes
+#ele=driver.find_element(By.XPATH, "//p//input[@type='checkbox']").click()
+
+
+
+
+
+
+#//select[@id='contentBody_ddlEventMeridiem']//option
+
+#driver.find_element(By.XPATH, "//div[@class='optionsAddNew']//a//span//span").click()
+#driver.find_element(By.CSS_SELECTOR, 'span.addnew').click()
+#time.sleep(2)
+
+
+
+
+
+# # driver.implicitly_wait(10)
 # time.sleep(2)
 # driver.find_element(By.XPATH, "//div[@class='middleNav']//ul//li//span[text()='Search']").click()
 # driver.find_element(By.ID, "contentMainbody_usSearchControl11_txtSearchText").clear()
@@ -34,16 +172,47 @@ driver.find_element(By.ID, 'contentMainBody_btnSubmit').click()
 # # driver.find_element(By.XPATH,"//table[@class='mainForm simpletable']//tbody//ul//li//a[@href='#']").send_keys('NJ Traffic')
 # time.sleep(2)
 # driver.find_element(By.ID, 'contentMainbody_usSearchControl11_btnSubmit').click()
-#elements = driver.find_elements(By.XPATH, "//table[@id='contentMainbody_gvSearch']//tbody//td//a[@href]")
-# elements=driver.find_elements(By.TAG_NAME, 'a')
+# elements = driver.find_elements(By.XPATH, "//table[@id='contentMainbody_gvSearch']//tbody//td//a[@href]")
+# list = []
+# #elements=driver.find_elements(By.TAG_NAME, 'a')
 # print(len(elements))
 # time.sleep(2)
-# for ele in elements:
-#     print(ele.text)
-#     if ele.text=='EDWARD GARCIA':
-#         ele.click()
-#         print('printed the if condition')
-#         break
+# while True:
+#     driver.implicitly_wait(10)
+#     for ele in elements:
+#         print(ele.text)
+#         if ele.text=='EDWARD R LINDSAY':
+#             ele.click()
+#             break
+#         if ele.text=='2':
+#             ele.click()
+#             elements = driver.find_elements(By.XPATH, "//table[@id='contentMainbody_gvSearch']//tbody//td//a[@href]")
+#
+#             for ele in elements:
+#                 print(ele.text)
+#                 if ele.text == 'EDWARD R LINDSAY':
+#                     ele.click()
+#                     break
+#                 if ele.text == '3':
+#                     ele.click()
+#                     elements = driver.find_elements(By.XPATH, "//table[@id='contentMainbody_gvSearch']//tbody//td//a[@href]")
+#                     for ele in elements:
+#                         print(ele.text)
+#                         if ele.text == 'EDWARD T MCNEALY ':
+#                             ele.click()
+#                             time.sleep(5)
+#                             break
+#                             time.sleep(2)
+# driver.close()
+#
+# print('while loop is completed')
+
+
+
+    # if ele.text=='EDWARD GARCIA':
+    #     ele.click()
+    #     print('printed the if condition')
+    #     break
     # if ele.text=='EDWARD GARCIA':
     #     print('i entered to if condition')
     #     ele.click()
