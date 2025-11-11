@@ -1,0 +1,2 @@
+[32mINFO    [0m utilities.customLogger:test_Tc003_loginpage.py:51 ******setup Completed******
+[32mINFO    [0m utilities.customLogger:test_Tc003_loginpage.py:68 ***********Login Successfully Completed****************

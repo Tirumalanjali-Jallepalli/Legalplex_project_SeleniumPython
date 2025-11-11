@@ -25,8 +25,7 @@ class LeadOnDemand:
             if ele.text == value:
                 ele.click()
                 break
-            else:
-                print('value not found')
+
 
     def drop_fro_i(self, dat):
         self.fo=self.driver.find_elements(By.XPATH, self.drop_from_xpath)

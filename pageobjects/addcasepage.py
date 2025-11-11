@@ -77,6 +77,7 @@ class AddCaseLE:
     # below id belongs to addcase
     btn_addcase_clear_id="btnClearCase"
     btn_addcase_cancel_id="btnCancleCase"
+    clktoday = '//*[@id="header"]/div[2]/ul/li[1]/a/span'
 
     btn_save_id = "btnAddcase"
 
@@ -101,7 +102,7 @@ class AddCaseLE:
     def clkonsubdropdown(self,value):
         elements=self.driver.find_elements(By.XPATH, "//table[@id='Table2']//tbody//ul//li")
         for ele in elements:
-            if ele.text==value:
+            if ele.text == value:
                 ele.click()
                 break
     # def clkonsubdrop(self, input):
@@ -241,7 +242,7 @@ class AddCaseLE:
 
     def entcasememo(self,text):
         self.driver.find_element(By.ID, self.txt_casememo_id).clear()
-        self.driver.find_element(By.ID, self.txt_casememo_id ).send_keys(text)
+        self.driver.find_element(By.ID, self.txt_casememo_id).send_keys(text)
 
 
     def entaddtagname(self,text):
@@ -257,12 +258,12 @@ class AddCaseLE:
     def clkonyes(self):
         self.driver.find_element(By.ID, self.btn_popupyes_id).click()
 
-    def  entcreditamt(self,amount):
+    def  entcreditamt(self, amount):
         self.driver.find_element(By.ID,self.txt_add_amount_id).send_keys(amount)
 
     def seletype(self):
         self.select=Select(self.driver.find_element(By.XPATH, self.drp_type_xpath))
-        self.select.select_by_index("2")
+        self.select.select_by_index("3")
     def seledate(self,value):
         self.driver.find_element(By.ID, self.drp_date_id).click()
         self.elements=self.driver.find_elements(By.XPATH, self.drp_selectdate_xpath)
@@ -284,11 +285,14 @@ class AddCaseLE:
         self.driver.find_element(By.ID, self.btn_addcredit_cancel_id).click()
 
     def clkonaddcaseclear(self):
-        self.driver.find_element(By.ID,self.btn_addcase_clear_id).click()
+        self.driver.find_element(By.ID, self.btn_addcase_clear_id).click()
 
     def clkonaddcasecancel(self):
-        self.driver.find_element(By.ID,self.btn_addcase_cancel_id).click()
+        self.driver.find_element(By.ID, self.btn_addcase_cancel_id).click()
 
     def addcasesave(self):
         time.sleep(5)
         self.driver.find_element(By.ID, self.btn_save_id).click()
+
+    def clktodaybtn(self):
+        self.driver.find_element(By.XPATH, self.clktoday).click()

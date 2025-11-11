@@ -19,6 +19,8 @@ class MycontactNewperson:
     #drp_sele_day_xpath="//table[@class='cd_table']//tbody//select[@id='contentMainbody_ddlCPDay']//option" # to get all days in dropdown.( xpath is Not working)
     #drp_sele_year_xpath="//table[@class='cd_table']//tbody//select[@id='contentMainbody_ddlCPYear']//option"  #to get all years in dropdown.( xpath is Not working)
     drp_sele_Dob_xpath="//table[@class='cd_table']//tbody//ul//li//a[@href='#']" #to get overall dateofbirths
+    drp_sele_dob_day_xpath= '//*[@id="pnlMyContactsAdd-info"]/div/table/tbody/tr[2]/td[2]/div[2]/div/a'
+    drp_sele_dob_year_xpath = '//*[@id="pnlMyContactsAdd-info"]/div/table/tbody/tr[2]/td[2]/div[3]/div/a'
     rabtn_xpath="//table[@id='contentMainbody_rblSex']//td//input"
     txt_faxnum_id="contentMainbody_txtpersonFaxPhone"
     txt_licensce_id="contentMainbody_txtpersonLicenseNumber"
@@ -43,17 +45,17 @@ class MycontactNewperson:
     def clkonaddperson(self):
         self.driver.find_element(By.ID , self.btn_addperson_id).click()
 
-    def entfname(self,fname):
+    def entfname(self, fname):
         self.driver.find_element(By.ID, self.txt_newper_fname_id).send_keys(fname)
 
-    def entlname(self,lname):
+    def entlname(self, lname):
         self.driver.find_element(By.ID, self.txt_newper_lname_id).send_keys(lname)
 
-    def entemail(self):
-        email=''.join(random.choice(string.ascii_letters) for x in range(8))+"@gmail.com"
+    def entemail(self, email):
+        #email=''.join(random.choice(string.ascii_letters) for x in range(8))+"@gmail.com"
         self.driver.find_element(By.ID, self.txt_newper_email_id ).send_keys(email)
 
-    def clkonmounth(self,mounthvalue):
+    def clkonmounth(self, mounthvalue):
         self.driver.find_element(By.XPATH,
                             '//*[@id="pnlMyContactsAdd-info"]/div/table/tbody/tr[2]/td[2]/div[1]/div/a').click() #click on mounth dropdown
         time.sleep(2)
@@ -62,6 +64,7 @@ class MycontactNewperson:
             if mounth.text==mounthvalue:
                 mounth.click()
                 break
+
 
     def clkonday(self,dayvalue):
         self.driver.find_element(By.XPATH,
@@ -83,6 +86,26 @@ class MycontactNewperson:
                 year.click()
                 break
 
+    # def clkonday(self, dayvalue):
+    #     self.driver.find_element(By.XPATH,
+    #                         '//*[@id="pnlMyContactsAdd-info"]/div/table/tbody/tr[2]/td[2]/div[2]/div/a').click() #click on day dropdown
+    #     time.sleep(5)
+    #     all_days=self.driver.find_elements(By.XPATH, self.drp_sele_dob_day_xpath)
+    #     for day in all_days:
+    #         if day.text==dayvalue:
+    #             day.click()
+    #             break
+    #
+    # def clkonyear(self, yearvalue):
+    #     self.driver.find_element(By.XPATH,
+    #                         '//*[@id="pnlMyContactsAdd-info"]/div/table/tbody/tr[2]/td[2]/div[3]/div/a').click() #click on year dropdown
+    #     time.sleep(5)
+    #     all_year=self.driver.find_elements(By.XPATH, self.drp_sele_dob_year_xpath)
+    #     for year in all_year:
+    #         if year.text==yearvalue:
+    #             year.click()
+    #             break
+
     # def clkonradiobtn(self,value):
     #     all_buttons=self.driver.find_elements(By.XPATH,self.rabtn_xpath)
     #     for button in all_buttons:
@@ -90,7 +113,7 @@ class MycontactNewperson:
     #         if button.text==value:
     #             button.click()
     #             break
-    def clkonradiobtn(self,value):
+    def clkonradiobtn(self, value):
         if value=='Male':
             self.driver.find_element(By.ID , "contentMainbody_rblSex_0").click()
         elif value=='Female':
@@ -99,21 +122,24 @@ class MycontactNewperson:
             print('value is not found')
 
 
-    def entfaxnum(self,faxno):
+    def entfaxnum(self, faxno):
         self.driver.find_element(By.ID, self.txt_faxnum_id).send_keys(faxno)
 
 
-    def entliscensce(self,liscence):
+    def entliscensce(self, liscence):
         self.driver.find_element(By.ID, self.txt_licensce_id).send_keys(liscence)
 
 
 
-    def clkonliscencestate(self,statename):
+    def clkonliscencestate(self, statename):
         self.driver.find_element(By.XPATH,
                                  '//*[@id="pnlMyContactsAdd-info"]/div/table/tbody/tr[4]/td[2]/div/div/a').click()
-        all_states=self.driver.find_elements(By.XPATH, self.drp_sele_Dob_xpath)   #dob xpath is used for this liscensce state.
+        time.sleep(2)
+        all_states=self.driver.find_elements(By.XPATH, self.drp_sele_Dob_xpath) #dob xpath is used for this liscensce state.
+        time.sleep(2)
         for state in all_states:
-            if state.text==statename:
+            print(state.text)
+            if state.text == statename:
                 state.click()
                 break
 
@@ -123,7 +149,7 @@ class MycontactNewperson:
         self.driver.find_element(By.ID, self.txt_mobileph_id).send_keys(phnum)
 
 
-    def enthomephone(self,homephone):
+    def enthomephone(self, homephone):
         self.driver.find_element(By.ID, self.txt_homeph_id).send_keys(homephone)
 
     def entworkph1(self, workphone):
@@ -135,11 +161,11 @@ class MycontactNewperson:
     def clkonsave(self):
         self.driver.find_element(By.ID, self.btn_newpercontactsave_id).click()
 
-    def clkonclear(self):  # to clear add person detais this method is belongs to test_TC021_addnewperson_clear.py Testcase
+    def clkonclear(self):  # to clear add person detais this method is belongs to Test_TC017_1_Contacts_Addnewperson_clear.py Testcase
         self.driver.find_element(By.ID, self.btn_newper_clear_id).click()
 
 
-    def clkoncancel(self):  # to clear add person detais this method is belongs to test_TC021_addnewperson_clear.py Testcase
+    def clkoncancel(self):  # to clear add person detais this method is belongs to Test_TC017_1_Contacts_Addnewperson_clear.py Testcase
         self.driver.find_element(By.ID, self.btn_newper_cancel_id).click()
 
 

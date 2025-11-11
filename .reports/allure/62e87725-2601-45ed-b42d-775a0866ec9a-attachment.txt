@@ -1,0 +1,5 @@
+[32mINFO    [0m utilities.customLogger:test_TC017_addnewperson_in_mycontacts.py:55 ******setup Started******
+[32mINFO    [0m utilities.customLogger:test_TC017_addnewperson_in_mycontacts.py:59 ***********login into Legal plex Webportal**********************
+[32mINFO    [0m utilities.customLogger:test_TC017_addnewperson_in_mycontacts.py:66 ***********Successfully login into Legal plex Webportal**********************
+[32mINFO    [0m utilities.customLogger:test_TC017_addnewperson_in_mycontacts.py:98 **** successfully added new person *****
+[32mINFO    [0m utilities.customLogger:test_TC017_addnewperson_in_mycontacts.py:99 *****Tc017_Testcase is passed*******

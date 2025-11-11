@@ -13,17 +13,17 @@ class SerachcaseinMycont:
     drp_casecreate_employee_xpath='//*[@id="container"]/div[2]/div[2]/table/tbody/tr[1]/td[2]/div/div/a'
     drp_alltime_xpath='//*[@id="container"]/div[2]/div[2]/table/tbody/tr[2]/td[2]/div/div/a'
 
-    def __init__(self,driver):
+    def __init__(self, driver):
         self.driver = driver
 
     def clkonmycontact(self):
         self.driver.find_element(By.XPATH, self.btn_homemycontact_xpath).click()
 
-    def entsearname(self,dataset):
+    def entsearname(self, dataset):
         self.driver.find_element(By.ID, self.txt_searchtext_id).clear()
         self.driver.find_element(By.ID, self.txt_searchtext_id).send_keys(dataset)
 
-    def seledataset(self,dataset):
+    def seledataset(self, dataset):
         self.driver.find_element(By.XPATH, self.drp_clkdataset_xpath).click()
         time.sleep(1)
         datasets = self.driver.find_elements(By.XPATH, self.drp_seldatset_xpath)
@@ -32,7 +32,7 @@ class SerachcaseinMycont:
                 data.click()
                 break
 
-    def selecasestatus(self,dataset):
+    def selecasestatus(self, dataset):
         self.driver.find_element(By.XPATH, self.drp_casestatus_xpath).click()
         time.sleep(1)
         datasets = self.driver.find_elements(By.XPATH, self.drp_seldatset_xpath)
@@ -40,7 +40,7 @@ class SerachcaseinMycont:
             if data.text == dataset:
                 data.click()
                 break
-    def casecreatempname(self,dataset):
+    def casecreatempname(self, dataset):
         self.driver.find_element(By.XPATH, self.drp_casecreate_employee_xpath).click()
         time.sleep(1)
         datasets = self.driver.find_elements(By.XPATH, self.drp_seldatset_xpath)
@@ -49,7 +49,7 @@ class SerachcaseinMycont:
                 data.click()
                 break
 
-    def clkonalltimedrp(self,dataset):
+    def clkonalltimedrp(self, dataset):
         self.driver.find_element(By.XPATH, self.drp_alltime_xpath).click()
         time.sleep(1)
         datasets = self.driver.find_elements(By.XPATH, self.drp_seldatset_xpath)

@@ -1983,3 +1983,288 @@ console.error: PushServiceWebSocket:
   3
 [Parent 4988, IPC I/O Parent] WARNING: file /builds/worker/checkouts/gecko/ipc/chromium/src/base/process_util_win.cc:167
 [Parent 4988, IPC I/O Parent] WARNING: file /builds/worker/checkouts/gecko/ipc/chromium/src/base/process_util_win.cc:167
+1649049377035	geckodriver	INFO	Listening on 127.0.0.1:53084
+1649049380039	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "53085" "-no-remote" "-profile" "C:\\Users\\JAYADE~1.DIT\\AppData\\Local\\Temp\\rust_mozprofile6T9AFD"
+1649049385265	Marionette	INFO	Marionette enabled
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\jaya.degala.DIT\\AppData\\Local\\Temp\\rust_mozprofile6T9AFD\\search.json.mozlz4", (void 0)))
+console.error: Region.jsm: "Error fetching region" (new Error("TIMEOUT", "resource://gre/modules/Region.jsm", 772))
+console.error: Region.jsm: "Failed to fetch region" (new Error("TIMEOUT", "resource://gre/modules/Region.jsm", 419))
+DevTools listening on ws://localhost:53085/devtools/browser/d46d9d53-40cc-43c0-a4a5-a7363f1af52f
+1649049405801	Marionette	INFO	Listening on port 53091
+1649049406371	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+1649049421755	Marionette	INFO	Stopped listening on port 53091
+[Parent 6852, IPC I/O Parent] WARNING: file /builds/worker/checkouts/gecko/ipc/chromium/src/base/process_util_win.cc:167
+[Parent 6852, IPC I/O Parent] WARNING: file /builds/worker/checkouts/gecko/ipc/chromium/src/base/process_util_win.cc:167
+1652250551401	geckodriver	INFO	Listening on 127.0.0.1:61388
+1652250554469	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "61389" "-no-remote" "-profile" "C:\\Users\\JAYADE~1.DIT\\AppData\\Local\\Temp\\rust_mozprofileoN9rBi"
+1652250561938	Marionette	INFO	Marionette enabled
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\jaya.degala.DIT\\AppData\\Local\\Temp\\rust_mozprofileoN9rBi\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:61389/devtools/browser/138e5886-75d9-4226-8c8e-56f0374cb626
+1652250579468	Marionette	INFO	Listening on port 61394
+1652250579990	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: http://cdn.livechatinc.com/tracking.js, line 1: Error: License expired
+1652250590233	Marionette	INFO	Stopped listening on port 61394
+[Parent 9452, IPC I/O Parent] WARNING: file /builds/worker/checkouts/gecko/ipc/chromium/src/base/process_util_win.cc:167
+1652446653896	geckodriver	INFO	Listening on 127.0.0.1:58185
+1652446656782	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "58186" "-no-remote" "-profile" "C:\\Users\\JAYADE~1.DIT\\AppData\\Local\\Temp\\rust_mozprofilenp6WeE"
+1652446659924	Marionette	INFO	Marionette enabled
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\jaya.degala.DIT\\AppData\\Local\\Temp\\rust_mozprofilenp6WeE\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:58186/devtools/browser/75156e13-fb18-42f6-9e7e-115048c9341c
+1652446672134	Marionette	INFO	Listening on port 58192
+1652446672567	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: http://cdn.livechatinc.com/tracking.js, line 1: Error: License expired
+JavaScript error: http://cdn.livechatinc.com/tracking.js, line 1: Error: License expired
+JavaScript error: http://cdn.livechatinc.com/tracking.js, line 1: Error: License expired
+JavaScript error: http://cdn.livechatinc.com/tracking.js, line 1: Error: License expired
+JavaScript error: http://d21.dit.dharani.org/Logout, line 174: ReferenceError: windows is not defined
+JavaScript error: http://cdn.livechatinc.com/tracking.js, line 1: Error: License expired
+1652446713090	Marionette	INFO	Stopped listening on port 58192
+
+###!!! [Parent][RunMessage] Error: Channel closing: too late to send/recv, messages will be lost
+
+1652446714179	geckodriver	INFO	Listening on 127.0.0.1:58266
+1652446717230	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "58267" "-no-remote" "-profile" "C:\\Users\\JAYADE~1.DIT\\AppData\\Local\\Temp\\rust_mozprofileASrX02"
+1652446717840	Marionette	INFO	Marionette enabled
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\jaya.degala.DIT\\AppData\\Local\\Temp\\rust_mozprofileASrX02\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:58267/devtools/browser/9626c2db-36bf-4824-920e-ce89185d66e5
+1652446721690	Marionette	INFO	Listening on port 58274
+1652446722013	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: http://cdn.livechatinc.com/tracking.js, line 1: Error: License expired
+JavaScript error: http://cdn.livechatinc.com/tracking.js, line 1: Error: License expired
+JavaScript error: http://cdn.livechatinc.com/tracking.js, line 1: Error: License expired
+JavaScript error: http://cdn.livechatinc.com/tracking.js, line 1: Error: License expired
+JavaScript error: http://d21.dit.dharani.org/Logout, line 174: ReferenceError: windows is not defined
+JavaScript error: http://cdn.livechatinc.com/tracking.js, line 1: Error: License expired
+1652446757567	Marionette	INFO	Stopped listening on port 58274
+1652446996986	geckodriver	INFO	Listening on 127.0.0.1:58472
+1652447000045	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "58473" "-no-remote" "-profile" "C:\\Users\\JAYADE~1.DIT\\AppData\\Local\\Temp\\rust_mozprofileV1M7Yz"
+1652447000594	Marionette	INFO	Marionette enabled
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\jaya.degala.DIT\\AppData\\Local\\Temp\\rust_mozprofileV1M7Yz\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:58473/devtools/browser/dba706f5-315a-4aff-b551-959fa2dd19ed
+1652447003716	Marionette	INFO	Listening on port 58479
+1652447004239	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: http://cdn.livechatinc.com/tracking.js, line 1: Error: License expired
+JavaScript error: http://cdn.livechatinc.com/tracking.js, line 1: Error: License expired
+JavaScript error: http://cdn.livechatinc.com/tracking.js, line 1: Error: License expired
+JavaScript error: http://cdn.livechatinc.com/tracking.js, line 1: Error: License expired
+JavaScript error: , line 0: NS_ERROR_NOT_AVAILABLE
+1652447978317	Marionette	INFO	Stopped listening on port 58479
+console.warn: TopSitesFeed: Failed to fetch data from Contile server: NetworkError when attempting to fetch resource.
+[Parent 16956, IPC I/O Parent] WARNING: file /builds/worker/checkouts/gecko/ipc/chromium/src/base/process_util_win.cc:167
+
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\jaya.degala.DIT\\AppData\\Local\\Temp\\rust_mozprofileD9419g\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:58556/devtools/browser/80623ccd-e774-4ad6-9ea3-febe15d3a41c
+1652447051271	Marionette	INFO	Listening on port 58563
+1652447051653	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: http://cdn.livechatinc.com/tracking.js, line 1: Error: License expired
+JavaScript error: http://cdn.livechatinc.com/tracking.js, line 1: Error: License expired
+JavaScript error: http://cdn.livechatinc.com/tracking.js, line 1: Error: License expired
+JavaScript error: http://cdn.livechatinc.com/tracking.js, line 1: Error: License expired
+JavaScript error: , line 0: NS_ERROR_NOT_AVAILABLE
+1652447982989	Marionette	INFO	Stopped listening on port 58563
+console.warn: TopSitesFeed: Failed to fetch data from Contile server: NetworkError when attempting to fetch resource.
+1652448576609	geckodriver	INFO	Listening on 127.0.0.1:59183
+1652448579719	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "59184" "-no-remote" "-profile" "C:\\Users\\JAYADE~1.DIT\\AppData\\Local\\Temp\\rust_mozprofileY5YINi"
+1652448581699	Marionette	INFO	Marionette enabled
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\jaya.degala.DIT\\AppData\\Local\\Temp\\rust_mozprofileY5YINi\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:59184/devtools/browser/ae29330c-d346-4cf2-ae81-9e0b511f71e9
+1652448586813	Marionette	INFO	Listening on port 59190
+1652448587229	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: http://cdn.livechatinc.com/tracking.js, line 1: Error: License expired
+JavaScript error: http://cdn.livechatinc.com/tracking.js, line 1: Error: License expired
+JavaScript error: http://cdn.livechatinc.com/tracking.js, line 1: Error: License expired
+JavaScript error: http://cdn.livechatinc.com/tracking.js, line 1: Error: License expired
+1652448635619	Marionette	INFO	Stopped listening on port 59190
+console.warn: TopSitesFeed: Failed to fetch data from Contile server: NetworkError when attempting to fetch resource.
+JavaScript error: chrome://remote/content/marionette/cert.js, line 55: NS_ERROR_NOT_AVAILABLE: Component returned failure code: 0x80040111 (NS_ERROR_NOT_AVAILABLE) [nsICertOverrideService.setDisableAllSecurityChecksAndLetAttackersInterceptMyData]
+?" (new NotFoundError("Could not open the file at C:\\Users\\jaya.degala.DIT\\AppData\\Local\\Temp\\rust_mozprofileqX3O5f\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:59264/devtools/browser/f5c8ea3f-e977-4876-b821-9032e0f6ff90
+1652448623308	Marionette	INFO	Listening on port 59271
+1652448623613	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: http://cdn.livechatinc.com/tracking.js, line 1: Error: License expired
+1652448630819	Marionette	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/marionette/sync.js:238:19
+TimedPromise@chrome://remote/content/marionette/sync.js:223:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.js:431:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.js:179:31
+JavaScript error: http://cdn.livechatinc.com/tracking.js, line 1: Error: License expired
+JavaScript error: http://cdn.livechatinc.com/tracking.js, line 1: Error: License expired
+JavaScript error: http://d21.dit.dharani.org/js/jquery-1.4.4.js?ID=12113, line 425: NS_ERROR_NOT_INITIALIZED: 
+1652448637935	Marionette	INFO	Stopped listening on port 59271
+JavaScript error: chrome://remote/content/marionette/cert.js, line 55: NS_ERROR_NOT_AVAILABLE: Component returned failure code: 0x80040111 (NS_ERROR_NOT_AVAILABLE) [nsICertOverrideService.setDisableAllSecurityChecksAndLetAttackersInterceptMyData]
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x590008,name=PHttpChannel::Msg_DeletingChannel) Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x590008,name=PHttpChannel::Msg_DeletingChannel) Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x590008,name=PHttpChannel::Msg_DeletingChannel) Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x590008,name=PHttpChannel::Msg_DeletingChannel) Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x590008,name=PHttpChannel::Msg_DeletingChannel) Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x590008,name=PHttpChannel::Msg_DeletingChannel) Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x590008,name=PHttpChannel::Msg_DeletingChannel) Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x590008,name=PHttpChannel::Msg_DeletingChannel) Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x590008,name=PHttpChannel::Msg_DeletingChannel) Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x590008,name=PHttpChannel::Msg_DeletingChannel) Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x590008,name=PHttpChannel::Msg_DeletingChannel) Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x590008,name=PHttpChannel::Msg_DeletingChannel) Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x590008,name=PHttpChannel::Msg_DeletingChannel) Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x590008,name=PHttpChannel::Msg_DeletingChannel) Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x590008,name=PHttpChannel::Msg_DeletingChannel) Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x590008,name=PHttpChannel::Msg_DeletingChannel) Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x590008,name=PHttpChannel::Msg_DeletingChannel) Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x590008,name=PHttpChannel::Msg_DeletingChannel) Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x590008,name=PHttpChannel::Msg_DeletingChannel) Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x590008,name=PHttpChannel::Msg_DeletingChannel) Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x590008,name=PHttpChannel::Msg_DeletingChannel) Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x590008,name=PHttpChannel::Msg_DeletingChannel) Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x590008,name=PHttpChannel::Msg_DeletingChannel) Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x590008,name=PHttpChannel::Msg_DeletingChannel) Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x590008,name=PHttpChannel::Msg_DeletingChannel) Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x590008,name=PHttpChannel::Msg_DeletingChannel) Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x590008,name=PHttpChannel::Msg_DeletingChannel) Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x590008,name=PHttpChannel::Msg_DeletingChannel) Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x590008,name=PHttpChannel::Msg_DeletingChannel) Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x590008,name=PHttpChannel::Msg_DeletingChannel) Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x590008,name=PHttpChannel::Msg_DeletingChannel) Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x590008,name=PHttpChannel::Msg_DeletingChannel) Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x590008,name=PHttpChannel::Msg_DeletingChannel) Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x590008,name=PHttpChannel::Msg_DeletingChannel) Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x590008,name=PHttpChannel::Msg_DeletingChannel) Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x590008,name=PHttpChannel::Msg_DeletingChannel) Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x590008,name=PHttpChannel::Msg_DeletingChannel) Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x590008,name=PHttpChannel::Msg_DeletingChannel) Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x590008,name=PHttpChannel::Msg_DeletingChannel) Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x590008,name=PHttpChannel::Msg_DeletingChannel) Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x590008,name=PHttpChannel::Msg_DeletingChannel) Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x590008,name=PHttpChannel::Msg_DeletingChannel) Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x590008,name=PHttpChannel::Msg_DeletingChannel) Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x590008,name=PHttpChannel::Msg_DeletingChannel) Channel closing: too late to send/recv, messages will be lost
+
+1658483736780	geckodriver	INFO	Listening on 127.0.0.1:51349
+1658483739765	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "51350" "-no-remote" "-profile" "C:\\Users\\JAYADE~1.DIT\\AppData\\Local\\Temp\\rust_mozprofileCcRQEO"
+1658483742822	Marionette	INFO	Marionette enabled
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\jaya.degala.DIT\\AppData\\Local\\Temp\\rust_mozprofileCcRQEO\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:51350/devtools/browser/75accfce-4c8c-4ab2-baf6-2a109f4458de
+1658483750780	Marionette	INFO	Listening on port 51355
+1658483751626	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: http://cdn.livechatinc.com/tracking.js, line 1: Error: License expired
+JavaScript error: http://cdn.livechatinc.com/tracking.js, line 1: Error: License expired
+JavaScript error: http://cdn.livechatinc.com/tracking.js, line 1: Error: License expired
+JavaScript error: http://cdn.livechatinc.com/tracking.js, line 1: Error: License expired
+JavaScript error: http://d21.dit.dharani.org/js/jqueryCaseValidation_v1.js?ID=12113, line 71: TypeError: $(...) is not a function
+JavaScript error: http://cdn.livechatinc.com/tracking.js, line 1: Error: License expired
+JavaScript error: http://d21.dit.dharani.org/js/jqueryCaseValidation_v1.js?ID=12113, line 71: TypeError: $(...) is not a function
+JavaScript error: http://cdn.livechatinc.com/tracking.js, line 1: Error: License expired
+1658483786206	Marionette	INFO	Stopped listening on port 51355
+
+###!!! [Child][RunMessage] Error: Channel closing: too late to send/recv, messages will be lost
+
+
+###!!! [Parent][MessageChannel] Error: (msgtype=0x39007A,name=PContent::Msg_DestroyBrowsingContextGroup) Closed channel: cannot send/recv
+
+
+###!!! [Child][MessageChannel] Error: (msgtype=0x230030,name=PBrowser::Msg___delete__) Channel closing: too late to send/recv, messages will be lost
+
+1658483787329	geckodriver	INFO	Listening on 127.0.0.1:51426
+1658483790350	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "51427" "-no-remote" "-profile" "C:\\Users\\JAYADE~1.DIT\\AppData\\Local\\Temp\\rust_mozprofileFlLhRv"
+1658483790904	Marionette	INFO	Marionette enabled
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\jaya.degala.DIT\\AppData\\Local\\Temp\\rust_mozprofileFlLhRv\\search.json.mozlz4", (void 0)))
+DevTools listening on ws://localhost:51427/devtools/browser/04489aea-c837-44d2-b718-a095b2d6f075
+1658483794037	Marionette	INFO	Listening on port 51432
+1658483794519	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript error: http://cdn.livechatinc.com/tracking.js, line 1: Error: License expired
+JavaScript error: http://cdn.livechatinc.com/tracking.js, line 1: Error: License expired
+JavaScript error: http://cdn.livechatinc.com/tracking.js, line 1: Error: License expired
+JavaScript error: http://d21.dit.dharani.org/js/jqueryCaseValidation_v1.js?ID=12113, line 71: TypeError: $(...) is not a function
+JavaScript error: http://cdn.livechatinc.com/tracking.js, line 1: Error: License expired
+JavaScript error: http://cdn.livechatinc.com/tracking.js, line 1: Error: License expired
+JavaScript error: http://d21.dit.dharani.org/js/jqueryCaseValidation_v1.js?ID=12113, line 71: TypeError: $(...) is not a function
+JavaScript error: http://cdn.livechatinc.com/tracking.js, line 1: Error: License expired
+1658483826051	Marionette	INFO	Stopped listening on port 51432
+
+###!!! [Parent][MessageChannel] Error: (msgtype=0x39007A,name=PContent::Msg_DestroyBrowsingContextGroup) Closed channel: cannot send/recv
+

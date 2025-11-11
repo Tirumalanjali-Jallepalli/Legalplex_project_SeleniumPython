@@ -11,9 +11,13 @@ class AddCampaign:
     lnk_addnewcampaign_xpath="//a[@id='lnkAddBatch']"
     txt_newcampaignname_id="txtBatchName"
     btn_campaignsave_id="btnAddBatch"
+    clkondele = '//*[@id="lnkDeleteBatch"]/span'
+    clkontextfld = 'txtDeleteBatch'
+    clkondltbtn = 'btnDeleteBatch'
 
     def __init__(self, driver):
         self.driver = driver
+
     def clkonhomelead(self):
         self.driver.find_element(By.XPATH,self.btn_homeleads_xpath).click()
 
@@ -25,7 +29,16 @@ class AddCampaign:
 
     def entcampaignnam(self):
         self.name=''.join(random.choice(string.ascii_lowercase)for x in range(8))
-        self.driver.find_element(By.ID,self.txt_newcampaignname_id).send_keys(self.name)
+        self.driver.find_element(By.ID, self.txt_newcampaignname_id).send_keys(self.name)
+
+    def clkdelete(self):
+        self.driver.find_element(By.XPATH, self.clkondele).click()
+
+    def entertextfld(self, detd):
+        self.driver.find_element(By.ID, self.clkontextfld).send_keys(detd)
+
+    def clkdtd(self):
+        self.driver.find_element(By.ID, self.clkondltbtn).click()
 
     def campaignsav(self):
         self.driver.find_element(By.ID,self.btn_campaignsave_id).click()

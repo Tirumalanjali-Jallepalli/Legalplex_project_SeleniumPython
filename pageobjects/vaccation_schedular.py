@@ -16,6 +16,11 @@ class Vaccationschedular():
     btn_clear_css="input[class*=clear]"
     btn_save_id="contentbody_btnSave"
     btn_confirm_save_id="contentbody_btnYes"
+    clkondelbtn = '//*[@id="divHistory"]/table/tbody/tr[2]/td[5]/a[2]'
+    clkons = '//*[@id="contentbody_btnVacationSchedulerDeleteYes"]'
+    clkoedt = '//*[@id="divHistory"]/table/tbody/tr[2]/td[5]/a[1]'
+
+
 
 
     def __init__(self, driver):
@@ -28,6 +33,7 @@ class Vaccationschedular():
         self.driver.find_element(By.ID, self.btn_vaccationsch_id).click()
 
     def sedateinfirstpicker(self, mounth, date):
+        #self.driver.find_element(By.ID, self.txt_firdatetimepikerclk_id).clear()
         self.driver.find_element(By.ID, self.txt_firdatetimepikerclk_id).click()
         #//*[@id="contentbody_ajxCalStartDate_title"]
         self.selectmounth='//*[@id="contentbody_ajxCalStartDate_title"]'     #this xpath is belongs to all mounths
@@ -45,6 +51,7 @@ class Vaccationschedular():
                 ele.click()
                 break
     def sedateinsecoundpicker(self,mounth,date):
+        #self.driver.find_element(By.ID, self.txt_secdatetimepikerclk_id).clear()
         self.driver.find_element(By.ID, self.txt_secdatetimepikerclk_id).click()
         #//*[@id="contentbody_ajxCalEndDate_title"]
         self.selectmounth = '//*[@id="contentbody_ajxCalEndDate_title"]'  # this xpath is belongs to all mounths
@@ -60,8 +67,19 @@ class Vaccationschedular():
         for ele in mounthyear:
             if ele.get_attribute("title") == date:
                 ele.click()
-                print('given values is clicked')
+                #print('given values is clicked')
                 break
+
+    def clkondeletebtn(self):
+        self.driver.find_element(By.XPATH, self.clkondelbtn).click()
+
+    def clickonyesbtn(self):
+        self.driver.find_element(By.XPATH, self.clkons).click()
+
+    def clickonedit(self):
+        self.driver.find_element(By.XPATH, self.clkoedt).click()
+
+
 
 
     def selecheckboxes(self):
